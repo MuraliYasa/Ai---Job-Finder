@@ -40,7 +40,7 @@ pub struct RawJob {
     pub source: String,
 }
 
-pub async fn run_search(groq: &Groq, model: &str, p: &Profile, target: &Target, today: &str) -> Result<Vec<RawJob>> {
+pub async fn run_search(groq: &Groq, models: &[String], p: &Profile, target: &Target, today: &str) -> Result<Vec<RawJob>> {
     let roles = p.roles.join(" OR ");
     let cities = p.cities.join(", ");
     let where_ = match target {
@@ -66,16 +66,19 @@ pub async fn run_search(groq: &Groq, model: &str, p: &Profile, target: &Target, 
         max = p.search.max_results_per_search,
     );
 
-    let body = json!({
-        "model": model,
-        "messages": [{"role": "user", "content": prompt}],
-        "tools": [{"type": "browser_search"}],
-        "tool_choice": "required",
-        "reasoning_effort": "low",
-        "temperature": 0.3,
-        "max_completion_tokens": 4096
-    });
-    let resp = groq.chat(body).await?;
+    let (_, resp) = groq
+        .chat_any(models, |model| {
+            json!({
+                "model": model,
+                "messages": [{"role": "user", "content": prompt}],
+                "tools": [{"type": "browser_search"}],
+                "tool_choice": "required",
+                "reasoning_effort": "low",
+                "temperature": 0.3,
+                "max_completion_tokens": 4096
+            })
+        })
+        .await?;
     let text = content(&resp);
     let source = target.label();
     let items = match extract_json(&text) {

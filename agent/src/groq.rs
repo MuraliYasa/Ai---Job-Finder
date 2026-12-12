@@ -2,20 +2,52 @@
 
 use anyhow::{anyhow, Result};
 use serde_json::Value;
+use std::collections::HashSet;
+use std::sync::Mutex;
 use std::time::Duration;
+
+/// Longest rate-limit wait we sit through. Anything longer means the model's
+/// daily/minute budget is spent — switch model instead of burning Actions minutes.
+const MAX_WAIT_SECS: f64 = 30.0;
 
 pub struct Groq {
     http: reqwest::Client,
     key: String,
     base: String,
+    /// Models that hit their rate limit during this run; skipped from then on.
+    exhausted: Mutex<HashSet<String>>,
 }
 
 impl Groq {
     pub fn new(key: String) -> Result<Self> {
         let http = reqwest::Client::builder()
-            .timeout(Duration::from_secs(240))
+            .timeout(Duration::from_secs(150))
             .build()?;
-        Ok(Self { http, key, base: "https://api.groq.com/openai/v1".into() })
+        Ok(Self { http, key, base: std::env::var("GROQ_BASE_URL").unwrap_or_else(|_| "https://api.groq.com/openai/v1".into()), exhausted: Mutex::new(HashSet::new()) })
+    }
+
+    fn mark_exhausted(&self, model: &str) {
+        eprintln!("  {model}: rate limit reached — skipping it for the rest of this run");
+        self.exhausted.lock().unwrap().insert(model.to_string());
+    }
+
+    pub fn is_exhausted(&self, model: &str) -> bool {
+        self.exhausted.lock().unwrap().contains(model)
+    }
+
+    /// Try each model in order (skipping rate-limited ones) until one succeeds.
+    pub async fn chat_any(&self, models: &[String], build: impl Fn(&str) -> Value) -> Result<(String, Value)> {
+        let mut last = anyhow!("no live model available");
+        for m in models {
+            if self.is_exhausted(m) {
+                continue;
+            }
+            match self.chat(build(m)).await {
+                Ok(v) => return Ok((m.clone(), v)),
+                Err(e) => last = e,
+            }
+        }
+        Err(last)
     }
 
     /// Ask Groq which models are live right now.
@@ -46,6 +78,10 @@ impl Groq {
     /// POST /chat/completions. Retries 429/5xx (honouring retry-after) and, on a 400,
     /// retries once without optional params a model may not support.
     pub async fn chat(&self, mut body: Value) -> Result<Value> {
+        let model = body["model"].as_str().unwrap_or("").to_string();
+        if self.is_exhausted(&model) {
+            return Err(anyhow!("{model} is rate-limited for this run"));
+        }
         let mut stripped = false;
         let mut attempt = 0u32;
         loop {
@@ -68,16 +104,19 @@ impl Groq {
             };
             let status = resp.status();
             if status.as_u16() == 429 || status.is_server_error() {
-                if attempt >= 4 {
-                    return Err(anyhow!("Groq returned {status} after {attempt} attempts"));
-                }
                 let wait = resp
                     .headers()
                     .get("retry-after")
                     .and_then(|h| h.to_str().ok())
                     .and_then(|s| s.parse::<f64>().ok())
-                    .unwrap_or(12.0 * attempt as f64)
-                    .min(90.0);
+                    .unwrap_or(10.0 * attempt as f64);
+                if status.as_u16() == 429 && (wait > MAX_WAIT_SECS || attempt >= 3) {
+                    self.mark_exhausted(&model);
+                    return Err(anyhow!("{model} rate-limited (retry after {wait:.0}s)"));
+                }
+                if attempt >= 3 {
+                    return Err(anyhow!("Groq returned {status} after {attempt} attempts"));
+                }
                 eprintln!("  Groq {status}; waiting {wait:.0}s");
                 tokio::time::sleep(Duration::from_secs_f64(wait + 1.0)).await;
                 continue;
@@ -152,12 +191,20 @@ mod tests {
     }
 }
 
+#[allow(dead_code)]
 /// Pick the first preferred model that is live, else the first live id matching `fallback`.
 pub fn pick_model(live: &[String], preferred: &[String], fallback: impl Fn(&str) -> bool) -> Option<String> {
-    for p in preferred {
-        if live.iter().any(|l| l == p) {
-            return Some(p.clone());
+    pick_models(live, preferred, fallback).into_iter().next()
+}
+
+/// All usable models in priority order: live preferred ones, then other live matches.
+/// Each Groq model has its own free quota, so backups keep a run going.
+pub fn pick_models(live: &[String], preferred: &[String], fallback: impl Fn(&str) -> bool) -> Vec<String> {
+    let mut out: Vec<String> = preferred.iter().filter(|p| live.contains(p)).cloned().collect();
+    for l in live {
+        if fallback(l) && !out.contains(l) {
+            out.push(l.clone());
         }
     }
-    live.iter().find(|l| fallback(l)).cloned()
+    out
 }

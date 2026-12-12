@@ -42,7 +42,7 @@ fn str_list(v: &Value) -> Vec<String> {
 }
 
 /// Score up to ~5 jobs in one request (saves free-tier requests).
-pub async fn score_batch(groq: &Groq, model: &str, p: &Profile, jobs: &[&Job]) -> Result<Vec<Option<Score>>> {
+pub async fn score_batch(groq: &Groq, models: &[String], p: &Profile, jobs: &[&Job]) -> Result<Vec<Option<Score>>> {
     let list: Vec<Value> = jobs
         .iter()
         .enumerate()
@@ -65,7 +65,7 @@ pub async fn score_batch(groq: &Groq, model: &str, p: &Profile, jobs: &[&Job]) -
         facts = p.facts_json(),
         jobs = serde_json::to_string(&list)?,
     );
-    let resp = groq.chat(body(model, SCORE_SYSTEM, user, 2500)).await?;
+    let (_, resp) = groq.chat_any(models, |m| body(m, SCORE_SYSTEM, user.clone(), 2500)).await?;
     let v = extract_json(&content(&resp)).ok_or_else(|| anyhow!("scorer returned no JSON"))?;
     let results = v.get("results").and_then(|r| r.as_array()).cloned().unwrap_or_default();
 
@@ -98,7 +98,7 @@ pub struct Letters {
     pub email_body: String,
 }
 
-pub async fn write_letters(groq: &Groq, model: &str, p: &Profile, job: &Job) -> Result<Letters> {
+pub async fn write_letters(groq: &Groq, models: &[String], p: &Profile, job: &Job) -> Result<Letters> {
     let user = format!(
         "CANDIDATE PROFILE (the only facts you may use):\n{facts}\n\n\
          JOB:\n{job}\n\n\
@@ -118,7 +118,7 @@ pub async fn write_letters(groq: &Groq, model: &str, p: &Profile, job: &Job) -> 
         matched = job.matched_skills.join(", "),
     );
     let system = "You write concise, honest job application letters. Reply in JSON only.";
-    let resp = groq.chat(body(model, system, user, 1800)).await?;
+    let (_, resp) = groq.chat_any(models, |m| body(m, system, user.clone(), 1800)).await?;
     let v = extract_json(&content(&resp)).ok_or_else(|| anyhow!("letter writer returned no JSON"))?;
     let g = |k: &str| v.get(k).and_then(|x| x.as_str()).unwrap_or("").trim().to_string();
     let l = Letters { cover_letter: g("cover_letter"), email_subject: g("email_subject"), email_body: g("email_body") };

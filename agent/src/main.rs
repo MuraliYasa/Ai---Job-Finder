@@ -19,7 +19,7 @@ use std::path::PathBuf;
 
 use clean::LinkState;
 use config::Profile;
-use groq::{pick_model, Groq};
+use groq::{pick_models, Groq};
 use store::{Job, RunLog, Store};
 
 #[tokio::main]
@@ -49,38 +49,47 @@ async fn main() -> Result<()> {
     };
 
     // 3. Ask Groq which models are live
-    let (mut search_model, mut score_model) = (None, None);
+    let (mut search_models, mut score_models): (Vec<String>, Vec<String>) = (vec![], vec![]);
     if let Some(g) = &groq {
         match g.live_models().await {
             Ok(live) => {
-                search_model = pick_model(&live, &profile.models.search, |id| {
+                search_models = pick_models(&live, &profile.models.search, |id| {
                     id.starts_with("openai/gpt-oss") && !id.contains("safeguard")
                 });
-                score_model = pick_model(&live, &profile.models.score, |id| {
-                    let bad = ["guard", "whisper", "tts", "playai", "orpheus", "compound"];
-                    (id.contains("qwen") || id.contains("llama-3.3-70b") || id.contains("gpt-oss-120b"))
-                        && !bad.iter().any(|b| id.contains(b))
-                });
-                println!("Live models: {} | search={:?} score={:?}", live.len(), search_model, score_model);
+                // Scoring fallbacks: Qwen first, then Llama, then gpt-oss (which shares quota with search).
+                let bad = ["guard", "whisper", "tts", "playai", "orpheus", "compound"];
+                let ok = |id: &str| !bad.iter().any(|b| id.contains(b));
+                score_models = pick_models(&live, &profile.models.score, |id| ok(id) && id.contains("qwen"));
+                for extra in pick_models(&live, &[], |id| {
+                    ok(id) && (id.contains("llama-3.3-70b") || id.contains("llama-4"))
+                })
+                .into_iter()
+                .chain(search_models.iter().rev().cloned())
+                {
+                    if !score_models.contains(&extra) {
+                        score_models.push(extra);
+                    }
+                }
+                println!("Live models: {} | search={:?} score={:?}", live.len(), search_models, score_models);
             }
             Err(e) => log.notes.push(format!("model list failed: {e}")),
         }
     }
-    if search_model.is_some() || score_model.is_some() {
-        store.models.search = search_model.clone();
-        store.models.score = score_model.clone();
+    if !search_models.is_empty() || !score_models.is_empty() {
+        store.models.search = search_models.first().cloned();
+        store.models.score = score_models.first().cloned();
     }
 
     // 4. Search (a few targets per run, rotating through all sites + career pages)
     let mut raw = Vec::new();
-    if let (Some(g), Some(model)) = (&groq, &search_model) {
+    if let (Some(g), false) = (&groq, search_models.is_empty()) {
         let targets = search::all_targets(&profile);
         let n = profile.search.searches_per_run.min(targets.len());
         for k in 0..n {
             let t = &targets[(store.rotation + k) % targets.len()];
             println!("Searching {}", t.label());
             log.targets.push(t.label());
-            match search::run_search(g, model, &profile, t, &today.to_string()).await {
+            match search::run_search(g, &search_models, &profile, t, &today.to_string()).await {
                 Ok(found) => {
                     println!("  {} results", found.len());
                     raw.extend(found);
@@ -198,7 +207,7 @@ async fn main() -> Result<()> {
     }
 
     // 6a. Score unscored jobs (batches of 5)
-    if let (Some(g), Some(model)) = (&groq, &score_model) {
+    if let (Some(g), false) = (&groq, score_models.is_empty()) {
         let pending: Vec<usize> = store
             .jobs
             .iter()
@@ -209,7 +218,7 @@ async fn main() -> Result<()> {
             .collect();
         for chunk in pending.chunks(5) {
             let jobs: Vec<&Job> = chunk.iter().map(|&i| &store.jobs[i]).collect();
-            match score::score_batch(g, model, &profile, &jobs).await {
+            match score::score_batch(g, &score_models, &profile, &jobs).await {
                 Ok(scores) => {
                     for (k, s) in scores.into_iter().enumerate() {
                         let Some(s) = s else { continue };
@@ -238,7 +247,7 @@ async fn main() -> Result<()> {
         best.sort_by_key(|&i| std::cmp::Reverse(store.jobs[i].score));
         for i in best.into_iter().take(profile.search.letters_per_run) {
             println!("Drafting letters for {} @ {}", store.jobs[i].title, store.jobs[i].company);
-            match score::write_letters(g, model, &profile, &store.jobs[i]).await {
+            match score::write_letters(g, &score_models, &profile, &store.jobs[i]).await {
                 Ok(l) => {
                     let j = &mut store.jobs[i];
                     j.cover_letter = Some(l.cover_letter);
