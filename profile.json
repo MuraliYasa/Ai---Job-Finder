@@ -1,0 +1,82 @@
+{
+  "name": "Murali Krishna Yasa",
+  "headline": "Senior IBM i (AS/400) Developer",
+  "experience_years": 7,
+  "email": "",
+  "phone": "",
+  "linkedin": "linkedin.com/in/muraliyasa",
+  "summary": "IBM i (AS/400) developer since 2019 supporting and enhancing RPGLE, CL and DB2 for i applications across manufacturing, logistics, pharmacy-claims and food-industry clients. Works on order entry, pricing, inventory and reporting systems and coordinates closely with business stakeholders.",
+  "skills": [
+    "IBM i",
+    "AS/400",
+    "RPGLE",
+    "RPG IV",
+    "Free-format RPG",
+    "SQLRPGLE",
+    "CL",
+    "CLLE",
+    "DB2 for i",
+    "SQL",
+    "DDS",
+    "Subfiles",
+    "Production support",
+    "Job scheduling",
+    "Order entry",
+    "Pricing",
+    "Inventory",
+    "Reporting"
+  ],
+  "roles": [
+    "IBM i Developer",
+    "AS400 Developer",
+    "RPG Developer",
+    "RPGLE Developer",
+    "AS400 Production Support",
+    "IBM i Operations"
+  ],
+  "cities": ["Hyderabad", "Remote"],
+  "experience": [
+    {
+      "company": "Nalashaa",
+      "client": "Fabricut (Manufacturing)",
+      "title": "Senior Software Engineer",
+      "from": "2025-08",
+      "to": "present",
+      "highlights": [
+        "Production support and enhancements on IBM i using RPGLE, CL and DB2 for i",
+        "Order entry, pricing, inventory and reporting systems",
+        "Coordinates closely with business stakeholders"
+      ]
+    },
+    { "company": "Mphasis", "client": "FedEx", "title": "", "from": "2024", "to": "2025", "highlights": [] },
+    { "company": "Optum", "client": "RxClaim", "title": "", "from": "2021", "to": "2024", "highlights": [] },
+    { "company": "Seneca Global", "client": "TreeHouse Foods", "title": "", "from": "2020", "to": "2021", "highlights": [] },
+    { "company": "Genzeon", "client": "", "title": "", "from": "2019", "to": "2020", "highlights": [] }
+  ],
+  "education": "B.Tech, Computer Science and Engineering, JNTU Hyderabad, 2014",
+
+  "search": {
+    "sites": [
+      "linkedin.com/jobs",
+      "naukri.com",
+      "indeed.com",
+      "foundit.in",
+      "glassdoor.co.in",
+      "instahyre.com",
+      "shine.com",
+      "dice.com"
+    ],
+    "companies": ["Kyndryl", "Capgemini", "Cognizant", "HCLTech", "Infosys", "TCS"],
+    "searches_per_run": 3,
+    "max_results_per_search": 10,
+    "max_age_days": 21,
+    "max_score_per_run": 25,
+    "letter_min_score": 70,
+    "letters_per_run": 3,
+    "exclude_title_words": ["intern", "trainee"]
+  },
+  "models": {
+    "search": ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
+    "score": ["qwen/qwen3-32b"]
+  }
+}
