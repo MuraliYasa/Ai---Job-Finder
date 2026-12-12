@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-12T16:31:30.950508774+00:00",
-  "rotation": 3,
+  "updated_at": "2026-12-12T17:22:06.940043468+00:00",
+  "rotation": 6,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-12T17:22:06.940043468+00:00",
+      "targets": [
+        "foundit.in",
+        "glassdoor.co.in",
+        "instahyre.com"
+      ],
+      "found": 4,
+      "new": 4,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 0,
+      "scored": 4,
+      "letters": 3,
+      "notes": []
+    },
     {
       "at": "2026-12-12T16:31:30.950508774+00:00",
       "targets": [
@@ -134,6 +150,39 @@
       "email_body": "I am applying for the AS 400 Developer role at CGI. I have seven years of experience as a Senior IBM i Developer, specializing in RPGLE, RPG IV, CL, CLLE, DDS, Subfiles, DB2 for i, and SQL. Currently, I work at Nalashaa supporting manufacturing systems, with prior experience at Mphasis, Optum, and Seneca Global. My background aligns directly with your requirement for 5+ years in AS/400 IBM iSeries development. I am based in Hyderabad and ready to contribute to your team immediately. Please find my resume attached for your review. I look forward to the opportunity to discuss my qualifications further.\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "56839ba75600be85",
+      "title": "As400 Developer",
+      "company": "Cloudxtreme Technologies Private Limited",
+      "location": "Hyderabad, Bengaluru",
+      "url": "https://www.foundit.in/job/as400-developer-cloudxtreme-technologies-private-limited-hyderabad-secunderabad-telangana-39645558",
+      "source": "foundit.in",
+      "summary": "Develop and maintain IBM i applications using RPGLE, ILE, CLLE and DB2/400; design modular code, debug and optimize performance, and provide production support.",
+      "posted_text": "8 days ago",
+      "posted_date": "2026-12-04",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12T17:22:06.940043468+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Excellent match on all listed technical skills (RPGLE, CLLE, DB2).",
+        "Location includes Hyderabad, a preferred city.",
+        "Role title aligns perfectly with target roles."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CLLE",
+        "DB2 for i",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the As400 Developer position at Cloudxtreme Technologies. With seven years of dedicated experience as a Senior IBM i Developer, I possess the precise technical expertise required to develop and maintain robust applications using RPGLE, ILE, CLLE, and DB2 for i.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements on IBM i, specifically focusing on order entry, pricing, inventory, and reporting systems. I am proficient in writing modular code, debugging complex issues, and optimizing performance to ensure system reliability. My background includes coordinating closely with business stakeholders to align technical solutions with operational needs.\n\nPrior to this, I worked with Mphasis, Optum, and Seneca Global, gaining diverse experience across logistics, pharmacy-claims, and food-industry sectors. This breadth of experience has refined my ability to handle production support and job scheduling effectively. I am eager to bring my skills in free-format RPG, SQLRPGLE, and DDS subfiles to Cloudxtreme Technologies to contribute to your engineering team.\n\nI am based in Hyderabad and am ready to discuss how my background aligns with your requirements. Thank you for your time and consideration.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for As400 Developer Position",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the As400 Developer role at Cloudxtreme Technologies. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. I have extensive experience in production support, performance optimization, and maintaining order entry and inventory systems for manufacturing and logistics clients.\n\nMy background includes working with Nalashaa, Mphasis, and Optum, where I developed modular code and coordinated with stakeholders to enhance system reliability. I am based in Hyderabad and am eager to contribute my technical skills to your team.\n\nPlease find my resume attached for your review. I look forward to the opportunity to discuss how my experience aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "770c94284104cbf9",
       "title": "RPG Engineer (iSeries/AS400) - REMOTE",
       "company": "DriveTime",
@@ -163,9 +212,9 @@
       "missing_skills": [
         "RPG III"
       ],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Engineer (iSeries/AS400) position at DriveTime. With seven years of professional experience as a Senior IBM i Developer, I have dedicated my career to supporting and modernizing core systems using RPG IV, SQLRPGLE, and DB2 for i. My technical background aligns directly with your requirement for engineers who can maintain and enhance legacy AS/400 environments while ensuring operational stability.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, working with the Fabricut client. In this role, I manage production support and enhancements for order entry, pricing, inventory, and reporting systems. I utilize CL and CLLE for job scheduling and system automation, ensuring seamless integration between business processes and technical infrastructure. My experience spans diverse industries, including manufacturing, logistics, and pharmacy-claims, where I have consistently coordinated with business stakeholders to deliver reliable solutions. I am proficient in DDS and subfiles, allowing me to build robust user interfaces that meet specific business needs.\n\nI am eager to bring my expertise in IBM i development to DriveTime, contributing to the modernization of your core systems. I am available for remote work and would welcome the opportunity to discuss how my skills in RPG and DB2 can support your team’s goals.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: RPG Engineer (iSeries/AS400) - REMOTE",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the RPG Engineer (iSeries/AS400) position at DriveTime. With seven years of experience as a Senior IBM i Developer, I specialize in RPG IV, SQLRPGLE, and DB2 for i. I have extensive experience supporting and enhancing core systems for order entry, pricing, and inventory across manufacturing and logistics sectors. My background includes managing production support and coordinating with stakeholders to ensure system reliability. I am comfortable working remotely and am eager to contribute to your team’s modernization efforts. Please find my resume attached for your review. I look forward to the possibility of discussing how my skills align with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "0cd86bd8b16495c3",
@@ -199,9 +248,9 @@
         "SEU",
         "SDA"
       ],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS 400 Software Engineer RPG Developer position at Honeybee Tech Solutions Private Limited. With seven years of dedicated experience as a Senior IBM i Developer, I possess the precise technical expertise required to develop, debug, and support your applications.\n\nMy professional background is built on deep proficiency in IBM i, AS/400, RPGLE, CLLE, and DB2 for i. Currently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and enhancements for manufacturing systems. I have extensive hands-on experience with order entry, pricing, inventory, and reporting modules, ensuring system stability and efficiency. My career has spanned diverse industries, including logistics with FedEx, pharmacy-claims with Optum, and food manufacturing with TreeHouse Foods. This variety has sharpened my ability to coordinate closely with business stakeholders and deliver robust solutions.\n\nI am particularly drawn to this role because it aligns perfectly with my core competencies in RPGLE development and production support. I am eager to bring my technical skills and problem-solving approach to your team in Hyderabad. I am confident that my background in maintaining critical business applications will allow me to contribute immediately to your project goals.\n\nThank you for considering my application. I look forward to the possibility of discussing how my experience fits your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS 400 Software Engineer RPG Developer",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the AS 400 Software Engineer RPG Developer role at Honeybee Tech Solutions. With seven years of experience as a Senior IBM i Developer, I specialize in RPGLE, CLLE, and DB2 for i. My recent work involves production support and enhancements for manufacturing systems, focusing on order entry, pricing, and inventory. I have successfully managed these technologies across logistics, pharmacy, and food industry clients. I am based in Hyderabad and am eager to contribute my expertise in debugging and supporting IBM i applications to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss how my background aligns with your requirements.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "cbd1d6254d36947f",
@@ -229,6 +278,41 @@
         "DB2 for i"
       ],
       "missing_skills": [],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "5fc105bcd5741797",
+      "title": "AS400 Developer",
+      "company": "IDESLABS",
+      "location": "Hyderabad",
+      "url": "https://www.foundit.in/job/as400-developer-ideslabs-hyderabad-secunderabad-telangana-38570478",
+      "source": "foundit.in",
+      "summary": "Work on AS400 with I5250 and Presto, using modern RPG, RPGLE, CLLE and DB2/400; develop applications, write complex SQL, and handle change‑management tools.",
+      "posted_text": "14 hours ago",
+      "posted_date": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12T17:22:06.940043468+00:00",
+      "link_status": "unverified",
+      "score": 90,
+      "city_match": true,
+      "reasons": [
+        "Strong match on RPGLE, CLLE, and DB2 skills.",
+        "Location is Hyderabad, a preferred city.",
+        "Job requires I5250 and Presto, which are not explicitly listed in the candidate's skills."
+      ],
+      "matched_skills": [
+        "AS/400",
+        "RPGLE",
+        "CLLE",
+        "DB2 for i",
+        "SQL"
+      ],
+      "missing_skills": [
+        "I5250",
+        "Presto"
+      ],
       "cover_letter": null,
       "email_subject": null,
       "email_body": null
@@ -304,6 +388,40 @@
       "email_body": null
     },
     {
+      "id": "a416e2327e4847b5",
+      "title": "As400 Developer",
+      "company": "Cognizant",
+      "location": "Hyderabad, Bengaluru, Chennai",
+      "url": "https://www.foundit.in/job/as400-developer-cognizant-hyderabad-secunderabad-telangana-70107016",
+      "source": "foundit.in",
+      "summary": "Design, enhance and maintain enterprise applications on IBM i using RPGLE, AS400 RPG, DB2 400 and COBOL; develop robust solutions, optimize DB2, provide production support and collaborate in a hybrid work model.",
+      "posted_text": "48 minutes ago",
+      "posted_date": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12T17:22:06.940043468+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong match on core IBM i skills (RPGLE, DB2).",
+        "Location includes Hyderabad, which is a preferred city.",
+        "Missing COBOL experience, which is required for the role."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "DB2 for i",
+        "Production support"
+      ],
+      "missing_skills": [
+        "COBOL"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
       "id": "23a7aafac9395d74",
       "title": "AS400 Developer",
       "company": "NS Global Corporation",
@@ -336,6 +454,40 @@
         "RLU",
         "PDM",
         "Retail domain knowledge"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "45f565f37576f637",
+      "title": "AS400 Developer",
+      "company": "Heptarc Technology Solutions Private Limited",
+      "location": "Remote",
+      "url": "https://www.foundit.in/job/as400-developer-heptarc-technology-solutions-private-limited-remote-70095899",
+      "source": "foundit.in",
+      "summary": "Extract and map data from IBM i (AS400) systems, using DB2 for i, SQL, DDS and RPG/CL reading; focus on data extraction, conversion and documentation for migration to Snowflake.",
+      "posted_text": "3 hours ago",
+      "posted_date": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_checked": "2026-12-12T17:22:06.940043468+00:00",
+      "link_status": "unverified",
+      "score": 80,
+      "city_match": true,
+      "reasons": [
+        "Good match on DB2, SQL, and DDS skills.",
+        "Location is Remote, which is a preferred option.",
+        "Role focuses on data extraction/migration, which is a specific niche not explicitly highlighted in the candidate's summary."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "DB2 for i",
+        "SQL",
+        "DDS"
+      ],
+      "missing_skills": [
+        "Snowflake"
       ],
       "cover_letter": null,
       "email_subject": null,
