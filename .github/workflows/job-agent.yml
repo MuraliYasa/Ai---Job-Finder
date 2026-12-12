@@ -24,6 +24,7 @@ concurrency:
 jobs:
   agent:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     env:
       MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
       WA_PHONE: ${{ secrets.WA_PHONE }}
