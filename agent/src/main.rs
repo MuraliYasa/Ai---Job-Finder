@@ -100,6 +100,7 @@ async fn main() -> Result<()> {
     // 5a. Merge + de-duplicate
     let mut seen_ids: HashSet<String> = store.jobs.iter().map(|j| j.id.clone()).collect();
     let mut seen_keys: HashSet<String> = store.jobs.iter().map(|j| clean::dedupe_key(&j.title, &j.company)).collect();
+    let mut new_ids: HashSet<String> = HashSet::new();
     let excluded: Vec<String> = profile.search.exclude_title_words.iter().map(|w| w.to_lowercase()).collect();
     for r in raw {
         let Some(url) = clean::normalize_url(&r.url) else { continue };
@@ -115,6 +116,7 @@ async fn main() -> Result<()> {
         }
         seen_ids.insert(id.clone());
         seen_keys.insert(key);
+        new_ids.insert(id.clone());
         let posted_date = r.posted.as_deref().and_then(|p| clean::parse_posted(p, today)).map(|d| d.to_string());
         store.jobs.push(Job {
             id,
@@ -261,5 +263,71 @@ async fn main() -> Result<()> {
     store.runs.insert(0, log);
     store.runs.truncate(30);
     store.save(&store_path)?;
+
+    // 8. Alert text for email / WhatsApp (sent by the workflow; never committed)
+    let mut hits: Vec<&Job> = store
+        .jobs
+        .iter()
+        .filter(|j| new_ids.contains(&j.id) && j.score.unwrap_or(0) >= profile.notify.min_score)
+        .collect();
+    hits.sort_by_key(|j| std::cmp::Reverse(j.score));
+    let count = hits.len();
+    let notify_path = std::env::var("NOTIFY_FILE").unwrap_or_else(|_| "notify.txt".into());
+    if count > 0 {
+        std::fs::write(&notify_path, alert_text(&hits, &profile))?;
+        println!("Alert written: {count} new match(es)");
+    } else {
+        let _ = std::fs::remove_file(&notify_path);
+    }
+    if let Ok(env_file) = std::env::var("GITHUB_ENV") {
+        use std::io::Write;
+        if let Ok(mut f) = std::fs::OpenOptions::new().append(true).open(env_file) {
+            let _ = writeln!(f, "NOTIFY_COUNT={count}");
+        }
+    }
     Ok(())
+}
+
+fn alert_text(hits: &[&Job], p: &Profile) -> String {
+    let cut = |s: &str, n: usize| {
+        if s.chars().count() > n { format!("{}…", s.chars().take(n).collect::<String>()) } else { s.to_string() }
+    };
+    let mut t = format!(
+        "Job Agent: {} new match{}\n",
+        hits.len(),
+        if hits.len() == 1 { "" } else { "es" }
+    );
+    for j in hits.iter().take(p.notify.max_items) {
+        t.push_str(&format!(
+            "\n{} | {}\n{} · {}{}\n{}\n",
+            j.score.unwrap_or(0),
+            cut(&j.title, 70),
+            cut(&j.company, 40),
+            cut(&j.location, 40),
+            if j.cover_letter.is_some() { " · letter ready" } else { "" },
+            j.url
+        ));
+    }
+    if hits.len() > p.notify.max_items {
+        t.push_str(&format!("\n+{} more on the dashboard\n", hits.len() - p.notify.max_items));
+    }
+    if !p.notify.dashboard_url.is_empty() {
+        t.push_str(&format!("\nDashboard: {}\n", p.notify.dashboard_url));
+    }
+    t
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn alert() {
+        let mut p = Profile::default();
+        p.notify = config::NotifyCfg { min_score: 70, max_items: 1, dashboard_url: "https://x.github.io/y/".into() };
+        let a = Job { title: "AS400 Developer".into(), company: "Acme".into(), location: "Hyderabad".into(), url: "https://e.com/1".into(), score: Some(91), cover_letter: Some("x".into()), ..Default::default() };
+        let b = Job { title: "RPG Dev".into(), score: Some(80), ..Default::default() };
+        let t = alert_text(&[&a, &b], &p);
+        println!("{t}");
+        assert!(t.contains("2 new matches") && t.contains("91 | AS400 Developer") && t.contains("+1 more") && t.contains("Dashboard"));
+    }
 }

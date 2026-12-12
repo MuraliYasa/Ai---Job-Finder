@@ -67,6 +67,23 @@ impl Default for ModelPrefs {
     }
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(default)]
+pub struct NotifyCfg {
+    /// Only new jobs at or above this score are sent by email/WhatsApp.
+    pub min_score: u8,
+    /// Max jobs listed in one alert.
+    pub max_items: usize,
+    /// Link added at the end of each alert.
+    pub dashboard_url: String,
+}
+
+impl Default for NotifyCfg {
+    fn default() -> Self {
+        Self { min_score: 70, max_items: 5, dashboard_url: String::new() }
+    }
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]
 #[serde(default)]
 pub struct Profile {
@@ -84,6 +101,7 @@ pub struct Profile {
     pub education: String,
     pub search: SearchCfg,
     pub models: ModelPrefs,
+    pub notify: NotifyCfg,
 }
 
 impl Profile {
