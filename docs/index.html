@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Job Agent</title>
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>Job Agent</h1>
+      <p id="meta" class="muted">Loading…</p>
+    </div>
+    <button id="refresh" class="icon-btn" aria-label="Refresh">↻</button>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="filters">
+    <input id="q" type="search" placeholder="Search title, company, skill…" autocomplete="off">
+    <div class="row">
+      <label class="score-filter">Min score <output id="minOut">50</output>
+        <input id="min" type="range" min="0" max="100" step="5" value="50">
+      </label>
+    </div>
+    <div class="chips" id="tabs">
+      <button data-tab="all" class="chip on">All</button>
+      <button data-tab="city">My cities</button>
+      <button data-tab="new">New today</button>
+      <button data-tab="letters">Letters ready</button>
+      <button data-tab="applied">Applied</button>
+    </div>
+  </section>
+
+  <main id="list" aria-live="polite"></main>
+
+  <details class="runs">
+    <summary>Run history</summary>
+    <div id="runs"></div>
+  </details>
+
+  <dialog id="sheet">
+    <form method="dialog" class="sheet">
+      <div class="sheet-head">
+        <h2 id="sheetTitle"></h2>
+        <button class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <pre id="sheetBody"></pre>
+      <div class="sheet-actions">
+        <button type="button" id="sheetCopy" class="btn primary">Copy</button>
+        <a id="sheetMail" class="btn" hidden>Open in mail app</a>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
