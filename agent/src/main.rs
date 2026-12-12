@@ -89,6 +89,10 @@ async fn main() -> Result<()> {
             let t = &targets[(store.rotation + k) % targets.len()];
             println!("Searching {}", t.label());
             log.targets.push(t.label());
+            if k > 0 {
+                // Free tier allows ~8K tokens/minute per model; one browser search can use most of it.
+                tokio::time::sleep(std::time::Duration::from_secs(45)).await;
+            }
             match search::run_search(g, &search_models, &profile, t, &today.to_string()).await {
                 Ok(found) => {
                     println!("  {} results", found.len());

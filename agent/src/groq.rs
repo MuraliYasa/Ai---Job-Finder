@@ -6,9 +6,9 @@ use std::collections::HashSet;
 use std::sync::Mutex;
 use std::time::Duration;
 
-/// Longest rate-limit wait we sit through. Anything longer means the model's
+/// Longest rate-limit wait we sit through (one per-minute window). Anything longer means the model's
 /// daily/minute budget is spent — switch model instead of burning Actions minutes.
-const MAX_WAIT_SECS: f64 = 30.0;
+const MAX_WAIT_SECS: f64 = 65.0;
 
 pub struct Groq {
     http: reqwest::Client,
