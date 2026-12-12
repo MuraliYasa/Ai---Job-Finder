@@ -1,0 +1,70 @@
+name: Job Agent
+
+on:
+  schedule:
+    # GitHub cron is UTC. IST = UTC+5:30.
+    - cron: "30 4 * * *"   # 10:00 AM IST
+    - cron: "30 7 * * *"   #  1:00 PM IST
+    - cron: "30 10 * * *"  #  4:00 PM IST
+    - cron: "30 14 * * *"  #  8:00 PM IST
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["docs/**", "!docs/data/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: job-agent
+  cancel-in-progress: false
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        if: github.event_name != 'push'
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache build
+        if: github.event_name != 'push'
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: agent
+
+      - name: Run agent
+        if: github.event_name != 'push'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: cargo run --release --manifest-path agent/Cargo.toml -- profile.json docs/data/jobs.json
+
+      - name: Save results to repo
+        if: github.event_name != 'push'
+        run: |
+          git config user.name  "job-agent"
+          git config user.email "job-agent@users.noreply.github.com"
+          git add docs/data/jobs.json
+          git diff --cached --quiet && exit 0
+          git commit -m "jobs: update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: agent
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
