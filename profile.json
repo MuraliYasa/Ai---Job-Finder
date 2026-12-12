@@ -75,6 +75,11 @@
     "letters_per_run": 3,
     "exclude_title_words": ["intern", "trainee"]
   },
+  "notify": {
+  "min_score": 70,
+  "max_items": 5,
+  "dashboard_url": "https://muraliyasa.github.io/Ai---Job-Finder/"
+},
   "models": {
     "search": ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
     "score": ["qwen/qwen3-32b"]
