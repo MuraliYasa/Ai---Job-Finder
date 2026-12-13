@@ -1,11 +1,29 @@
 {
-  "updated_at": "2026-12-12T17:53:20.385413540+00:00",
-  "rotation": 9,
+  "updated_at": "2026-12-13T05:49:58.629713893+00:00",
+  "rotation": 2,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-13T05:49:58.629713893+00:00",
+      "targets": [
+        "careers: HCLTech, Infosys, TCS",
+        "linkedin.com/jobs",
+        "naukri.com"
+      ],
+      "found": 4,
+      "new": 0,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 0,
+      "letters": 2,
+      "notes": [
+        "letters failed: letter writer returned no JSON"
+      ]
+    },
     {
       "at": "2026-12-12T17:53:20.385413540+00:00",
       "targets": [
@@ -397,9 +415,9 @@
         "RPGLE"
       ],
       "missing_skills": [],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the As400 Developer position at Randomtrees. With seven years of dedicated experience as a Senior IBM i Developer, I possess the specialized expertise required to design, develop, and maintain robust RPG-based applications on IBM i platforms.\n\nMy technical foundation is built on deep proficiency in IBM i, AS/400, RPG IV, and RPGLE. Currently, I serve as a Senior Software Engineer at Nalashaa for Fabricut, where I manage production support and enhancements using RPGLE, CL, and DB2 for i. I have extensive hands-on experience with order entry, pricing, inventory, and reporting systems, directly aligning with your need to lead enhancements in supply chain systems. My background also includes significant work in modernizing legacy code and ensuring system stability through rigorous testing and production support.\n\nPreviously, I contributed to critical systems for FedEx, Optum, and TreeHouse Foods, further refining my ability to coordinate closely with business stakeholders and deliver reliable solutions. I am eager to bring my expertise in SQLRPGLE, DDS, and job scheduling to Randomtrees to help modernize your legacy RPG codebase. I am based in Hyderabad and am fully available for remote work.\n\nI look forward to the possibility of discussing how my skills can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for As400 Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the As400 Developer position at Randomtrees. With seven years of experience specializing in IBM i, AS/400, RPG IV, and RPGLE, I have a strong track record in developing and maintaining supply chain and inventory systems. My recent role involves leading production support and enhancements for manufacturing clients, directly aligning with your requirements for legacy modernization and system stability.\n\nI am based in Hyderabad and am comfortable working remotely. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my technical background in RPGLE, CL, and DB2 for i can contribute to your team's success.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "6852c689b3855bd2",
@@ -436,9 +454,9 @@
         "RLU",
         "PDM"
       ],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 / IBM i Developer (RPG/RPGLE) position at ZettaMine Labs. With seven years of dedicated experience as a Senior IBM i Developer, I possess the precise technical foundation your team requires, including deep proficiency in RPGLE, CL, CLLE, DB2 for i, and SQL.\n\nIn my current role at Nalashaa, supporting Fabricut, I manage production support and enhancements for critical order entry, pricing, inventory, and reporting systems. This role has sharpened my ability to coordinate closely with business stakeholders to ensure system reliability and efficiency. My background spans diverse industries, including logistics with FedEx, pharmacy claims with Optum, and food manufacturing with TreeHouse Foods. This variety has provided me with a robust understanding of inventory order fulfillment and complex operational workflows on the IBM i platform.\n\nI am particularly drawn to ZettaMine Labs because of the opportunity to apply my expertise in RPGLE and DB2 for i to drive meaningful improvements in your systems. I am confident that my hands-on experience with production support and my strong command of the AS/400 environment make me a suitable candidate for this role. I am eager to bring my technical skills and collaborative approach to your team.\n\nThank you for considering my application.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400 / IBM i Developer",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 / IBM i Developer (RPG/RPGLE) position at ZettaMine Labs. With seven years of experience specializing in IBM i, RPGLE, CL, and DB2 for i, I have extensive hands-on experience with inventory, order entry, and reporting systems. Currently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and enhancements for manufacturing clients. My background includes roles with FedEx, Optum, and TreeHouse Foods, providing me with a broad perspective on logistics and operational systems.\n\nI am confident that my technical skills in RPGLE and SQL align well with your requirements. Please find my resume attached for your review. I would welcome the opportunity to discuss how my experience can benefit ZettaMine Labs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "a416e2327e4847b5",
