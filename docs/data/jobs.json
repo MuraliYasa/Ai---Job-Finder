@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-13T19:22:06.305897852+00:00",
-  "rotation": 5,
+  "updated_at": "2026-12-13T23:00:20.107598110+00:00",
+  "rotation": 8,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-13T23:00:20.107598110+00:00",
+      "targets": [
+        "instahyre.com",
+        "shine.com",
+        "dice.com"
+      ],
+      "found": 6,
+      "new": 5,
+      "dropped_dead": 5,
+      "dropped_old": 0,
+      "dropped_dupes": 1,
+      "scored": 0,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-13T19:22:06.305897852+00:00",
       "targets": [
@@ -511,9 +527,9 @@
       "missing_skills": [
         "Snowflake"
       ],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at Heptarc Technology Solutions. With seven years of experience as a Senior IBM i Developer, I possess the specific technical expertise required to extract and map data from AS/400 systems for migration projects.\n\nMy core proficiency lies in IBM i, AS/400, DB2 for i, SQL, and DDS. In my current role at Nalashaa, I manage production support and enhancements using RPGLE, CL, and DB2 for i, focusing on order entry, pricing, and inventory systems. I have extensive experience reading and interpreting RPG and CL code to understand data structures, which is critical for accurate data extraction and conversion. My background includes working with complex manufacturing and logistics environments, where I coordinate closely with business stakeholders to ensure data integrity and system reliability.\n\nI am confident that my hands-on experience with DDS and SQLRPGLE will allow me to effectively document and convert legacy data for your Snowflake migration initiative. I am eager to bring my technical skills and attention to detail to Heptarc Technology Solutions.\n\nThank you for your time and consideration.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400 Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the AS400 Developer position at Heptarc Technology Solutions. With seven years of experience in IBM i development, I specialize in DB2 for i, SQL, DDS, and RPGLE. My recent work involves extracting and mapping data from AS/400 systems for production support and enhancement, directly aligning with your migration requirements. I am proficient in reading RPG and CL code to facilitate data conversion and documentation. I am based in Hyderabad and available for remote work. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills can support your data migration goals.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "483e6b0d186c11fd",
