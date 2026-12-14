@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-14T05:12:11.803426419+00:00",
-  "rotation": 4,
+  "updated_at": "2026-12-14T21:23:21.564118717+00:00",
+  "rotation": 7,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-14T21:23:21.564118717+00:00",
+      "targets": [
+        "glassdoor.co.in",
+        "instahyre.com",
+        "shine.com"
+      ],
+      "found": 6,
+      "new": 6,
+      "dropped_dead": 3,
+      "dropped_old": 0,
+      "dropped_dupes": 0,
+      "scored": 3,
+      "letters": 3,
+      "notes": []
+    },
     {
       "at": "2026-12-14T05:12:11.803426419+00:00",
       "targets": [
@@ -205,6 +221,40 @@
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer Support position at Capgemini. With seven years of experience as a Senior IBM i Developer, I specialize in ILE RPG, CLLE, and production support for AS400 systems. My recent role involves managing production support, troubleshooting, and automation for manufacturing clients, directly aligning with your requirements for file intercommunication and system stability.\n\nI have a strong track record of enhancing order entry, pricing, and inventory systems using RPGLE and DB2 for i. I am confident my technical skills and experience in coordinating with stakeholders will add value to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss how my background fits your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "d50c7d4bf2b4b304",
+      "title": "AS400 Developer",
+      "company": "Capgemini",
+      "location": "Hyderabad",
+      "url": "https://www.instahyre.com/job-477359-as400-developer-at-capgemini-hyderabad",
+      "source": "instahyre.com",
+      "summary": "5+ years of hands‑on experience in AS400/IBM iSeries, RPG ILE, RPGLE, SQLRPG, DB2/SQL and CL. Strong analytical, communication and team skills required.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match on core IBM i skills (RPGLE, SQLRPG, DB2, CL).",
+        "Location (Hyderabad) matches preferred cities.",
+        "Experience (7 years) meets the 5+ years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "SQLRPGLE",
+        "CL",
+        "DB2 for i",
+        "SQL"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at Capgemini. With seven years of professional experience specializing in IBM i and AS/400 environments, I possess the exact technical foundation required for this role. My core expertise includes RPGLE, SQLRPGLE, CL, and DB2 for i, which aligns directly with your requirements for hands-on development and production support.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. In this role, I manage production enhancements and coordinate closely with business stakeholders to optimize order entry, pricing, inventory, and reporting systems. My background also includes significant tenure at Mphasis, Optum, and Seneca Global, where I delivered robust solutions across logistics, pharmacy-claims, and food-industry sectors. This diverse experience has honed my analytical skills and ability to communicate effectively with cross-functional teams.\n\nI am based in Hyderabad and am eager to bring my proficiency in legacy system maintenance and modernization to Capgemini. I am confident that my technical depth and stakeholder management skills will allow me to contribute immediately to your team’s success. I look forward to the possibility of discussing how my background fits your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400 Developer Position",
+      "email_body": "Dear Hiring Manager,\n\nI am submitting my application for the AS400 Developer role at Capgemini. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, CL, and DB2 for i. My recent work involves production support and system enhancements for manufacturing clients, focusing on order entry, inventory, and reporting systems. I have a strong track record of coordinating with business stakeholders to deliver reliable technical solutions. I am based in Hyderabad and am eager to contribute my technical expertise to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss my qualifications further.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "b6893182ba7bca88",
       "title": "AS400 + RPG Developers",
       "company": "Tekskills",
@@ -215,7 +265,7 @@
       "posted_text": "2 weeks ago",
       "posted_date": "2026-11-28",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -252,7 +302,7 @@
       "posted_text": "Few hours ago",
       "posted_date": "2026-12-12",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -291,7 +341,7 @@
       "posted_text": "8 days ago",
       "posted_date": "2026-12-04",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -324,7 +374,7 @@
       "posted_text": "21 hours ago",
       "posted_date": "2026-12-12",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -351,6 +401,41 @@
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 RPGLE Developer role at ASCII Group LLC. With seven years of experience in IBM i development, I specialize in RPGLE (ILE and Free Format), CLLE, DB2 for i, SQL, and subfile programming. My recent work involves production support and enhancements for manufacturing systems, coordinating closely with stakeholders to ensure operational efficiency. I have successfully maintained critical applications for clients in logistics, healthcare, and food industries. I am confident my technical background aligns well with your requirements for this position. Please find my resume attached for your review. I would welcome the opportunity to discuss how my experience can benefit your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "9fae03077dc86a15",
+      "title": "Software Developer - IBM iSERIES AS400",
+      "company": "FIS",
+      "location": "Hyderabad",
+      "url": "https://www.instahyre.com/job-281983-software-developer-ibm-iseries-as400-at-fis-3-hyderabad",
+      "source": "instahyre.com",
+      "summary": "5‑10 years of experience with IBM iSeries (AS/400), RPG, COBOL/CL, DB2/400 and SQL. Responsibilities include design, development, testing and production support of AS400 applications.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
+      "link_status": "unverified",
+      "score": 90,
+      "city_match": true,
+      "reasons": [
+        "Excellent match on IBM i/AS400 skills (RPG, CL, DB2, SQL).",
+        "Location (Hyderabad) matches preferred cities.",
+        "Candidate's 7 years of experience fits the 5-10 years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPG IV",
+        "CL",
+        "DB2 for i",
+        "SQL"
+      ],
+      "missing_skills": [
+        "COBOL"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Software Developer - IBM iSERIES AS400 position at FIS in Hyderabad. With seven years of professional experience as a Senior IBM i Developer, I possess the specific technical expertise required for this role, including deep proficiency in IBM i, AS/400, RPG IV, CL, DB2 for i, and SQL.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My work involves production support and enhancements on IBM i using RPGLE, CL, and DB2 for i. I have extensive hands-on experience designing, developing, and maintaining critical business systems, specifically focusing on order entry, pricing, inventory, and reporting modules. My background includes coordinating closely with business stakeholders to ensure technical solutions align with operational needs. Prior to this, I contributed to logistics and pharmacy-claims projects at Mphasis and Optum, further solidifying my ability to manage complex AS/400 application lifecycles from design through to production support.\n\nI hold a B.Tech in Computer Science and Engineering from JNTU Hyderabad. I am confident that my technical skills in RPGLE and SQL, combined with my experience in production support and job scheduling, make me a strong candidate for your team. I am eager to bring my expertise to FIS and contribute to the stability and enhancement of your AS/400 applications.\n\nSincerely,\n\nMurali Krishna Yasa",
+      "email_subject": "Application: Software Developer - IBM iSERIES AS400",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the Software Developer - IBM iSERIES AS400 role at FIS. I have seven years of experience as an IBM i Developer, specializing in RPG IV, CL, DB2 for i, and SQL. Currently, I work as a Senior Software Engineer at Nalashaa, where I manage production support and enhancements for manufacturing systems, including order entry, pricing, and inventory modules. My background includes significant work with AS/400 applications across logistics and healthcare sectors. I am based in Hyderabad and am ready to contribute to your team’s development and support efforts. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills align with your needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "0cd86bd8b16495c3",
       "title": "AS 400 Software Engineer RPG Developer",
       "company": "Honeybee Tech Solutions Private Limited",
@@ -361,7 +446,7 @@
       "posted_text": "3 days ago",
       "posted_date": "2026-12-09",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "live",
       "score": 90,
       "city_match": true,
@@ -397,7 +482,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "unverified",
       "score": 90,
       "city_match": true,
@@ -427,7 +512,7 @@
       "posted_text": "14 hours ago",
       "posted_date": "2026-12-12",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "unverified",
       "score": 90,
       "city_match": true,
@@ -486,6 +571,41 @@
       "email_body": "I am submitting my application for the Custom Software Engineer position. With seven years of experience as a Senior IBM i Developer, I specialize in RPGLE, ILE CL, and DB2 for i. My recent work involves production support and enhancements for manufacturing systems, focusing on order entry, pricing, and inventory management. I have a strong background in maintaining AS/400 applications across various industries. I am confident my technical skills align well with your requirements. Please find my resume attached for your review. I look forward to the opportunity to discuss how my experience can benefit your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "c22ca7bec2875602",
+      "title": "Senior Software Engineer (AS400)",
+      "company": "Pennant Technologies",
+      "location": "Hyderabad",
+      "url": "https://www.instahyre.com/job-479470-senior-software-engineer-as400-at-pennant-technologies-hyderabad",
+      "source": "instahyre.com",
+      "summary": "2‑6 years of I‑Series/AS400 development and support experience, proficient in ILE RPG, CLLE, DB2/400, SQL and core banking application maintenance.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Good match on AS400 development skills (ILE RPG, CLLE, DB2, SQL).",
+        "Location (Hyderabad) matches preferred cities.",
+        "Candidate's 7 years of experience slightly exceeds the 2-6 years range."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPG IV",
+        "CLLE",
+        "DB2 for i",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Core banking application maintenance"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Senior Software Engineer (AS400) position at Pennant Technologies. With seven years of dedicated experience as an IBM i (AS/400) developer, I possess the technical depth and operational stability required for this role.\n\nMy professional background is built on proficiency in ILE RPG, CLLE, DB2 for i, and SQL. Since 2019, I have supported and enhanced critical business applications across manufacturing, logistics, and food industry clients. Currently, as a Senior Software Engineer at Nalashaa for Fabricut, I manage production support and enhancements using RPGLE, CL, and DB2 for i. I specialize in maintaining order entry, pricing, inventory, and reporting systems, ensuring high availability and data integrity. My work involves close coordination with business stakeholders to align technical solutions with operational needs.\n\nI have previously contributed to significant projects with FedEx, Optum, and TreeHouse Foods, where I applied my expertise in job scheduling, subfiles, and DDS. I am confident that my hands-on experience with AS/400 development and support aligns perfectly with Pennant Technologies’ requirements. I am eager to bring my skills in core application maintenance to your team.\n\nI look forward to the possibility of discussing how my background can benefit your organization.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for Senior Software Engineer (AS400)",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the Senior Software Engineer (AS400) role at Pennant Technologies. With seven years of experience in IBM i development, I offer strong proficiency in ILE RPG, CLLE, DB2 for i, and SQL. My recent work involves production support and enhancements for order entry and inventory systems, ensuring robust application maintenance. I have successfully managed similar technical responsibilities for clients in manufacturing and logistics sectors. I am confident my background in AS/400 development aligns well with your team’s needs. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills can contribute to your projects.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "3f438f9172aebd44",
       "title": "As400 Developer",
       "company": "Randomtrees",
@@ -496,7 +616,7 @@
       "posted_text": "2 weeks ago",
       "posted_date": "2026-11-28",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "live",
       "score": 85,
       "city_match": true,
@@ -527,7 +647,7 @@
       "posted_text": "2 weeks ago",
       "posted_date": "2026-11-28",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "live",
       "score": 85,
       "city_match": false,
@@ -566,7 +686,7 @@
       "posted_text": "48 minutes ago",
       "posted_date": "2026-12-12",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
@@ -632,7 +752,7 @@
       "posted_text": "6 days ago",
       "posted_date": "2026-12-06",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "live",
       "score": 80,
       "city_match": true,
@@ -670,7 +790,7 @@
       "posted_text": "3 hours ago",
       "posted_date": "2026-12-12",
       "first_seen": "2026-12-12",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "unverified",
       "score": 80,
       "city_match": true,
@@ -735,7 +855,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-13T19:22:06.305897852+00:00",
+      "last_checked": "2026-12-14T21:23:21.564118717+00:00",
       "link_status": "unverified",
       "score": 65,
       "city_match": true,
