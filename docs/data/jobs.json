@@ -1,11 +1,31 @@
 {
-  "updated_at": "2026-12-15T03:58:03.664714217+00:00",
-  "rotation": 0,
+  "updated_at": "2026-12-15T07:55:08.092745410+00:00",
+  "rotation": 3,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-15T07:55:08.092745410+00:00",
+      "targets": [
+        "linkedin.com/jobs",
+        "naukri.com",
+        "indeed.com"
+      ],
+      "found": 10,
+      "new": 6,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 6,
+      "letters": 0,
+      "notes": [
+        "letters failed: letter writer returned no JSON",
+        "letters failed: letter writer returned no JSON",
+        "letters failed: openai/gpt-oss-120b rate-limited (retry after 414s)"
+      ]
+    },
     {
       "at": "2026-12-15T03:58:03.664714217+00:00",
       "targets": [
@@ -172,6 +192,40 @@
     }
   ],
   "jobs": [
+    {
+      "id": "798c76acc0248f8a",
+      "title": "Rpg Developer",
+      "company": "Wipro",
+      "location": "Remote (Hiring office in Hyderabad)",
+      "url": "https://www.naukri.com/job-listings-rpg-developer-wipro-hyderabad-3-to-5-years-291026014744",
+      "source": "naukri.com",
+      "summary": "3‑5 years RPG/ILE experience, RPGLE, RDi, Embedded SQL/SQLRPGLE, DB2, production support and Agile/Scrum environment for a 6‑month contract.",
+      "posted_text": "1 week ago",
+      "posted_date": "2026-12-08",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "link_status": "live",
+      "score": 100,
+      "city_match": true,
+      "reasons": [
+        "Strong RPGLE and DB2 experience",
+        "Matches target role",
+        "Remote location fits"
+      ],
+      "matched_skills": [
+        "RPGLE",
+        "SQLRPGLE",
+        "DB2 for i",
+        "Production support"
+      ],
+      "missing_skills": [
+        "RDi",
+        "Agile/Scrum"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
     {
       "id": "0b229f2151d3e973",
       "title": "Support Engineer - AS400, RPGLE, CLLE & DB2",
@@ -417,6 +471,41 @@
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 RPGLE Developer role at ASCII Group LLC. With seven years of experience in IBM i development, I specialize in RPGLE (ILE and Free Format), CLLE, DB2 for i, SQL, and subfile programming. My recent work involves production support and enhancements for manufacturing systems, coordinating closely with stakeholders to ensure operational efficiency. I have successfully maintained critical applications for clients in logistics, healthcare, and food industries. I am confident my technical background aligns well with your requirements for this position. Please find my resume attached for your review. I would welcome the opportunity to discuss how my experience can benefit your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "b6d7349949e7090d",
+      "title": "Rpg Developer",
+      "company": "illumifin",
+      "location": "Hyderabad, Pune, Bengaluru (Hybrid)",
+      "url": "https://www.naukri.com/job-listings-rpg-developer-visara-human-capital-services-hyderabad-pune-bengaluru-7-to-12-years-120626024639",
+      "source": "naukri.com",
+      "summary": "Insurance domain role requiring RPG III, RPGLE, DDS, CLLE, DB2/400 and experience with service programs, subfiles and integration tools.",
+      "posted_text": "1 week ago",
+      "posted_date": "2026-12-08",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "link_status": "live",
+      "score": 90,
+      "city_match": true,
+      "reasons": [
+        "Excellent match for RPGLE, DDS, CLLE, and DB2.",
+        "Location (Hyderabad) is in preferred cities.",
+        "Seniority and experience align well."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "DDS",
+        "CLLE",
+        "DB2 for i",
+        "Subfiles"
+      ],
+      "missing_skills": [
+        "integration tools"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
       "id": "9fae03077dc86a15",
       "title": "Software Developer - IBM iSERIES AS400",
       "company": "FIS",
@@ -587,6 +676,39 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the iSeries Developer position at Y & L Consulting Inc. With seven years of dedicated experience as an IBM i (AS/400) developer, I have built a robust foundation in RPGLE, SQLRPGLE, CLLE, and DB2 for i. My background aligns closely with your requirement for experienced developers supporting modernization efforts on the IBM i platform.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for manufacturing systems. I specialize in developing and maintaining order entry, pricing, inventory, and reporting applications. My work involves close coordination with business stakeholders to ensure that technical solutions meet operational needs effectively. Prior to this, I gained diverse industry experience at Mphasis, Optum, and Seneca Global, further refining my ability to manage complex legacy systems and drive modernization initiatives.\n\nMy expertise in free-format RPG and DDS subfiles allows me to write efficient, maintainable code that supports critical business processes. I am eager to bring my technical proficiency and problem-solving skills to your team to support your pharmacy claims modernization goals. I am based in Hyderabad and available for remote work, ensuring seamless collaboration with your distributed team.\n\nThank you for considering my application. I look forward to the possibility of discussing how my experience can contribute to Y & L Consulting Inc.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for iSeries Developer Role",
       "email_body": "Dear Hiring Team,\n\nI am applying for the iSeries Developer position at Y & L Consulting Inc. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, CLLE, and DB2 for i. My background includes supporting modernization efforts and maintaining critical order entry and reporting systems for clients in manufacturing and logistics.\n\nI am confident that my technical skills and experience with AS/400 environments align well with your requirements. I am based in Hyderabad and fully available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background can support your team’s goals.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "770c94284104cbf9",
+      "title": "RPG Engineer (iSeries/AS400) - REMOTE",
+      "company": "DriveTime",
+      "location": "Tempe, AZ (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/senior-rpg-engineer-iseries-as400-remote-at-drivetime-4160162632",
+      "source": "linkedin.com/jobs",
+      "summary": "Seek an IBM iSeries RPG Engineer to support and modernize core systems, requiring 3+ years of RPG (III, IV, ILE, SQLRPGLE) and DB2 experience, plus CL and cloud integration knowledge.",
+      "posted_text": "2 days ago",
+      "posted_date": "2026-12-13",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong match for RPGLE, CL, and DB2 skills.",
+        "Remote location fits preference.",
+        "Missing cloud integration knowledge."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "CL",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "cloud integration"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
     },
     {
       "id": "8b7f237ef66ca22c",
@@ -866,6 +988,41 @@
       "email_body": "Dear Hiring Team,\n\nI am applying for the AS400 Developer position at Heptarc Technology Solutions. With seven years of experience in IBM i development, I specialize in DB2 for i, SQL, DDS, and RPGLE. My recent work involves extracting and mapping data from AS/400 systems for production support and enhancement, directly aligning with your migration requirements. I am proficient in reading RPG and CL code to facilitate data conversion and documentation. I am based in Hyderabad and available for remote work. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills can support your data migration goals.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "e05491beb5820da1",
+      "title": "IBM i Developer — RPG / Business Applications",
+      "company": "Grimco, Inc.",
+      "location": "Sunset Hills, MO",
+      "url": "https://www.linkedin.com/jobs/view/ibm-i-developer-%E2%80%94-rpg-business-applications-at-grimco-inc-4432428334",
+      "source": "linkedin.com/jobs",
+      "summary": "Develop and maintain free‑format ILE RPG and CL applications on IBM i, requiring 3‑5 years of experience, embedded SQL/DB2 skills, and familiarity with modern tooling like RDi or VS Code.",
+      "posted_text": "2 weeks ago",
+      "posted_date": "2026-12-01",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "link_status": "unverified",
+      "score": 75,
+      "city_match": false,
+      "reasons": [
+        "Strong match for free-format ILE RPG and CL.",
+        "Location (Sunset Hills, MO) is not in preferred cities or remote.",
+        "Missing specific tooling like RDi or VS Code."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "Free-format RPG",
+        "CL",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "RDi",
+        "VS Code"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
       "id": "93094c3f2ef43c8d",
       "title": "FBS SQL Developer",
       "company": "",
@@ -928,6 +1085,77 @@
         "Virtualization",
         "HA/DR design",
         "Ansible"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "ca3fc333e9fa6d75",
+      "title": "Opening For IBM iSeries developer",
+      "company": "Tekskills",
+      "location": "Hyderabad",
+      "url": "https://www.naukri.com/job-listings-opening-for-ibm-iseries-developer-tekskills-hyderabad-6-to-11-years-131026935667",
+      "source": "naukri.com",
+      "summary": "10+ years of IBM iSeries development, expertise in RPGLE, CLLE, ILE, DB2 for i, API/MQ integration and Agile/DevSecOps practices.",
+      "posted_text": "2 weeks ago",
+      "posted_date": "2026-12-01",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "link_status": "live",
+      "score": 60,
+      "city_match": true,
+      "reasons": [
+        "Candidate has 7 years experience, below the 10+ years required.",
+        "Location (Hyderabad) is in preferred cities.",
+        "Missing API/MQ integration and Agile/DevSecOps skills."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "CLLE",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "API/MQ integration",
+        "Agile/DevSecOps"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "989d65d85c0221da",
+      "title": "Freelance AS400 Architect",
+      "company": "Leading MNC",
+      "location": "Remote, India",
+      "url": "https://in.linkedin.com/jobs/view/freelance-as400-architect-at-leading-mnc-4445802976",
+      "source": "linkedin.com/jobs",
+      "summary": "Contract role for a senior AS400 architect with 10‑15 years of RPG, COBOL, CL, DB2 experience, focusing on modernization, ETL/ELT, and integration with Java/AWS/Azure.",
+      "posted_text": "2 days ago",
+      "posted_date": "2026-12-13",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "link_status": "unverified",
+      "score": 40,
+      "city_match": true,
+      "reasons": [
+        "Candidate has 7 years experience, below the 10-15 years required.",
+        "Missing COBOL, ETL/ELT, and Java/AWS/Azure skills.",
+        "Remote location fits preference."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "CL",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "COBOL",
+        "ETL/ELT",
+        "Java",
+        "AWS",
+        "Azure"
       ],
       "cover_letter": null,
       "email_subject": null,
