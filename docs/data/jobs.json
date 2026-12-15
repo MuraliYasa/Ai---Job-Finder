@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-15T07:55:08.092745410+00:00",
-  "rotation": 3,
+  "updated_at": "2026-12-15T11:36:02.764032228+00:00",
+  "rotation": 6,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-15T11:36:02.764032228+00:00",
+      "targets": [
+        "foundit.in",
+        "glassdoor.co.in",
+        "instahyre.com"
+      ],
+      "found": 5,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 1,
+      "letters": 3,
+      "notes": []
+    },
     {
       "at": "2026-12-15T07:55:08.092745410+00:00",
       "targets": [
@@ -222,9 +238,44 @@
         "RDi",
         "Agile/Scrum"
       ],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Developer position at Wipro. With seven years of professional experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, SQLRPGLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I am proficient in using CL and CLLE for job scheduling and system automation, ensuring stable operations in a high-demand environment. My background includes working with diverse clients such as FedEx, Optum, and TreeHouse Foods, where I consistently delivered reliable solutions for complex business processes.\n\nI have a proven track record of coordinating closely with business stakeholders to translate requirements into efficient technical solutions. My expertise in free-format RPG and DDS subfiles allows me to maintain and enhance legacy systems effectively. I am eager to bring my specialized skills in IBM i development and production support to Wipro, contributing to the success of your contract project.\n\nI am based in Hyderabad and available for remote work. I look forward to the opportunity to discuss how my experience can benefit your team.\n\nSincerely,\n\nMurali Krishna Yasa",
+      "email_subject": "Application for RPG Developer Role",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the RPG Developer position at Wipro. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, and DB2 for i. My recent role at Nalashaa involves production support and enhancements for manufacturing systems, focusing on order entry and inventory management. I have a strong background in maintaining stable production environments and collaborating with stakeholders to deliver reliable solutions.\n\nI am based in Hyderabad and available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills in RPG and production support align with your project needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "f592fa8a9452865f",
+      "title": "IBM i Developer",
+      "company": "Strongpoint",
+      "location": "India",
+      "url": "https://www.foundit.in/job/ibm-i-developer-strongpoint-india-69912435",
+      "source": "foundit.in",
+      "summary": "Develop and support IBM i/AS400 applications in the healthcare payer domain, focusing on RPG/RPGLE, CL/CLLE, DB2 for i, SQL, and quality‑measure reporting and production support.",
+      "posted_text": "6 hours ago",
+      "posted_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T11:36:02.764032228+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": false,
+      "reasons": [
+        "Direct match on core technologies: RPGLE, CL, and DB2 for i.",
+        "Role title 'IBM i Developer' is an exact match to the candidate's target roles.",
+        "Candidate has 7 years of experience, fitting the seniority level implied by the role."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "CLLE",
+        "DB2 for i",
+        "SQL",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the IBM i Developer position at Strongpoint. With seven years of experience as a Senior IBM i (AS/400) Developer, I have built a robust foundation in RPGLE, CL, CLLE, DB2 for i, and SQL. My background aligns directly with your requirement for developers who can handle both application development and production support within the healthcare payer domain.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for manufacturing systems. I manage critical order entry, pricing, inventory, and reporting modules, coordinating closely with business stakeholders to ensure system reliability. My technical expertise includes free-format RPG, SQLRPGLE, DDS, and subfiles, which I have applied across diverse industries including logistics, pharmacy-claims, and food manufacturing. This varied experience has honed my ability to troubleshoot complex issues and implement quality-measure reporting solutions efficiently.\n\nI am eager to bring my specialized skills in IBM i operations and RPG development to Strongpoint. I am confident that my hands-on experience with DB2 for i and CLLE will allow me to contribute immediately to your team’s goals. I look forward to the possibility of discussing how my background fits your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for IBM i Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the IBM i Developer position at Strongpoint. With seven years of experience in IBM i and AS/400 development, I specialize in RPGLE, CL, CLLE, DB2 for i, and SQL. My recent role involves production support and enhancements for order entry and reporting systems, directly matching your requirements for quality-measure reporting and operational stability.\n\nI have worked across healthcare, logistics, and manufacturing sectors, giving me a broad perspective on system reliability and stakeholder coordination. I am based in Hyderabad and am open to remote opportunities. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my technical skills can support your healthcare payer initiatives.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "0b229f2151d3e973",
@@ -501,9 +552,9 @@
       "missing_skills": [
         "integration tools"
       ],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Developer position at illumifin. With seven years of experience as a Senior IBM i Developer, I possess the specific technical expertise required for this role, including deep proficiency in RPGLE, DDS, CLLE, and DB2 for i.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting a manufacturing client. My work focuses on production support and enhancements for order entry, pricing, inventory, and reporting systems. I have extensive hands-on experience developing and maintaining complex subfiles and coordinating closely with business stakeholders to ensure system reliability and efficiency. My background spans diverse industries, including logistics, pharmacy-claims, and food manufacturing, where I have consistently delivered robust solutions using RPG IV and free-format RPG.\n\nYour requirement for expertise in service programs and subfiles aligns perfectly with my daily responsibilities. I am eager to bring my proven track record in IBM i development to illumifin, contributing to your insurance domain applications. I am based in Hyderabad and am available for hybrid work. I look forward to the possibility of discussing how my skills can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for RPG Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the RPG Developer position at illumifin. With seven years of experience in IBM i development, I specialize in RPGLE, DDS, CLLE, and DB2 for i. My recent role involves enhancing production systems for order entry and inventory, with a strong focus on subfiles and stakeholder coordination. I have worked across manufacturing, logistics, and healthcare sectors, ensuring system stability and performance. I am based in Hyderabad and ready to contribute to your insurance domain projects. Please find my resume attached for your review. I look forward to the opportunity to discuss my qualifications further.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "9fae03077dc86a15",
