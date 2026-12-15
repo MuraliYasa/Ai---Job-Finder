@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-14T21:23:21.564118717+00:00",
-  "rotation": 7,
+  "updated_at": "2026-12-15T03:58:03.664714217+00:00",
+  "rotation": 0,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-15T03:58:03.664714217+00:00",
+      "targets": [
+        "dice.com",
+        "careers: Kyndryl, Capgemini, Cognizant",
+        "careers: HCLTech, Infosys, TCS"
+      ],
+      "found": 4,
+      "new": 2,
+      "dropped_dead": 1,
+      "dropped_old": 0,
+      "dropped_dupes": 2,
+      "scored": 1,
+      "letters": 3,
+      "notes": []
+    },
     {
       "at": "2026-12-14T21:23:21.564118717+00:00",
       "targets": [
@@ -167,7 +183,7 @@
       "posted_text": "18 hours ago",
       "posted_date": "2026-12-14",
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-14T05:12:11.803426419+00:00",
+      "last_checked": "2026-12-15T03:58:03.664714217+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -199,7 +215,7 @@
       "posted_text": "8 days ago",
       "posted_date": "2026-12-06",
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-14T05:12:11.803426419+00:00",
+      "last_checked": "2026-12-15T03:58:03.664714217+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -537,6 +553,42 @@
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer position at IDESLABS. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. My recent work involves enhancing production systems for manufacturing clients, focusing on order entry, inventory, and complex SQL queries. I am based in Hyderabad and am eager to contribute my expertise in modern RPG and application development to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "b394ad71a9126ad1",
+      "title": "iSeries Developer",
+      "company": "Y & L Consulting Inc.",
+      "location": "Remote",
+      "url": "https://www.dice.com/job-detail/4ba6955b-f02c-4f9b-a8db-d97598a22401",
+      "source": "dice.com",
+      "summary": "Experienced RPG/RPGLE developer to support pharmacy claims modernization on IBM i (AS400). Requires 8+ years IBM i development, SQLRPGLE, CLLE, DB2, JSON and NCPDP standards.",
+      "posted_text": "4 days ago",
+      "posted_date": "2026-12-11",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15T03:58:03.664714217+00:00",
+      "link_status": "live",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong match on core IBM i and RPGLE skills",
+        "Location is Remote, which is in preferred_cities",
+        "Candidate has 7 years experience, slightly below the 8+ years requirement"
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "SQLRPGLE",
+        "CLLE",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "JSON",
+        "NCPDP standards"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the iSeries Developer position at Y & L Consulting Inc. With seven years of dedicated experience as an IBM i (AS/400) developer, I have built a robust foundation in RPGLE, SQLRPGLE, CLLE, and DB2 for i. My background aligns closely with your requirement for experienced developers supporting modernization efforts on the IBM i platform.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for manufacturing systems. I specialize in developing and maintaining order entry, pricing, inventory, and reporting applications. My work involves close coordination with business stakeholders to ensure that technical solutions meet operational needs effectively. Prior to this, I gained diverse industry experience at Mphasis, Optum, and Seneca Global, further refining my ability to manage complex legacy systems and drive modernization initiatives.\n\nMy expertise in free-format RPG and DDS subfiles allows me to write efficient, maintainable code that supports critical business processes. I am eager to bring my technical proficiency and problem-solving skills to your team to support your pharmacy claims modernization goals. I am based in Hyderabad and available for remote work, ensuring seamless collaboration with your distributed team.\n\nThank you for considering my application. I look forward to the possibility of discussing how my experience can contribute to Y & L Consulting Inc.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for iSeries Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the iSeries Developer position at Y & L Consulting Inc. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, CLLE, and DB2 for i. My background includes supporting modernization efforts and maintaining critical order entry and reporting systems for clients in manufacturing and logistics.\n\nI am confident that my technical skills and experience with AS/400 environments align well with your requirements. I am based in Hyderabad and fully available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background can support your team’s goals.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "8b7f237ef66ca22c",
       "title": "Custom Software Engineer",
       "company": "",
@@ -547,7 +599,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-14T05:12:11.803426419+00:00",
+      "last_checked": "2026-12-15T03:58:03.664714217+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
@@ -720,7 +772,7 @@
       "posted_text": "a day ago",
       "posted_date": "2026-12-13",
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-14T05:12:11.803426419+00:00",
+      "last_checked": "2026-12-15T03:58:03.664714217+00:00",
       "link_status": "unverified",
       "score": 80,
       "city_match": true,
@@ -737,9 +789,9 @@
         "DB2 for i"
       ],
       "missing_skills": [],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Application Developer position at Squircle IT. With seven years of professional experience, I specialize in the IBM i ecosystem, focusing on AS/400 development, RPGLE, CL, and DB2 for i. My background aligns directly with your requirement for developers who can maintain applications and provide robust production support.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. I manage production enhancements using RPGLE and CL, specifically within order entry, pricing, inventory, and reporting systems. I coordinate closely with business stakeholders to ensure technical solutions meet operational needs. Prior to this, I worked with Mphasis, Optum, and Seneca Global, gaining diverse exposure to logistics, pharmacy-claims, and food-industry environments. This variety has strengthened my ability to adapt to different business contexts while maintaining high standards for code quality and system stability.\n\nI hold a B.Tech in Computer Science and Engineering from JNTU Hyderabad. I am based in Hyderabad and am eager to bring my expertise in free-format RPG, SQLRPGLE, and job scheduling to your team. I am confident that my hands-on experience with DB2 operations and production support makes me a suitable candidate for this role.\n\nI look forward to the possibility of discussing how my skills can benefit Squircle IT.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400 Application Developer",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Application Developer role at Squircle IT. I have seven years of experience developing and maintaining IBM i applications, with a strong focus on RPGLE, CL, and DB2 for i. My recent work involves production support and enhancements for order entry and inventory systems in the manufacturing sector. I am based in Hyderabad and am eager to contribute to your team. Please find my resume attached for your review. I would welcome the opportunity to discuss how my background in AS/400 development aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "23a7aafac9395d74",
@@ -824,7 +876,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-14T05:12:11.803426419+00:00",
+      "last_checked": "2026-12-15T03:58:03.664714217+00:00",
       "link_status": "unverified",
       "score": 70,
       "city_match": true,
@@ -840,9 +892,9 @@
         "AS/400"
       ],
       "missing_skills": [],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the FBS SQL Developer position. With seven years of experience as a Senior IBM i Developer, I possess the specific blend of advanced SQL, DB2 for i, and AS/400 expertise required for this role. My background aligns perfectly with your need for a candidate with a solid SQL development foundation and deep platform knowledge.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. In this role, I manage production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I work extensively with RPGLE, CL, and DB2 for i, ensuring system stability and performance. My daily work involves writing complex SQL queries and optimizing DB2 for i databases to support high-volume transactional data. I also coordinate closely with business stakeholders to translate functional requirements into robust technical solutions.\n\nPrior to this, I gained diverse experience at Mphasis, Optum, and Seneca Global, working with clients like FedEx and TreeHouse Foods. These roles strengthened my ability to handle complex SQL development tasks within the IBM i environment. I am comfortable working in both development and production support capacities, ensuring seamless operations.\n\nI am based in Hyderabad and am open to remote work. I am eager to bring my technical proficiency in SQL and DB2 for i to your team. Thank you for considering my application.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for FBS SQL Developer",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the FBS SQL Developer role. With seven years of experience as an IBM i Developer, I have strong proficiency in SQL, DB2 for i, and AS/400 systems. My recent work involves developing and supporting order entry, pricing, and inventory systems using RPGLE and SQL. I meet the requirement for advanced SQL skills and IBM i experience. I am based in Hyderabad and available for remote work. Please find my resume attached for your review. I look forward to the opportunity to discuss how my background in SQL development and IBM i operations can benefit your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "483e6b0d186c11fd",
@@ -892,7 +944,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-14T05:12:11.803426419+00:00",
+      "last_checked": "2026-12-15T03:58:03.664714217+00:00",
       "link_status": "unverified",
       "score": 40,
       "city_match": true,
