@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-16T00:37:33.422727170+00:00",
-  "rotation": 9,
+  "updated_at": "2026-12-16T03:04:51.091054150+00:00",
+  "rotation": 2,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-16T03:04:51.091054150+00:00",
+      "targets": [
+        "careers: HCLTech, Infosys, TCS",
+        "linkedin.com/jobs",
+        "naukri.com"
+      ],
+      "found": 5,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-16T00:37:33.422727170+00:00",
       "targets": [
@@ -224,6 +240,43 @@
     }
   ],
   "jobs": [
+    {
+      "id": "2e6a43bed788f9eb",
+      "title": "AS400 Lead developer",
+      "company": "Tychon Solutions",
+      "location": "Remote",
+      "url": "https://www.naukri.com/job-listings-as400-lead-developer-tychon-solutions-private-ltd-remote-6-to-11-years-221026502805",
+      "source": "naukri.com",
+      "summary": "Senior role leading AS400/iSeries development and support, requiring 6+ years with RPG, RPGLE, CL, DB2/400, SQL, code reviews, debugging, and production issue resolution.",
+      "posted_text": "5 days ago",
+      "posted_date": "2026-12-11",
+      "first_seen": "2026-12-16",
+      "last_checked": "2026-12-16T03:04:51.091054150+00:00",
+      "link_status": "live",
+      "score": 100,
+      "city_match": true,
+      "reasons": [
+        "Extensive AS/400 skill set",
+        "Senior experience matches 6+ years",
+        "Remote location preference"
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "DB2 for i",
+        "SQL"
+      ],
+      "missing_skills": [
+        "code reviews",
+        "debugging",
+        "production issue resolution"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my interest in the AS400 Lead Developer position at Tychon Solutions. With over seven years of experience as an IBM i (AS/400) developer, I have consistently delivered robust solutions in manufacturing, logistics, pharmacy‑claims, and food‑industry environments. My core expertise lies in IBM i, AS/400, RPGLE, CL, DB2 for i, and SQL, which I have applied to order entry, pricing, inventory, and reporting systems. In my current role as Senior Software Engineer at Nalashaa, I lead production support and enhancements on IBM i, coordinating closely with business stakeholders to ensure system reliability and performance. I have a proven track record of troubleshooting complex issues, optimizing database performance, and implementing new features that improve operational efficiency. My experience spans from legacy RPG IV to free‑format RPG, and I am adept at writing DDS, managing subfiles, and scheduling jobs. I am excited about the opportunity to bring my technical skills and collaborative approach to Tychon Solutions, where I can contribute to high‑impact projects and mentor junior developers.\n\nThank you for considering my application. I look forward to the possibility of discussing how my background aligns with your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "AS400 Lead Developer Application",
+      "email_body": "Hello,\n\nI am applying for the AS400 Lead Developer role at Tychon Solutions. With seven years of IBM i experience, I have led production support and enhancements on RPGLE, CL, and DB2 for i across multiple industries. I am confident my background in order entry, pricing, inventory, and reporting systems aligns with your needs. Please find my resume attached for your review. I would welcome the opportunity to discuss how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
     {
       "id": "798c76acc0248f8a",
       "title": "Rpg Developer",
