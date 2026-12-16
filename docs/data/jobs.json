@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-16T04:50:48.484165207+00:00",
-  "rotation": 5,
+  "updated_at": "2026-12-16T07:05:23.904352138+00:00",
+  "rotation": 8,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-16T07:05:23.904352138+00:00",
+      "targets": [
+        "instahyre.com",
+        "shine.com",
+        "dice.com"
+      ],
+      "found": 6,
+      "new": 4,
+      "dropped_dead": 3,
+      "dropped_old": 0,
+      "dropped_dupes": 2,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-16T04:50:48.484165207+00:00",
       "targets": [
@@ -326,6 +342,36 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Developer position at Wipro. With seven years of professional experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, SQLRPGLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I am proficient in using CL and CLLE for job scheduling and system automation, ensuring stable operations in a high-demand environment. My background includes working with diverse clients such as FedEx, Optum, and TreeHouse Foods, where I consistently delivered reliable solutions for complex business processes.\n\nI have a proven track record of coordinating closely with business stakeholders to translate requirements into efficient technical solutions. My expertise in free-format RPG and DDS subfiles allows me to maintain and enhance legacy systems effectively. I am eager to bring my specialized skills in IBM i development and production support to Wipro, contributing to the success of your contract project.\n\nI am based in Hyderabad and available for remote work. I look forward to the opportunity to discuss how my experience can benefit your team.\n\nSincerely,\n\nMurali Krishna Yasa",
       "email_subject": "Application for RPG Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the RPG Developer position at Wipro. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, and DB2 for i. My recent role at Nalashaa involves production support and enhancements for manufacturing systems, focusing on order entry and inventory management. I have a strong background in maintaining stable production environments and collaborating with stakeholders to deliver reliable solutions.\n\nI am based in Hyderabad and available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills in RPG and production support align with your project needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "09636fff221b5001",
+      "title": "Software Engineer (IBMI/AS400 Developer)",
+      "company": "Infor",
+      "location": "Hyderabad",
+      "url": "https://www.instahyre.com/job-589161-software-engineer-ibmias400-developer-at-infor-hyderabad",
+      "source": "instahyre.com",
+      "summary": "1‑5 years experience developing on AS/400, IBM i, with focus on backend development and collaborative agile environment.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-16",
+      "last_checked": "2026-12-16T07:05:23.904352138+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Candidate has 7 years of experience, exceeding the 1-5 years requirement.",
+        "Candidate's skills in IBM i, AS/400, and RPGLE directly match the job's focus on backend development.",
+        "Job location in Hyderabad aligns with the candidate's preferred cities."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Software Engineer (IBMI/AS400 Developer) position at Infor. With seven years of professional experience, I have specialized in IBM i and AS/400 development, focusing on backend solutions using RPGLE, CL, and DB2 for i. My technical background aligns directly with your requirement for experienced developers in collaborative agile environments.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I coordinate closely with business stakeholders to ensure technical solutions meet operational needs. Prior to this, I worked with Mphasis, Optum, and Seneca Global, delivering robust IBM i applications for logistics, pharmacy-claims, and food-industry clients. This diverse experience has honed my ability to manage complex backend logic and maintain stable production environments.\n\nI hold a B.Tech in Computer Science and Engineering from JNTU Hyderabad. I am eager to bring my expertise in RPGLE and SQLRPGLE to Infor, contributing to your team’s success in Hyderabad. I am available for remote work or on-site roles in Hyderabad and look forward to discussing how my skills can benefit your organization.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for Software Engineer (IBMI/AS400 Developer)",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the Software Engineer (IBMI/AS400 Developer) role at Infor. I have seven years of experience developing on IBM i and AS/400, with a strong focus on backend development using RPGLE, CL, and DB2 for i. My recent work at Nalashaa for Fabricut involves enhancing order entry, pricing, and inventory systems, where I collaborate closely with business stakeholders in an agile setting. I have also supported clients in logistics and pharmacy-claims sectors, ensuring reliable production support and system enhancements. I am based in Hyderabad and am eager to contribute my technical skills to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss my qualifications further.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "f592fa8a9452865f",
