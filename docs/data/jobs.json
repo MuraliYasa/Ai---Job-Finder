@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-16T15:32:34.299463305+00:00",
-  "rotation": 1,
+  "updated_at": "2026-12-16T18:13:46.499869637+00:00",
+  "rotation": 4,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-16T18:13:46.499869637+00:00",
+      "targets": [
+        "naukri.com",
+        "indeed.com",
+        "foundit.in"
+      ],
+      "found": 6,
+      "new": 2,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 2,
+      "letters": 2,
+      "notes": []
+    },
     {
       "at": "2026-12-16T15:32:34.299463305+00:00",
       "targets": [
@@ -388,6 +404,43 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Software Engineer (IBMI/AS400 Developer) position at Infor. With seven years of professional experience, I have specialized in IBM i and AS/400 development, focusing on backend solutions using RPGLE, CL, and DB2 for i. My technical background aligns directly with your requirement for experienced developers in collaborative agile environments.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I coordinate closely with business stakeholders to ensure technical solutions meet operational needs. Prior to this, I worked with Mphasis, Optum, and Seneca Global, delivering robust IBM i applications for logistics, pharmacy-claims, and food-industry clients. This diverse experience has honed my ability to manage complex backend logic and maintain stable production environments.\n\nI hold a B.Tech in Computer Science and Engineering from JNTU Hyderabad. I am eager to bring my expertise in RPGLE and SQLRPGLE to Infor, contributing to your team’s success in Hyderabad. I am available for remote work or on-site roles in Hyderabad and look forward to discussing how my skills can benefit your organization.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for Software Engineer (IBMI/AS400 Developer)",
       "email_body": "Dear Hiring Team,\n\nI am applying for the Software Engineer (IBMI/AS400 Developer) role at Infor. I have seven years of experience developing on IBM i and AS/400, with a strong focus on backend development using RPGLE, CL, and DB2 for i. My recent work at Nalashaa for Fabricut involves enhancing order entry, pricing, and inventory systems, where I collaborate closely with business stakeholders in an agile setting. I have also supported clients in logistics and pharmacy-claims sectors, ensuring reliable production support and system enhancements. I am based in Hyderabad and am eager to contribute my technical skills to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss my qualifications further.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "1cc2687f82cb1d2e",
+      "title": "As400 Developer",
+      "company": "Allegis Group",
+      "location": "Hyderabad, Pune, Bengaluru",
+      "url": "https://www.naukri.com/job-listings-as400-developer-allegis-group-hyderabad-pune-bengaluru-5-to-10-years-281026027983",
+      "source": "naukri.com",
+      "summary": "5+ years IBM i/AS400 experience with RPGLE (Free), CLLE, DB2 for i SQL, production support and API integration.",
+      "posted_text": "4 days ago",
+      "posted_date": "2026-12-12",
+      "first_seen": "2026-12-16",
+      "last_checked": "2026-12-16T18:13:46.499869637+00:00",
+      "link_status": "live",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match in core IBM i skills (RPGLE, CLLE, DB2 for i).",
+        "Location (Hyderabad) is in preferred cities.",
+        "Experience (7 years) meets the 5+ years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "Free-format RPG",
+        "CLLE",
+        "DB2 for i",
+        "SQL",
+        "Production support"
+      ],
+      "missing_skills": [
+        "API integration"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the As400 Developer position at Allegis Group. With seven years of dedicated experience as a Senior IBM i Developer, I possess the specific technical expertise required for this role, including advanced proficiency in RPGLE (Free-format), CLLE, and DB2 for i SQL.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My work focuses on production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I have extensive hands-on experience maintaining and optimizing these applications using RPGLE and CL, ensuring system stability and performance. My background spans diverse industries, including logistics with FedEx, pharmacy-claims with RxClaim, and food manufacturing with TreeHouse Foods, where I consistently coordinated closely with business stakeholders to deliver reliable technical solutions.\n\nMy career has been defined by a deep commitment to IBM i technologies, specifically leveraging Free-format RPG and SQL to solve complex business problems. I am eager to bring my proven track record in production support and application development to Allegis Group. I am based in Hyderabad and am ready to contribute immediately to your team’s success.\n\nThank you for your time and consideration.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for As400 Developer Position",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the As400 Developer role at Allegis Group. With seven years of experience specializing in IBM i, RPGLE (Free-format), CLLE, and DB2 for i SQL, I align well with your requirements for production support and system enhancements.\n\nMy recent work involves maintaining critical order entry and inventory systems for manufacturing clients, where I have successfully managed production support and coordinated with stakeholders to ensure operational efficiency. I am based in Hyderabad and am eager to apply my technical skills to your projects.\n\nPlease find my resume attached for your review. I look forward to the opportunity to discuss how my background in AS/400 development can benefit Allegis Group.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "f592fa8a9452865f",
@@ -801,6 +854,39 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at IDESLABS. With seven years of experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, CLLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements using RPGLE, CL, and DB2 for i, specifically within order entry, pricing, inventory, and reporting systems. I am accustomed to coordinating closely with business stakeholders to ensure technical solutions meet operational needs. My background also includes significant work with SQL and DDS, allowing me to handle complex data structures and queries effectively.\n\nI have worked with major clients such as FedEx, Optum, and TreeHouse Foods, where I maintained and enhanced critical legacy and modern applications. My expertise in free-format RPG and job scheduling ensures I can contribute immediately to your development and change-management processes. I am based in Hyderabad and am eager to bring my specialized skills in AS/400 development to IDESLABS.\n\nI look forward to the possibility of discussing how my experience can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for AS400 Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer position at IDESLABS. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. My recent work involves enhancing production systems for manufacturing clients, focusing on order entry, inventory, and complex SQL queries. I am based in Hyderabad and am eager to contribute my expertise in modern RPG and application development to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "c51bd66688777786",
+      "title": "AS400/IBM i Developer EDI Integration (L2/L3 Support)",
+      "company": "Krazy Mantra",
+      "location": "Hyderabad",
+      "url": "https://www.naukri.com/job-listings-as400-ibm-i-developer-edi-integration-l2-l3-support-krazy-mantra-hr-solutions-hyderabad-1-to-4-years-290526500263",
+      "source": "naukri.com",
+      "summary": "Design and maintain EDI solutions on AS400/IBM i, troubleshoot integration issues, and collaborate with cross‑functional teams.",
+      "posted_text": "3+ weeks ago",
+      "posted_date": "2026-11-25",
+      "first_seen": "2026-12-16",
+      "last_checked": "2026-12-16T18:13:46.499869637+00:00",
+      "link_status": "live",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong match in core IBM i/AS400 platform skills.",
+        "Location (Hyderabad) is in preferred cities.",
+        "Missing specific EDI integration skills in profile."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "Production support"
+      ],
+      "missing_skills": [
+        "EDI",
+        "Integration"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my interest in the AS400/IBM i Developer EDI Integration (L2/L3 Support) position at Krazy Mantra. With seven years of experience as a Senior IBM i Developer, I have built a strong foundation in production support, system troubleshooting, and application maintenance on the AS400 platform.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves providing critical production support and enhancements using RPGLE, CL, and DB2 for i. I manage complex order entry, pricing, and inventory systems, ensuring high availability and performance. This experience has honed my ability to diagnose integration issues and coordinate closely with business stakeholders to resolve technical challenges efficiently. My background includes supporting logistics and manufacturing environments, where reliability and rapid response to production incidents are paramount.\n\nI am proficient in Free-format RPG, SQLRPGLE, and DDS, with a deep understanding of job scheduling and reporting systems. I am eager to bring my expertise in IBM i operations and production support to Krazy Mantra, contributing to the stability and efficiency of your EDI solutions. I am based in Hyderabad and am ready to collaborate with your cross-functional teams to maintain robust integration workflows.\n\nThank you for considering my application.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400/IBM i Developer EDI Integration",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400/IBM i Developer EDI Integration (L2/L3 Support) role at Krazy Mantra. I bring seven years of experience in IBM i development, specializing in production support, RPGLE, CL, and DB2 for i. Currently, I provide senior-level support for manufacturing systems, focusing on troubleshooting and enhancing order entry and inventory applications. My background in coordinating with stakeholders and managing production incidents aligns well with the L2/L3 support requirements of this position. I am based in Hyderabad and am eager to contribute to your team’s integration efforts. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills in AS400 operations and development can benefit Krazy Mantra.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "b394ad71a9126ad1",
