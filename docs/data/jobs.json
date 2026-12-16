@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-16T03:04:51.091054150+00:00",
-  "rotation": 2,
+  "updated_at": "2026-12-16T04:50:48.484165207+00:00",
+  "rotation": 5,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-16T04:50:48.484165207+00:00",
+      "targets": [
+        "indeed.com",
+        "foundit.in",
+        "glassdoor.co.in"
+      ],
+      "found": 5,
+      "new": 0,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 5,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-16T03:04:51.091054150+00:00",
       "targets": [
@@ -288,7 +304,7 @@
       "posted_text": "1 week ago",
       "posted_date": "2026-12-08",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "last_checked": "2026-12-16T04:50:48.484165207+00:00",
       "link_status": "live",
       "score": 100,
       "city_match": true,
@@ -564,7 +580,7 @@
       "posted_text": "1 week ago",
       "posted_date": "2026-12-08",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "last_checked": "2026-12-16T04:50:48.484165207+00:00",
       "link_status": "live",
       "score": 90,
       "city_match": true,
@@ -771,7 +787,7 @@
       "posted_text": "2 days ago",
       "posted_date": "2026-12-13",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "last_checked": "2026-12-16T04:50:48.484165207+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
@@ -1081,7 +1097,7 @@
       "posted_text": "2 weeks ago",
       "posted_date": "2026-12-01",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "last_checked": "2026-12-16T04:50:48.484165207+00:00",
       "link_status": "unverified",
       "score": 75,
       "city_match": false,
@@ -1184,7 +1200,7 @@
       "posted_text": "2 weeks ago",
       "posted_date": "2026-12-01",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "last_checked": "2026-12-16T04:50:48.484165207+00:00",
       "link_status": "live",
       "score": 60,
       "city_match": true,
@@ -1218,7 +1234,7 @@
       "posted_text": "2 days ago",
       "posted_date": "2026-12-13",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-15T07:55:08.092745410+00:00",
+      "last_checked": "2026-12-16T04:50:48.484165207+00:00",
       "link_status": "unverified",
       "score": 40,
       "city_match": true,
