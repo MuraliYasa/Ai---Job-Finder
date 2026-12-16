@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-16T18:13:46.499869637+00:00",
-  "rotation": 4,
+  "updated_at": "2026-12-16T20:00:34.992208475+00:00",
+  "rotation": 7,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-16T20:00:34.992208475+00:00",
+      "targets": [
+        "glassdoor.co.in",
+        "instahyre.com",
+        "shine.com"
+      ],
+      "found": 3,
+      "new": 3,
+      "dropped_dead": 2,
+      "dropped_old": 1,
+      "dropped_dupes": 0,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-16T18:13:46.499869637+00:00",
       "targets": [
