@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-17T11:09:49.334108543+00:00",
-  "rotation": 3,
+  "updated_at": "2026-12-17T14:32:35.718601206+00:00",
+  "rotation": 6,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-17T14:32:35.718601206+00:00",
+      "targets": [
+        "foundit.in",
+        "glassdoor.co.in",
+        "instahyre.com"
+      ],
+      "found": 8,
+      "new": 3,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 5,
+      "scored": 3,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-17T11:09:49.334108543+00:00",
       "targets": [
@@ -499,7 +515,7 @@
       "posted_text": "4 days ago",
       "posted_date": "2026-12-12",
       "first_seen": "2026-12-16",
-      "last_checked": "2026-12-16T18:13:46.499869637+00:00",
+      "last_checked": "2026-12-17T14:32:35.718601206+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -536,7 +552,7 @@
       "posted_text": "6 hours ago",
       "posted_date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_checked": "2026-12-16T15:32:34.299463305+00:00",
+      "last_checked": "2026-12-17T14:32:35.718601206+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": false,
@@ -973,6 +989,41 @@
       "email_body": "Dear Hiring Team,\n\nI am submitting my application for the iSeries/AS400 Developer role at Crum & Forster. With seven years of experience in IBM i development, I specialize in RPGLE, CL, and DB2 for i. My recent work at Nalashaa for Fabricut involves enhancing production systems for order entry and inventory, directly matching your operational needs. I have also supported critical applications for FedEx and Optum, demonstrating my ability to manage complex batch processing and database tasks. I am eager to apply my technical expertise to support your WINS system development and operations. Please find my resume attached for your review. I look forward to the possibility of discussing how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "5bde99b166c198bd",
+      "title": "Senior AS400 RPG Engineer",
+      "company": "DXC Technology",
+      "location": "Noida",
+      "url": "https://www.instahyre.com/job-519935-senior-as400-rpg-engineer-at-dxc-technology-noida",
+      "source": "instahyre.com",
+      "summary": "2‑6 years of experience in AS400, RPG400/RPGLE, CL/CLLE, DB2‑400 and production support, with strong debugging and SQL skills.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17T14:32:35.718601206+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": false,
+      "reasons": [
+        "Strong overlap in core AS400/RPGLE/DB2 skills",
+        "Role title aligns with target roles",
+        "Location (Noida) is not in preferred cities"
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "CLLE",
+        "DB2 for i",
+        "SQL",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Senior AS400 RPG Engineer position at DXC Technology. With seven years of professional experience as an IBM i developer, I possess the specific technical expertise and production support background required for this role.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and enhancements for manufacturing clients using RPGLE, CL, and DB2 for i. My work focuses on critical order entry, pricing, inventory, and reporting systems. I have a proven track record of coordinating closely with business stakeholders to ensure system reliability and efficiency. My technical foundation includes extensive hands-on experience with AS/400, RPG IV, Free-format RPG, SQLRPGLE, and CLLE. I am proficient in debugging complex issues and optimizing SQL queries within the IBM i environment.\n\nPreviously, I contributed to logistics and pharmacy-claims projects at Mphasis and Optum, further solidifying my ability to handle diverse business requirements on the AS/400 platform. My career has been dedicated to maintaining and enhancing legacy and modern RPG applications, ensuring seamless operations for clients in manufacturing, logistics, and food industries.\n\nI am confident that my deep understanding of the IBM i ecosystem and my dedication to production stability make me a suitable candidate for your team. I look forward to the opportunity to discuss how my skills align with DXC Technology’s goals.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: Senior AS400 RPG Engineer",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the Senior AS400 RPG Engineer role at DXC Technology. With seven years of experience in IBM i development, I specialize in RPGLE, CL, and DB2 for i. My recent work involves production support and system enhancements for manufacturing clients, focusing on order entry and inventory systems. I have strong debugging skills and extensive experience with SQL and CLLE. I am eager to bring my expertise in AS/400 environments to your team. Please find my resume attached for your review. I look forward to the possibility of discussing how my background fits your requirements.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "b394ad71a9126ad1",
       "title": "iSeries Developer",
       "company": "Y & L Consulting Inc.",
@@ -1388,6 +1439,40 @@
       "email_body": null
     },
     {
+      "id": "cfde7e5bfee75d3b",
+      "title": "iSeries/AS/400 Operation Admin (24x7 Shift)",
+      "company": "FIS",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-513391-iseriesas400-operation-admin-24x7-shift-at-fis-3-bangalore",
+      "source": "instahyre.com",
+      "summary": "3‑7 years of IBM i (AS/400) operations experience, handling system administration, backups, disaster recovery, and 24x7 shift support.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17T14:32:35.718601206+00:00",
+      "link_status": "unverified",
+      "score": 40,
+      "city_match": false,
+      "reasons": [
+        "Role is operations/admin, not development",
+        "Location (Bangalore) is not in preferred cities",
+        "Candidate lacks specific system administration/backup skills"
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400"
+      ],
+      "missing_skills": [
+        "System administration",
+        "Backups",
+        "Disaster recovery",
+        "24x7 shift support"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
       "id": "f1d1541dc8b434f7",
       "title": "IBM i System Administrator III",
       "company": "Jack Henry",
@@ -1415,6 +1500,41 @@
         "Security",
         "Backups",
         "On-call support"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "5d064affab275938",
+      "title": "IBM i (AS400) & Linux Infrastructure Specialist",
+      "company": "Vodafone",
+      "location": "Pune",
+      "url": "https://www.instahyre.com/job-590093-ibm-i-as400-linux-infrastructure-specialist-at-vodafone-2-pune",
+      "source": "instahyre.com",
+      "summary": "2‑6 years of IBM i (AS400) and Linux infrastructure administration, incident management, automation (Ansible, BladeLogic) and DB2 for i support.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17T14:32:35.718601206+00:00",
+      "link_status": "unverified",
+      "score": 35,
+      "city_match": false,
+      "reasons": [
+        "Role requires Linux and automation skills not in profile",
+        "Location (Pune) is not in preferred cities",
+        "Partial overlap in IBM i and DB2 for i"
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "Linux",
+        "Infrastructure administration",
+        "Incident management",
+        "Automation (Ansible, BladeLogic)"
       ],
       "cover_letter": null,
       "email_subject": null,
