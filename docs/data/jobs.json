@@ -1,11 +1,29 @@
 {
-  "updated_at": "2026-12-17T14:32:35.718601206+00:00",
-  "rotation": 6,
+  "updated_at": "2026-12-17T16:51:48.301148827+00:00",
+  "rotation": 9,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-17T16:51:48.301148827+00:00",
+      "targets": [
+        "shine.com",
+        "dice.com",
+        "careers: Kyndryl, Capgemini, Cognizant"
+      ],
+      "found": 8,
+      "new": 8,
+      "dropped_dead": 4,
+      "dropped_old": 0,
+      "dropped_dupes": 0,
+      "scored": 4,
+      "letters": 2,
+      "notes": [
+        "letters failed: letter writer returned no JSON"
+      ]
+    },
     {
       "at": "2026-12-17T14:32:35.718601206+00:00",
       "targets": [
@@ -473,6 +491,133 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the As400 Developer position at Infosys. With seven years of experience as a Senior IBM i Developer, I possess the specific technical expertise required for this role, including deep proficiency in ILE advanced concepts, free-format RPG, SQL/400, DDS, subfiles, and CL programming.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for manufacturing systems using RPGLE, CL, and DB2 for i. My work involves managing critical order entry, pricing, inventory, and reporting systems while coordinating closely with business stakeholders to ensure operational efficiency. Prior to this, I gained diverse industry experience at Mphasis, Optum, and Seneca Global, supporting logistics, pharmacy-claims, and food-industry clients on the AS/400 platform.\n\nMy background aligns perfectly with your requirement for technical support, operations, and automation in an AS/400 environment. I am eager to bring my hands-on experience with IBM i applications to Infosys, contributing to stable and efficient system operations. I am based in Hyderabad and am available for hybrid work arrangements.\n\nThank you for considering my application. I look forward to the possibility of discussing how my skills can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for As400 Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the As400 Developer position at Infosys. With seven years of experience in IBM i development, I specialize in RPGLE, free-format RPG, SQL, CL, DDS, and subfiles. I have extensive experience in production support, operations, and automation for manufacturing and logistics systems, including recent work at Nalashaa and Mphasis.\n\nMy technical background matches your requirements for ILE advanced concepts and AS/400 environment management. I am based in Hyderabad and ready to contribute to your team immediately. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my experience aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "6961d23960711c4e",
+      "title": "IBM iSeries (AS/400) Consultant",
+      "company": "Radiant System, Inc",
+      "location": "Remote",
+      "url": "https://www.dice.com/jobs/ibm-iseries-as400-consultant-remote",
+      "source": "dice.com",
+      "summary": "Contract role requiring deep expertise in IBM i, RPG, CL, and DB2 for i to support client production environments.",
+      "posted_text": "Yesterday",
+      "posted_date": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "link_status": "live",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match for IBM i, RPG, CL, and DB2 for i skills.",
+        "Role title aligns with target roles.",
+        "Remote location matches preference."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "DB2 for i"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the IBM iSeries (AS/400) Consultant position at Radiant System, Inc. With seven years of dedicated experience as a Senior IBM i Developer, I possess the deep expertise in RPGLE, CL, and DB2 for i required to support complex client production environments.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I coordinate closely with business stakeholders to ensure system reliability and efficiency. My technical background is rooted in IBM i technologies, including Free-format RPG, SQLRPGLE, and DDS subfiles. I have extensive experience in job scheduling and production support, ensuring minimal downtime and optimal performance for enterprise applications.\n\nPreviously, I worked with Mphasis, Optum, and Seneca Global, supporting clients in logistics, pharmacy-claims, and the food industry. This diverse experience has honed my ability to adapt quickly to new environments and solve complex technical issues effectively. I am proficient in both RPG IV and modern Free-format RPG, allowing me to maintain legacy systems while implementing modern enhancements.\n\nI am based in Hyderabad and am fully available for remote work. I am confident that my hands-on experience with IBM i production support aligns perfectly with Radiant System’s needs. I look forward to the opportunity to discuss how my skills can contribute to your team’s success.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for IBM iSeries (AS/400) Consultant",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the IBM iSeries (AS/400) Consultant role at Radiant System, Inc. With seven years of experience as a Senior IBM i Developer, I specialize in RPGLE, CL, and DB2 for i. I currently provide production support and enhancements for manufacturing systems, managing order entry, pricing, and inventory modules. My background includes supporting clients in logistics, pharmacy, and food industries, ensuring robust system performance and stakeholder alignment.\n\nI am based in Hyderabad and fully available for remote work. My expertise in job scheduling, SQL, and DDS subfiles directly matches your requirements for deep IBM i proficiency. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my experience can support your client production environments.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "3e8550711a8b40fa",
+      "title": "Senior AS400 / iSeries RPGLE Developer",
+      "company": "Galaxy i Technologies, Inc",
+      "location": "Remote",
+      "url": "https://www.dice.com/job-detail/senior-as400-iseries-rpgle-developer",
+      "source": "dice.com",
+      "summary": "Looking for a developer with strong RPGLE, SQLRPGLE, DDS, and Subfile experience to build and maintain IBM i applications.",
+      "posted_text": "12 days ago",
+      "posted_date": "2026-12-05",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "link_status": "live",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Excellent match for RPGLE, SQLRPGLE, DDS, and Subfile skills.",
+        "Senior title fits 7 years of experience.",
+        "Remote location matches preference."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "SQLRPGLE",
+        "DDS",
+        "Subfiles"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Senior AS400 / iSeries RPGLE Developer position at Galaxy i Technologies, Inc. With seven years of dedicated experience as an IBM i developer, I possess the specific technical expertise required to build and maintain robust applications using RPGLE, SQLRPGLE, DDS, and Subfiles.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. In this role, I manage production support and enhancements for critical order entry, pricing, inventory, and reporting systems. My daily work involves writing complex logic in Free-format RPG and SQLRPGLE, while designing efficient user interfaces using DDS and Subfiles. I am well-versed in coordinating closely with business stakeholders to ensure that technical solutions align with operational goals. My background also includes significant experience with CL and CLLE for job scheduling and system automation, ensuring stable production environments.\n\nPrior to my current role, I worked with Mphasis, Optum, and Seneca Global, supporting diverse industries including logistics, pharmacy-claims, and food manufacturing. This breadth of experience has refined my ability to troubleshoot complex issues and optimize legacy systems. I hold a B.Tech in Computer Science and Engineering from JNTU Hyderabad.\n\nI am eager to bring my specialized skills in IBM i development to Galaxy i Technologies. I am available for remote work and would welcome the opportunity to discuss how my background aligns with your team’s needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: Senior AS400 / iSeries RPGLE Developer",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the Senior AS400 / iSeries RPGLE Developer role at Galaxy i Technologies. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, DDS, and Subfiles. Currently, I support manufacturing systems at Nalashaa, focusing on order entry, inventory, and reporting enhancements. My background includes working with clients in logistics, pharmacy, and food industries, where I have managed production support and coordinated with business stakeholders to deliver reliable solutions.\n\nI am confident that my technical skills and experience align well with your requirements. Please find my resume attached for your review. I would appreciate the opportunity to discuss how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "15be20e229d9b698",
+      "title": "AS400 Lead / Developer",
+      "company": "Symphony Corporation",
+      "location": "Remote",
+      "url": "https://www.dice.com/job-detail/as400-lead-developer",
+      "source": "dice.com",
+      "summary": "Lead developer role focused on IBM i, RPGLE, CL, and DB2 for i, managing production support and system enhancements.",
+      "posted_text": "10 days ago",
+      "posted_date": "2026-12-07",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "link_status": "live",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Matches core skills: IBM i, RPGLE, CL, DB2 for i.",
+        "Lead role fits seniority and production support experience.",
+        "Remote location matches preference."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "CL",
+        "DB2 for i",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "34a21e8f0eb89d24",
+      "title": "IBM i (AS/400) Developer",
+      "company": "Tech Mahindra (Americas) Inc.",
+      "location": "Remote",
+      "url": "https://www.dice.com/job-detail/ibm-i-as400-developer",
+      "source": "dice.com",
+      "summary": "Contract position requiring expertise in IBM i, RPG, CL, and SQLRPGLE to develop and support enterprise applications.",
+      "posted_text": "8 days ago",
+      "posted_date": "2026-12-09",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "link_status": "live",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Direct match for IBM i, RPG, CL, and SQLRPGLE.",
+        "Title aligns with target roles.",
+        "Remote location matches preference."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "RPGLE",
+        "CL",
+        "SQLRPGLE"
+      ],
+      "missing_skills": [],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
     },
     {
       "id": "09636fff221b5001",
