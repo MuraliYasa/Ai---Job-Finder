@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-18T16:28:02.022143474+00:00",
-  "rotation": 1,
+  "updated_at": "2026-12-18T19:08:34.141669263+00:00",
+  "rotation": 4,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-18T19:08:34.141669263+00:00",
+      "targets": [
+        "naukri.com",
+        "indeed.com",
+        "foundit.in"
+      ],
+      "found": 8,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 7,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-18T16:28:02.022143474+00:00",
       "targets": [
@@ -1305,6 +1321,41 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPGLE Developer - IBM i/AS400, Production Support position at Synechron. With seven years of dedicated experience as a Senior IBM i Developer, I possess the precise technical depth required for L2/L3 production support and application enhancements on the AS/400 platform.\n\nMy professional background is built on extensive hands-on work with RPGLE, RPG IV, Free-format RPG, SQLRPGLE, CL, CLLE, and DB2 for i. Currently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and system enhancements for a manufacturing client. My daily responsibilities involve maintaining critical order entry, pricing, inventory, and reporting systems while coordinating closely with business stakeholders to ensure operational continuity. This role has sharpened my ability to troubleshoot complex issues and implement robust solutions within the IBM i ecosystem.\n\nPreviously, I contributed to significant projects at Mphasis, Optum, and Seneca Global, further solidifying my expertise in logistics, pharmacy-claims, and food-industry applications. I am confident that my proven track record in stabilizing and enhancing legacy and modern IBM i applications aligns perfectly with Synechron’s needs. I am eager to bring my technical skills and problem-solving approach to your team, ensuring minimal downtime and maximum system efficiency.\n\nI look forward to the possibility of discussing how my experience can benefit Synechron.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application: RPGLE Developer - IBM i/AS400, Production Support",
       "email_body": "Dear Hiring Team,\n\nI am applying for the RPGLE Developer - IBM i/AS400, Production Support role at Synechron. With seven years of experience specializing in IBM i, AS/400, RPGLE, and DB2 for i, I have extensive background in L2/L3 production support and application enhancements. My recent work involves managing critical order entry and inventory systems for manufacturing clients, ensuring high availability and performance. I am confident my expertise in CL, SQLRPGLE, and stakeholder coordination aligns well with your requirements. Please find my resume attached for your review. I would welcome the opportunity to discuss how my skills can contribute to your team’s success.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "d08cd64f97262ea1",
+      "title": "JD Edwards Developer",
+      "company": "Fulcrum Digital (Futran Tech Solutions)",
+      "location": "Remote",
+      "url": "https://www.naukri.com/job-listings-jd-edwards-developer-futran-tech-solutions-india-6-to-11-years-261026029324",
+      "source": "naukri.com",
+      "summary": "6‑11 years experience required to develop and maintain JD Edwards on IBM i (AS/400) including RPG/400, CL/400 and SQL/400 coding and DB2 query skills.",
+      "posted_text": "5 days ago",
+      "posted_date": "2026-12-13",
+      "first_seen": "2026-12-18",
+      "last_checked": "2026-12-18T19:08:34.141669263+00:00",
+      "link_status": "live",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong overlap in core IBM i technologies (RPG, CL, SQL, DB2).",
+        "Location matches the candidate's preference for Remote work.",
+        "Experience level (6-11 years) aligns well with the candidate's 7 years of experience."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "DB2 for i",
+        "SQL"
+      ],
+      "missing_skills": [
+        "JD Edwards"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the JD Edwards Developer position at Fulcrum Digital. With seven years of experience as a Senior IBM i (AS/400) Developer, I have built a robust foundation in the specific technologies required for this role, including RPGLE, CL, and DB2 for i.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting Fabricut’s manufacturing operations. My work involves production support and enhancements on IBM i, specifically utilizing RPGLE, CL, and DB2 for i to manage order entry, pricing, inventory, and reporting systems. I coordinate closely with business stakeholders to ensure technical solutions align with operational needs. Prior to this, I gained diverse industry experience at Mphasis, Optum, and Seneca Global, where I maintained complex applications across logistics, pharmacy-claims, and food industries. My background includes extensive work with SQL, DDS, and subfiles, ensuring efficient data handling and user interface stability.\n\nWhile I have not worked directly with JD Edwards, my deep proficiency in the underlying IBM i platform, RPG/400, CL/400, and SQL/400 coding makes me an ideal candidate to transition into this role. I am eager to apply my technical expertise to maintain and develop your systems effectively. I am based in Hyderabad and available for remote work.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for JD Edwards Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the JD Edwards Developer position at Fulcrum Digital. With seven years of experience as a Senior IBM i Developer, I specialize in RPGLE, CL, and DB2 for i. My recent role at Nalashaa involves maintaining manufacturing systems using these exact technologies, including SQL and production support. I have also worked with clients in logistics and healthcare, managing order entry and inventory systems. Although I have not used JD Edwards directly, my strong command of the AS/400 environment and coding standards ensures a smooth transition. I am based in Hyderabad and open to remote work. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills align with your team’s needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "7fefe68382d959c3",
