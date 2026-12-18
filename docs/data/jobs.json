@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-18T10:42:54.082994489+00:00",
-  "rotation": 5,
+  "updated_at": "2026-12-18T14:14:43.428148679+00:00",
+  "rotation": 8,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-18T14:14:43.428148679+00:00",
+      "targets": [
+        "instahyre.com",
+        "shine.com",
+        "dice.com"
+      ],
+      "found": 7,
+      "new": 6,
+      "dropped_dead": 4,
+      "dropped_old": 0,
+      "dropped_dupes": 1,
+      "scored": 2,
+      "letters": 2,
+      "notes": []
+    },
     {
       "at": "2026-12-18T10:42:54.082994489+00:00",
       "targets": [
@@ -569,7 +585,7 @@
       "posted_text": "Yesterday",
       "posted_date": "2026-12-16",
       "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "last_checked": "2026-12-18T14:14:43.428148679+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -601,7 +617,7 @@
       "posted_text": "12 days ago",
       "posted_date": "2026-12-05",
       "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "last_checked": "2026-12-18T14:14:43.428148679+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -633,7 +649,7 @@
       "posted_text": "10 days ago",
       "posted_date": "2026-12-07",
       "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "last_checked": "2026-12-18T14:14:43.428148679+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -665,7 +681,7 @@
       "posted_text": "8 days ago",
       "posted_date": "2026-12-09",
       "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17T16:51:48.301148827+00:00",
+      "last_checked": "2026-12-18T14:14:43.428148679+00:00",
       "link_status": "live",
       "score": 95,
       "city_match": true,
@@ -1027,6 +1043,46 @@
       "email_body": "Dear Hiring Team,\n\nI am applying for the As400 Developer role at Cloudxtreme Technologies. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. I have extensive experience in production support, performance optimization, and maintaining order entry and inventory systems for manufacturing and logistics clients.\n\nMy background includes working with Nalashaa, Mphasis, and Optum, where I developed modular code and coordinated with stakeholders to enhance system reliability. I am based in Hyderabad and am eager to contribute my technical skills to your team.\n\nPlease find my resume attached for your review. I look forward to the opportunity to discuss how my experience aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "ee81680642dc3086",
+      "title": "AS400 Lead / Developer - W2 only (NO C2C / C2H)",
+      "company": "Symphony Corporation",
+      "location": "Remote",
+      "url": "https://www.dice.com/job-detail/5210be93-211a-4a91-8126-ef8372af62e9",
+      "source": "dice.com",
+      "summary": "Lead design, development, testing, deployment, and support of IBM i (AS400) applications; mentor developers; modernize legacy RPG, CL, and COBOL; maintain DB2 for i, SQL, batch, and job scheduling.",
+      "posted_text": "12 hours ago",
+      "posted_date": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_checked": "2026-12-18T14:14:43.428148679+00:00",
+      "link_status": "live",
+      "score": 90,
+      "city_match": true,
+      "reasons": [
+        "Excellent match in skills (RPG, CL, DB2 for i, SQL, job scheduling) and role (Lead/Developer).",
+        "Location is Remote, which is in the candidate's preferred cities.",
+        "Candidate's 7 years of experience and senior title fit the Lead/Developer role."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "RPG IV",
+        "Free-format RPG",
+        "SQLRPGLE",
+        "CL",
+        "CLLE",
+        "DB2 for i",
+        "SQL",
+        "Job scheduling"
+      ],
+      "missing_skills": [
+        "COBOL"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Lead / Developer position at Symphony Corporation. With seven years of dedicated experience as an IBM i (AS/400) developer, I have built a robust foundation in RPGLE, RPG IV, Free-format RPG, SQLRPGLE, CL, CLLE, DB2 for i, SQL, and job scheduling. My background aligns perfectly with your requirement for leading the design, development, testing, deployment, and support of IBM i applications.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. In this role, I manage production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I coordinate closely with business stakeholders to ensure technical solutions meet operational needs. Prior to this, I worked with Mphasis, Optum, and Seneca Global, gaining diverse experience across logistics, pharmacy-claims, and food-industry sectors. This breadth of experience has honed my ability to modernize legacy RPG and CL applications while maintaining system stability.\n\nI am eager to bring my expertise in DB2 for i and batch processing to Symphony Corporation. I am confident that my technical skills and stakeholder management experience will allow me to contribute effectively to your team’s goals. I look forward to the possibility of discussing how my background fits your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400 Lead / Developer",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the AS400 Lead / Developer role at Symphony Corporation. With seven years of experience in IBM i development, I specialize in RPGLE, CL, and DB2 for i. My recent work involves leading production support and enhancements for manufacturing systems, including order entry and inventory management. I have a strong track record of modernizing legacy applications and coordinating with business stakeholders to deliver reliable solutions. I am confident my skills in job scheduling and SQL align well with your requirements. Please find my resume attached for your review. I look forward to the opportunity to discuss how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "b6d7349949e7090d",
       "title": "Rpg Developer",
       "company": "illumifin",
@@ -1196,6 +1252,43 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at IDESLABS. With seven years of experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, CLLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements using RPGLE, CL, and DB2 for i, specifically within order entry, pricing, inventory, and reporting systems. I am accustomed to coordinating closely with business stakeholders to ensure technical solutions meet operational needs. My background also includes significant work with SQL and DDS, allowing me to handle complex data structures and queries effectively.\n\nI have worked with major clients such as FedEx, Optum, and TreeHouse Foods, where I maintained and enhanced critical legacy and modern applications. My expertise in free-format RPG and job scheduling ensures I can contribute immediately to your development and change-management processes. I am based in Hyderabad and am eager to bring my specialized skills in AS/400 development to IDESLABS.\n\nI look forward to the possibility of discussing how my experience can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for AS400 Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer position at IDESLABS. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. My recent work involves enhancing production systems for manufacturing clients, focusing on order entry, inventory, and complex SQL queries. I am based in Hyderabad and am eager to contribute my expertise in modern RPG and application development to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "17cce8f3bcb07fa0",
+      "title": "RPGLE Developer - IBM i/AS400, Production Support",
+      "company": "Synechron",
+      "location": "Bangalore, Gurgaon, Pune",
+      "url": "https://www.instahyre.com/job-609324-rpgle-developer-ibm-ias400-production-support-at-synechron-bangalore-gurgaon-pune",
+      "source": "instahyre.com",
+      "summary": "5+ years of RPGLE, RPG IV, Free Format RPG, CLLE, SQLRPGLE and DB2/400 experience required for L2/L3 production support and application enhancements on IBM i (AS/400) platform.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-18",
+      "last_checked": "2026-12-18T14:14:43.428148679+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": false,
+      "reasons": [
+        "Strong match in core skills (RPGLE, CLLE, SQLRPGLE, DB2 for i) and production support experience.",
+        "Location (Bangalore, Gurgaon, Pune) does not match preferred cities (Hyderabad, Remote).",
+        "Seniority and experience (7 years) align well with the 5+ years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "RPG IV",
+        "Free-format RPG",
+        "SQLRPGLE",
+        "CL",
+        "CLLE",
+        "DB2 for i",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPGLE Developer - IBM i/AS400, Production Support position at Synechron. With seven years of dedicated experience as a Senior IBM i Developer, I possess the precise technical depth required for L2/L3 production support and application enhancements on the AS/400 platform.\n\nMy professional background is built on extensive hands-on work with RPGLE, RPG IV, Free-format RPG, SQLRPGLE, CL, CLLE, and DB2 for i. Currently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and system enhancements for a manufacturing client. My daily responsibilities involve maintaining critical order entry, pricing, inventory, and reporting systems while coordinating closely with business stakeholders to ensure operational continuity. This role has sharpened my ability to troubleshoot complex issues and implement robust solutions within the IBM i ecosystem.\n\nPreviously, I contributed to significant projects at Mphasis, Optum, and Seneca Global, further solidifying my expertise in logistics, pharmacy-claims, and food-industry applications. I am confident that my proven track record in stabilizing and enhancing legacy and modern IBM i applications aligns perfectly with Synechron’s needs. I am eager to bring my technical skills and problem-solving approach to your team, ensuring minimal downtime and maximum system efficiency.\n\nI look forward to the possibility of discussing how my experience can benefit Synechron.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: RPGLE Developer - IBM i/AS400, Production Support",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the RPGLE Developer - IBM i/AS400, Production Support role at Synechron. With seven years of experience specializing in IBM i, AS/400, RPGLE, and DB2 for i, I have extensive background in L2/L3 production support and application enhancements. My recent work involves managing critical order entry and inventory systems for manufacturing clients, ensuring high availability and performance. I am confident my expertise in CL, SQLRPGLE, and stakeholder coordination aligns well with your requirements. Please find my resume attached for your review. I would welcome the opportunity to discuss how my skills can contribute to your team’s success.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "7fefe68382d959c3",
