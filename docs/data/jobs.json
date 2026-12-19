@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-19T15:34:48.356472673+00:00",
-  "rotation": 3,
+  "updated_at": "2026-12-19T18:39:45.491626131+00:00",
+  "rotation": 6,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-19T18:39:45.491626131+00:00",
+      "targets": [
+        "foundit.in",
+        "glassdoor.co.in",
+        "instahyre.com"
+      ],
+      "found": 1,
+      "new": 0,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 1,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-19T15:34:48.356472673+00:00",
       "targets": [
@@ -477,22 +493,6 @@
       "dropped_old": 0,
       "dropped_dupes": 0,
       "scored": 1,
-      "letters": 3,
-      "notes": []
-    },
-    {
-      "at": "2026-12-12T17:22:06.940043468+00:00",
-      "targets": [
-        "foundit.in",
-        "glassdoor.co.in",
-        "instahyre.com"
-      ],
-      "found": 4,
-      "new": 4,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 0,
-      "scored": 4,
       "letters": 3,
       "notes": []
     }
