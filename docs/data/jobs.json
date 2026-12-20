@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-20T10:19:04.331762539+00:00",
-  "rotation": 9,
+  "updated_at": "2026-12-20T13:39:25.965234915+00:00",
+  "rotation": 2,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-20T13:39:25.965234915+00:00",
+      "targets": [
+        "careers: HCLTech, Infosys, TCS",
+        "linkedin.com/jobs",
+        "naukri.com"
+      ],
+      "found": 7,
+      "new": 4,
+      "dropped_dead": 2,
+      "dropped_old": 0,
+      "dropped_dupes": 3,
+      "scored": 2,
+      "letters": 2,
+      "notes": []
+    },
     {
       "at": "2026-12-20T10:19:04.331762539+00:00",
       "targets": [
@@ -477,27 +493,45 @@
       "notes": [
         "letters failed: letter writer returned no JSON"
       ]
-    },
-    {
-      "at": "2026-12-13T05:49:58.629713893+00:00",
-      "targets": [
-        "careers: HCLTech, Infosys, TCS",
-        "linkedin.com/jobs",
-        "naukri.com"
-      ],
-      "found": 4,
-      "new": 0,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 4,
-      "scored": 0,
-      "letters": 2,
-      "notes": [
-        "letters failed: letter writer returned no JSON"
-      ]
     }
   ],
   "jobs": [
+    {
+      "id": "b6893182ba7bca88",
+      "title": "AS400 + RPG Developers",
+      "company": "Tekskills",
+      "location": "Hyderabad",
+      "url": "https://www.naukri.com/job-listings-as400-rpg-developers-tekskills-hyderabad-4-to-9-years-131026937613",
+      "source": "naukri.com",
+      "summary": "Looking for 4-10 years experienced AS400/RPG Developer with hands‑on RPGLE, Free RPG, CL/CLLE, DB2/400 and SQL for application maintenance, enhancements and production support.",
+      "posted_text": "2 weeks ago",
+      "posted_date": "2026-12-06",
+      "first_seen": "2026-12-20",
+      "last_checked": "2026-12-20T13:39:25.965234915+00:00",
+      "link_status": "live",
+      "score": 100,
+      "city_match": true,
+      "reasons": [
+        "Perfect match on core skills (RPGLE, CL, DB2, SQL).",
+        "Location (Hyderabad) is in preferred cities.",
+        "Experience (7 years) falls within the 4-10 years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "Free-format RPG",
+        "CL",
+        "CLLE",
+        "DB2 for i",
+        "SQL",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 + RPG Developers position at Tekskills. With seven years of dedicated experience as a Senior IBM i Developer, I possess the precise technical expertise required for this role, including hands-on proficiency in RPGLE, Free-format RPG, CL, CLLE, DB2 for i, and SQL.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My daily responsibilities involve production support and enhancements on IBM i systems, specifically managing order entry, pricing, inventory, and reporting applications. I coordinate closely with business stakeholders to ensure system reliability and efficiency. My background also includes significant experience with FedEx, Optum, and TreeHouse Foods, where I maintained critical logistics and claims processing systems. This diverse exposure has refined my ability to handle complex application maintenance and production support tasks effectively.\n\nI am based in Hyderabad and am eager to bring my specialized skills in AS/400 development to Tekskills. I am confident that my technical foundation and practical experience align perfectly with your team's needs. I look forward to the possibility of discussing how I can contribute to your ongoing projects.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400 + RPG Developers",
+      "email_body": "I am applying for the AS400 + RPG Developers role at Tekskills. I have seven years of experience as a Senior IBM i Developer, specializing in RPGLE, Free-format RPG, CL, CLLE, DB2 for i, and SQL. Currently, I provide production support and enhancements for manufacturing systems at Nalashaa, focusing on order entry, pricing, and inventory modules. My background includes work with FedEx, Optum, and TreeHouse Foods, giving me broad exposure to logistics and claims processing environments. I am based in Hyderabad and am eager to contribute my technical skills to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my experience aligns with your requirements.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
     {
       "id": "2e6a43bed788f9eb",
       "title": "AS400 Lead developer",
@@ -1291,7 +1325,7 @@
       "posted_text": "1 day ago",
       "posted_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_checked": "2026-12-19T15:34:48.356472673+00:00",
+      "last_checked": "2026-12-20T13:39:25.965234915+00:00",
       "link_status": "live",
       "score": 85,
       "city_match": true,
@@ -1362,7 +1396,7 @@
       "posted_text": "5 days ago",
       "posted_date": "2026-12-13",
       "first_seen": "2026-12-18",
-      "last_checked": "2026-12-19T15:34:48.356472673+00:00",
+      "last_checked": "2026-12-20T13:39:25.965234915+00:00",
       "link_status": "live",
       "score": 85,
       "city_match": true,
@@ -1699,6 +1733,43 @@
       "email_body": "Dear Hiring Team,\n\nI am applying for the AS400 Developer position at Heptarc Technology Solutions. With seven years of experience in IBM i development, I specialize in DB2 for i, SQL, DDS, and RPGLE. My recent work involves extracting and mapping data from AS/400 systems for production support and enhancement, directly aligning with your migration requirements. I am proficient in reading RPG and CL code to facilitate data conversion and documentation. I am based in Hyderabad and available for remote work. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills can support your data migration goals.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "3f438f9172aebd44",
+      "title": "As400 Developer",
+      "company": "Randomtrees",
+      "location": "Remote (Hiring office Hyderabad)",
+      "url": "https://www.naukri.com/job-listings-as400-developer-randomtrees-hyderabad-7-to-12-years-121026030308",
+      "source": "naukri.com",
+      "summary": "Seeking 8+ years RPG developer to design, modernize and maintain IBM i applications, with strong skills in CL, DDS, DB2/400, APIs/JSON integration and supply‑chain domain knowledge.",
+      "posted_text": "2 weeks ago",
+      "posted_date": "2026-12-06",
+      "first_seen": "2026-12-20",
+      "last_checked": "2026-12-20T13:39:25.965234915+00:00",
+      "link_status": "live",
+      "score": 75,
+      "city_match": true,
+      "reasons": [
+        "Experience (7 years) is slightly below the 8+ years requirement.",
+        "Missing specific skills like APIs/JSON integration and supply-chain domain knowledge.",
+        "Location (Remote/Hyderabad) matches preferences."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "DB2 for i",
+        "SQL",
+        "DDS"
+      ],
+      "missing_skills": [
+        "APIs/JSON integration",
+        "Supply-chain domain knowledge"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the As400 Developer position at Randomtrees. With seven years of dedicated experience as a Senior IBM i Developer, I have built a robust foundation in designing, modernizing, and maintaining critical business applications on the AS/400 platform.\n\nMy technical expertise aligns directly with your requirements for strong skills in RPGLE, CL, DDS, and DB2 for i. Since 2019, I have worked extensively with Free-format RPG and SQLRPGLE to develop efficient order entry, pricing, inventory, and reporting systems. Currently, at Nalashaa, I provide production support and enhancements for a manufacturing client, where I coordinate closely with business stakeholders to ensure system reliability and performance. My background includes supporting complex logistics and pharmacy-claims environments, which has honed my ability to manage job scheduling and subfiles effectively.\n\nI am particularly drawn to this role because of the opportunity to apply my deep knowledge of IBM i architecture to modernize existing applications. I am confident that my hands-on experience with RPGLE and CL, combined with my commitment to production stability, makes me a suitable candidate for your team. I am based in Hyderabad and am available for remote work, ensuring seamless collaboration with your office.\n\nI look forward to the possibility of discussing how my skills can contribute to Randomtrees’ continued success.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for As400 Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the As400 Developer position at Randomtrees. With seven years of experience specializing in IBM i, RPGLE, CL, and DB2 for i, I have successfully maintained and enhanced critical applications in manufacturing and logistics sectors. My recent role involves production support and system enhancements, where I coordinate directly with stakeholders to optimize order entry and inventory processes. I am eager to bring my expertise in DDS and SQL to your team to support your application modernization goals.\n\nPlease find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "93094c3f2ef43c8d",
       "title": "FBS SQL Developer",
       "company": "",
@@ -1811,7 +1882,7 @@
       "posted_text": "5 days ago",
       "posted_date": "2026-12-14",
       "first_seen": "2026-12-19",
-      "last_checked": "2026-12-19T15:34:48.356472673+00:00",
+      "last_checked": "2026-12-20T13:39:25.965234915+00:00",
       "link_status": "live",
       "score": 40,
       "city_match": true,
