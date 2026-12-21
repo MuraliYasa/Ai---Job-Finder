@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-21T12:09:51.328324395+00:00",
-  "rotation": 1,
+  "updated_at": "2026-12-21T17:04:45.101393558+00:00",
+  "rotation": 4,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-21T17:04:45.101393558+00:00",
+      "targets": [
+        "naukri.com",
+        "indeed.com",
+        "foundit.in"
+      ],
+      "found": 9,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 8,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-21T12:09:51.328324395+00:00",
       "targets": [
@@ -475,22 +491,6 @@
       "scored": 3,
       "letters": 3,
       "notes": []
-    },
-    {
-      "at": "2026-12-14T05:12:11.803426419+00:00",
-      "targets": [
-        "naukri.com",
-        "indeed.com",
-        "foundit.in"
-      ],
-      "found": 13,
-      "new": 6,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 7,
-      "scored": 6,
-      "letters": 3,
-      "notes": []
     }
   ],
   "jobs": [
@@ -600,6 +600,41 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Developer position at Wipro. With seven years of professional experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, SQLRPGLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I am proficient in using CL and CLLE for job scheduling and system automation, ensuring stable operations in a high-demand environment. My background includes working with diverse clients such as FedEx, Optum, and TreeHouse Foods, where I consistently delivered reliable solutions for complex business processes.\n\nI have a proven track record of coordinating closely with business stakeholders to translate requirements into efficient technical solutions. My expertise in free-format RPG and DDS subfiles allows me to maintain and enhance legacy systems effectively. I am eager to bring my specialized skills in IBM i development and production support to Wipro, contributing to the success of your contract project.\n\nI am based in Hyderabad and available for remote work. I look forward to the opportunity to discuss how my experience can benefit your team.\n\nSincerely,\n\nMurali Krishna Yasa",
       "email_subject": "Application for RPG Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the RPG Developer position at Wipro. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, and DB2 for i. My recent role at Nalashaa involves production support and enhancements for manufacturing systems, focusing on order entry and inventory management. I have a strong background in maintaining stable production environments and collaborating with stakeholders to deliver reliable solutions.\n\nI am based in Hyderabad and available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills in RPG and production support align with your project needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "ef4fec7362670940",
+      "title": "IBM i RPGLE Developer - Remote",
+      "company": "Conifer Revenue Cycle Solutions",
+      "location": "Remote (Frisco, TX 75034)",
+      "url": "https://www.indeed.com/q-ibm-i-remote-programmer-jobs.html",
+      "source": "indeed.com",
+      "summary": "8+ years IBM i (AS400) experience, full free‑format RPGLE/SQLRPG, DB2 and SQL skills; focuses on systems/operations development and production support.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21T17:04:45.101393558+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match in core technical skills (RPGLE, SQL, DB2 for i).",
+        "Location is Remote, which is in the candidate's preferred cities.",
+        "Candidate has 7 years of experience, slightly below the 8+ years requested."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "Free-format RPG",
+        "SQLRPGLE",
+        "DB2 for i",
+        "SQL",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the IBM i RPGLE Developer position at Conifer Revenue Cycle Solutions. With seven years of dedicated experience as a Senior IBM i (AS/400) Developer, I possess the precise technical depth and operational focus required for this role.\n\nMy expertise is rooted in full free-format RPGLE, SQLRPGLE, CL, and DB2 for i. I have extensive hands-on experience in systems and operations development, specifically within manufacturing and logistics environments. Currently, at Nalashaa, I provide production support and enhancements for critical order entry, pricing, and inventory systems. My background includes coordinating closely with business stakeholders to ensure system reliability and efficiency, a skill set directly aligned with your focus on production support and operations development.\n\nI have successfully managed complex RPGLE and SQL applications across various industries, including pharmacy claims and food manufacturing. My ability to troubleshoot production issues and implement robust enhancements ensures minimal downtime and optimal system performance. I am eager to bring my proven track record in IBM i development to Conifer Revenue Cycle Solutions, contributing to your team’s success through reliable and efficient code.\n\nI look forward to the possibility of discussing how my skills in RPGLE and DB2 for i can benefit your organization.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: IBM i RPGLE Developer - Remote",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the IBM i RPGLE Developer - Remote position. With seven years of experience in IBM i (AS/400) development, I specialize in free-format RPGLE, SQLRPGLE, CL, and DB2 for i. My background includes extensive production support and systems development for order entry, pricing, and inventory systems. I am confident my technical skills align well with your requirements for operations development and support.\n\nPlease find my resume attached for your review. I would appreciate the opportunity to discuss how my experience can contribute to Conifer Revenue Cycle Solutions.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "efedadfbe13eaca9",
