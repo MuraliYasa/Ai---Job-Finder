@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-21T17:04:45.101393558+00:00",
-  "rotation": 4,
+  "updated_at": "2026-12-21T19:55:36.825664239+00:00",
+  "rotation": 7,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-21T19:55:36.825664239+00:00",
+      "targets": [
+        "glassdoor.co.in",
+        "instahyre.com",
+        "shine.com"
+      ],
+      "found": 4,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 3,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-21T17:04:45.101393558+00:00",
       "targets": [
@@ -473,22 +489,6 @@
       "dropped_old": 0,
       "dropped_dupes": 2,
       "scored": 1,
-      "letters": 3,
-      "notes": []
-    },
-    {
-      "at": "2026-12-14T21:23:21.564118717+00:00",
-      "targets": [
-        "glassdoor.co.in",
-        "instahyre.com",
-        "shine.com"
-      ],
-      "found": 6,
-      "new": 6,
-      "dropped_dead": 3,
-      "dropped_old": 0,
-      "dropped_dupes": 0,
-      "scored": 3,
       "letters": 3,
       "notes": []
     }
@@ -1346,6 +1346,39 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at IDESLABS. With seven years of experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, CLLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements using RPGLE, CL, and DB2 for i, specifically within order entry, pricing, inventory, and reporting systems. I am accustomed to coordinating closely with business stakeholders to ensure technical solutions meet operational needs. My background also includes significant work with SQL and DDS, allowing me to handle complex data structures and queries effectively.\n\nI have worked with major clients such as FedEx, Optum, and TreeHouse Foods, where I maintained and enhanced critical legacy and modern applications. My expertise in free-format RPG and job scheduling ensures I can contribute immediately to your development and change-management processes. I am based in Hyderabad and am eager to bring my specialized skills in AS/400 development to IDESLABS.\n\nI look forward to the possibility of discussing how my experience can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for AS400 Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer position at IDESLABS. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. My recent work involves enhancing production systems for manufacturing clients, focusing on order entry, inventory, and complex SQL queries. I am based in Hyderabad and am eager to contribute my expertise in modern RPG and application development to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "c7e03de8813b756d",
+      "title": "Application Developer – System i (IBM i / AS400)",
+      "company": "Clock Edge Technologies Pvt Ltd",
+      "location": "Hyderabad, Telangana",
+      "url": "https://www.simplyhired.co.in/job/P6Fedqwfw-tTlQwVDkA506KR-cDu7aG0Wgt91BrUh5mgmkNFLIRrEA",
+      "source": "glassdoor.co.in",
+      "summary": "Looking for an experienced IBM i / AS400 Application Analyst with 4+ years of RPG, RPGLE, CL, and COBOL experience to analyze and document legacy applications.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21T19:55:36.825664239+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong match in core IBM i skills (RPG, RPGLE, CL) and location (Hyderabad).",
+        "Candidate has 7 years of experience, exceeding the 4+ years requirement.",
+        "Missing COBOL experience, which is a specific requirement for this role."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL"
+      ],
+      "missing_skills": [
+        "COBOL"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Application Developer – System i (IBM i / AS400) position at Clock Edge Technologies. With seven years of dedicated experience as a Senior IBM i Developer, I possess the specific technical expertise required to analyze and document legacy applications effectively.\n\nMy professional background is built on deep proficiency in IBM i, AS/400, RPGLE, and CL. Currently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and enhancements for manufacturing clients using RPGLE, CL, and DB2 for i. I have extensive hands-on experience with order entry, pricing, inventory, and reporting systems, ensuring robust application performance and data integrity. My work involves close coordination with business stakeholders to translate complex operational needs into reliable technical solutions.\n\nPrior to my current role, I contributed to significant projects at Mphasis, Optum, and Seneca Global, further solidifying my ability to navigate diverse industry environments including logistics and healthcare. I am adept at using SQL, DDS, and subfiles to maintain and optimize critical business processes. I am confident that my technical skills and experience in production support align perfectly with your requirements for this role.\n\nI am eager to bring my expertise in legacy application analysis to Clock Edge Technologies. Thank you for considering my application.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for Application Developer – System i",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the Application Developer – System i (IBM i / AS400) role at Clock Edge Technologies. With seven years of experience specializing in IBM i, AS/400, RPGLE, and CL, I have a strong track record in analyzing and enhancing legacy applications. My recent work involves production support and system enhancements for manufacturing clients, focusing on order entry, inventory, and reporting systems. I am confident that my technical background and experience with DB2 for i and SQL make me a suitable candidate for this position. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "26fdbb93b55330a7",
