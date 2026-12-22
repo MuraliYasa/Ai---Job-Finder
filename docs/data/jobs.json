@@ -1,11 +1,29 @@
 {
-  "updated_at": "2026-12-22T11:55:27.454703786+00:00",
-  "rotation": 3,
+  "updated_at": "2026-12-22T15:14:19.385969118+00:00",
+  "rotation": 6,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-22T15:14:19.385969118+00:00",
+      "targets": [
+        "foundit.in",
+        "glassdoor.co.in",
+        "instahyre.com"
+      ],
+      "found": 6,
+      "new": 2,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 2,
+      "letters": 0,
+      "notes": [
+        "letters failed: letter writer returned no JSON"
+      ]
+    },
     {
       "at": "2026-12-22T11:55:27.454703786+00:00",
       "targets": [
@@ -471,22 +489,6 @@
       "scored": 0,
       "letters": 2,
       "notes": []
-    },
-    {
-      "at": "2026-12-15T11:36:02.764032228+00:00",
-      "targets": [
-        "foundit.in",
-        "glassdoor.co.in",
-        "instahyre.com"
-      ],
-      "found": 5,
-      "new": 1,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 4,
-      "scored": 1,
-      "letters": 3,
-      "notes": []
     }
   ],
   "jobs": [
@@ -598,6 +600,40 @@
       "email_body": "Dear Hiring Manager,\n\nI am applying for the RPG Developer position at Wipro. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, and DB2 for i. My recent role at Nalashaa involves production support and enhancements for manufacturing systems, focusing on order entry and inventory management. I have a strong background in maintaining stable production environments and collaborating with stakeholders to deliver reliable solutions.\n\nI am based in Hyderabad and available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills in RPG and production support align with your project needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "349fb15c9cdf8b3c",
+      "title": "Support Engineer 2 - AS400, RPGLE, CLLE & DB2",
+      "company": "Blue Yonder",
+      "location": "Hyderabad, India",
+      "url": "https://www.foundit.in/job/support-engineer-2-as400-rpgle-clle-db2-blue-yonder-hyderabad-secunderabad-telangana-70079055",
+      "source": "foundit.in",
+      "summary": "Provide technical support for the AS400‑based Advanced Replenishment application, focusing on RPG ILE/CL400 development, incident resolution, and automation.",
+      "posted_text": "16 days ago",
+      "posted_date": "2026-12-06",
+      "first_seen": "2026-12-22",
+      "last_checked": "2026-12-22T15:14:19.385969118+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Direct match on core technologies (RPGLE, CLLE, DB2) and AS400 platform.",
+        "Location (Hyderabad) is in the candidate's preferred cities.",
+        "Seniority level aligns well with 7 years of experience."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "CLLE",
+        "DB2 for i",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
       "id": "ef4fec7362670940",
       "title": "IBM i RPGLE Developer - Remote",
       "company": "Conifer Revenue Cycle Solutions",
@@ -608,7 +644,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21T17:04:45.101393558+00:00",
+      "last_checked": "2026-12-22T15:14:19.385969118+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -1854,6 +1890,42 @@
         "Virtualization",
         "HA/DR design",
         "Ansible"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "585cdfe534e8df08",
+      "title": "Sr Analyst IT Operations(iSeries/ AS400 UAP )",
+      "company": "Mattel, Inc.",
+      "location": "Hyderabad, India",
+      "url": "https://www.foundit.in/job/sr-analyst-it-operations-iseries-as400-uap-mattel-inc-hyderabad-secunderabad-telangana-50376927",
+      "source": "foundit.in",
+      "summary": "Lead IBM i user access administration, security governance, and L2/L3 support; develop CL scripts for automation and ensure compliance with SOX, PCI, and HIPAA.",
+      "posted_text": "5 days ago",
+      "posted_date": "2026-12-17",
+      "first_seen": "2026-12-22",
+      "last_checked": "2026-12-22T15:14:19.385969118+00:00",
+      "link_status": "unverified",
+      "score": 60,
+      "city_match": true,
+      "reasons": [
+        "Location (Hyderabad) is in the candidate's preferred cities.",
+        "Candidate has CL scripting skills, but the role focuses heavily on security governance and compliance (SOX, PCI, HIPAA) which are not listed in the profile.",
+        "Role is IT Operations/UAP focused, which is a partial match to the candidate's target roles (IBM i Operations)."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "CL"
+      ],
+      "missing_skills": [
+        "User Access Administration",
+        "Security Governance",
+        "SOX Compliance",
+        "PCI Compliance",
+        "HIPAA Compliance"
       ],
       "cover_letter": null,
       "email_subject": null,
