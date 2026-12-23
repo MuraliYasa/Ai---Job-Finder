@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-23T11:43:49.865279042+00:00",
-  "rotation": 5,
+  "updated_at": "2026-12-23T15:05:14.653616499+00:00",
+  "rotation": 8,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-23T15:05:14.653616499+00:00",
+      "targets": [
+        "instahyre.com",
+        "shine.com",
+        "dice.com"
+      ],
+      "found": 4,
+      "new": 2,
+      "dropped_dead": 1,
+      "dropped_old": 0,
+      "dropped_dupes": 2,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-23T11:43:49.865279042+00:00",
       "targets": [
@@ -475,22 +491,6 @@
       "scored": 0,
       "letters": 0,
       "notes": []
-    },
-    {
-      "at": "2026-12-16T07:05:23.904352138+00:00",
-      "targets": [
-        "instahyre.com",
-        "shine.com",
-        "dice.com"
-      ],
-      "found": 6,
-      "new": 4,
-      "dropped_dead": 3,
-      "dropped_old": 0,
-      "dropped_dupes": 2,
-      "scored": 1,
-      "letters": 1,
-      "notes": []
     }
   ],
   "jobs": [
@@ -600,6 +600,39 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Developer position at Wipro. With seven years of professional experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, SQLRPGLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements for critical order entry, pricing, inventory, and reporting systems. I am proficient in using CL and CLLE for job scheduling and system automation, ensuring stable operations in a high-demand environment. My background includes working with diverse clients such as FedEx, Optum, and TreeHouse Foods, where I consistently delivered reliable solutions for complex business processes.\n\nI have a proven track record of coordinating closely with business stakeholders to translate requirements into efficient technical solutions. My expertise in free-format RPG and DDS subfiles allows me to maintain and enhance legacy systems effectively. I am eager to bring my specialized skills in IBM i development and production support to Wipro, contributing to the success of your contract project.\n\nI am based in Hyderabad and available for remote work. I look forward to the opportunity to discuss how my experience can benefit your team.\n\nSincerely,\n\nMurali Krishna Yasa",
       "email_subject": "Application for RPG Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the RPG Developer position at Wipro. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, and DB2 for i. My recent role at Nalashaa involves production support and enhancements for manufacturing systems, focusing on order entry and inventory management. I have a strong background in maintaining stable production environments and collaborating with stakeholders to deliver reliable solutions.\n\nI am based in Hyderabad and available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills in RPG and production support align with your project needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "1f8d54d9327e2930",
+      "title": "Module Lead - IBM I Series/AS400",
+      "company": "Yash Technologies",
+      "location": "Hyderabad",
+      "url": "https://www.instahyre.com/job-613431-module-lead-ibm-i-seriesas400-at-yash-technologies-2-hyderabad",
+      "source": "instahyre.com",
+      "summary": "10+ years of IT software development, 8+ years with RPG, RPGLE, CL, CLLE and SQL on IBM i/AS400. Leads design, development and delivery of iSeries applications.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23T15:05:14.653616499+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match in core skills (RPG, RPGLE, CL, SQL on IBM i/AS400).",
+        "Location (Hyderabad) is in the candidate's preferred cities.",
+        "Role title (Module Lead - IBM I Series/AS400) aligns well with the candidate's target roles and seniority."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "CLLE",
+        "SQL"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Module Lead - IBM I Series/AS400 position at Yash Technologies. With seven years of dedicated experience as a Senior IBM i Developer, I possess the technical depth and leadership capabilities required to lead the design, development, and delivery of iSeries applications.\n\nMy professional background is built on extensive hands-on expertise with IBM i, AS/400, RPGLE, CL, CLLE, and SQL. Currently, I serve as a Senior Software Engineer at Nalashaa for the Fabricut client, where I manage production support and enhancements for critical order entry, pricing, inventory, and reporting systems. My role involves coordinating closely with business stakeholders to ensure seamless system performance and continuous improvement. Prior to this, I have supported major clients including FedEx, Optum, and TreeHouse Foods, further solidifying my proficiency in complex IBM i environments.\n\nI am particularly drawn to Yash Technologies because of your commitment to excellence in software development. My experience aligns perfectly with your requirement for 8+ years of RPG and SQL expertise on IBM i. I am confident that my background in leading development initiatives and my deep understanding of the AS/400 ecosystem will allow me to contribute immediately to your team’s success.\n\nI am based in Hyderabad and am eager to bring my skills to your organization. Thank you for considering my application.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for Module Lead - IBM I Series/AS400",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the Module Lead - IBM I Series/AS400 role at Yash Technologies. With seven years of experience as a Senior IBM i Developer, I specialize in RPGLE, CL, CLLE, and SQL on AS/400 platforms. Currently, I lead production support and enhancements for manufacturing systems at Nalashaa, coordinating directly with business stakeholders to optimize order entry and inventory processes.\n\nMy background includes supporting major clients such as FedEx and Optum, where I developed robust iSeries applications. I am based in Hyderabad and am eager to contribute my expertise in leading design and delivery of IBM i solutions to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills align with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "349fb15c9cdf8b3c",
@@ -1388,7 +1421,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-22T17:39:20.017882311+00:00",
+      "last_checked": "2026-12-23T15:05:14.653616499+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
