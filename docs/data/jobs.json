@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-23T17:31:05.489236996+00:00",
-  "rotation": 1,
+  "updated_at": "2026-12-23T20:03:50.222034359+00:00",
+  "rotation": 4,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-23T20:03:50.222034359+00:00",
+      "targets": [
+        "naukri.com",
+        "indeed.com",
+        "foundit.in"
+      ],
+      "found": 11,
+      "new": 2,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 9,
+      "scored": 2,
+      "letters": 2,
+      "notes": []
+    },
     {
       "at": "2026-12-23T17:31:05.489236996+00:00",
       "targets": [
@@ -475,22 +491,6 @@
       "scored": 0,
       "letters": 0,
       "notes": []
-    },
-    {
-      "at": "2026-12-16T18:13:46.499869637+00:00",
-      "targets": [
-        "naukri.com",
-        "indeed.com",
-        "foundit.in"
-      ],
-      "found": 6,
-      "new": 2,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 4,
-      "scored": 2,
-      "letters": 2,
-      "notes": []
     }
   ],
   "jobs": [
@@ -633,6 +633,39 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Module Lead - IBM I Series/AS400 position at Yash Technologies. With seven years of dedicated experience as a Senior IBM i Developer, I possess the technical depth and leadership capabilities required to lead the design, development, and delivery of iSeries applications.\n\nMy professional background is built on extensive hands-on expertise with IBM i, AS/400, RPGLE, CL, CLLE, and SQL. Currently, I serve as a Senior Software Engineer at Nalashaa for the Fabricut client, where I manage production support and enhancements for critical order entry, pricing, inventory, and reporting systems. My role involves coordinating closely with business stakeholders to ensure seamless system performance and continuous improvement. Prior to this, I have supported major clients including FedEx, Optum, and TreeHouse Foods, further solidifying my proficiency in complex IBM i environments.\n\nI am particularly drawn to Yash Technologies because of your commitment to excellence in software development. My experience aligns perfectly with your requirement for 8+ years of RPG and SQL expertise on IBM i. I am confident that my background in leading development initiatives and my deep understanding of the AS/400 ecosystem will allow me to contribute immediately to your team’s success.\n\nI am based in Hyderabad and am eager to bring my skills to your organization. Thank you for considering my application.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for Module Lead - IBM I Series/AS400",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the Module Lead - IBM I Series/AS400 role at Yash Technologies. With seven years of experience as a Senior IBM i Developer, I specialize in RPGLE, CL, CLLE, and SQL on AS/400 platforms. Currently, I lead production support and enhancements for manufacturing systems at Nalashaa, coordinating directly with business stakeholders to optimize order entry and inventory processes.\n\nMy background includes supporting major clients such as FedEx and Optum, where I developed robust iSeries applications. I am based in Hyderabad and am eager to contribute my expertise in leading design and delivery of IBM i solutions to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills align with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "d46a0c349a353700",
+      "title": "Sr. Programmer Analyst AS/400",
+      "company": "Populus Financial Group, Inc.",
+      "location": "Remote",
+      "url": "https://www.indeed.com/viewjob?jk=2405b37dd6a2bced&vjs=3",
+      "source": "indeed.com",
+      "summary": "Design and write IBM i corporate software, provide production support, and require strong RPG, CLP and SQL skills with 7+ years of modern RPG experience.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23T20:03:50.222034359+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Excellent match for seniority (7+ years) and core skills (RPG, CL, SQL).",
+        "Location is Remote, which is in the candidate's preferred cities.",
+        "Role title aligns well with target roles (AS/400 Developer)."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CL",
+        "SQL",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Sr. Programmer Analyst AS/400 position at Populus Financial Group, Inc. With seven years of dedicated experience as an IBM i developer, I possess the specific technical proficiency and production support background required for this role.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and enhancements for manufacturing systems using RPGLE, CL, and DB2 for i. My work involves maintaining critical order entry, pricing, inventory, and reporting applications. I have a proven track record of coordinating closely with business stakeholders to ensure system reliability and efficiency. Prior to this, I supported logistics and pharmacy-claims operations at Mphasis and Optum, further solidifying my expertise in modern RPG development and SQL.\n\nMy skill set aligns perfectly with your requirements for strong RPG, CLP, and SQL capabilities. I am comfortable working in free-format RPG and managing complex job scheduling and subfile structures. I am eager to bring my experience in designing and writing corporate software to your team, ensuring robust production support and continuous system improvement.\n\nI am available for remote work and would welcome the opportunity to discuss how my background fits your needs. Thank you for your time and consideration.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for Sr. Programmer Analyst AS/400",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the Sr. Programmer Analyst AS/400 role at Populus Financial Group. With seven years of experience in IBM i development, I specialize in RPGLE, CL, and SQL, with a strong focus on production support and system enhancements.\n\nMy recent work involves maintaining critical order entry and inventory systems for manufacturing clients, ensuring high availability and performance. I am proficient in modern RPG and have extensive experience coordinating with business stakeholders to resolve issues and implement improvements. I am confident my technical skills and operational experience align well with your requirements.\n\nPlease find my resume attached for your review. I look forward to the possibility of discussing how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "349fb15c9cdf8b3c",
@@ -1373,6 +1406,39 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at IDESLABS. With seven years of experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, CLLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements using RPGLE, CL, and DB2 for i, specifically within order entry, pricing, inventory, and reporting systems. I am accustomed to coordinating closely with business stakeholders to ensure technical solutions meet operational needs. My background also includes significant work with SQL and DDS, allowing me to handle complex data structures and queries effectively.\n\nI have worked with major clients such as FedEx, Optum, and TreeHouse Foods, where I maintained and enhanced critical legacy and modern applications. My expertise in free-format RPG and job scheduling ensures I can contribute immediately to your development and change-management processes. I am based in Hyderabad and am eager to bring my specialized skills in AS/400 development to IDESLABS.\n\nI look forward to the possibility of discussing how my experience can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for AS400 Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer position at IDESLABS. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. My recent work involves enhancing production systems for manufacturing clients, focusing on order entry, inventory, and complex SQL queries. I am based in Hyderabad and am eager to contribute my expertise in modern RPG and application development to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "913cd107ddfb7b04",
+      "title": "Software Engineer",
+      "company": "",
+      "location": "Hyderabad, Telangana",
+      "url": "https://in.indeed.com/viewjob?jk=374212e98ad0bef5&vjs=3",
+      "source": "indeed.com",
+      "summary": "Software Engineer role at Infor focusing on IBM i development (ILE, CLLE, SQL, DDS) with required experience in IBM programming languages and RESTful APIs.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23T20:03:50.222034359+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong overlap in core IBM i skills (ILE, CLLE, SQL, DDS).",
+        "Location matches preferred city (Hyderabad).",
+        "Missing RESTful API experience which is required for the role."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "CLLE",
+        "SQL",
+        "DDS"
+      ],
+      "missing_skills": [
+        "RESTful APIs"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Software Engineer position at Infor. With seven years of dedicated experience as an IBM i (AS/400) Developer, I possess the specific technical expertise required for this role, particularly in ILE, CLLE, SQL, and DDS.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My work involves production support and enhancements on IBM i using RPGLE, CL, and DB2 for i. I have extensive hands-on experience developing and maintaining order entry, pricing, inventory, and reporting systems. My background includes coordinating closely with business stakeholders to ensure technical solutions align with operational needs. Prior to this, I worked with Mphasis, Optum, and Seneca Global, further solidifying my proficiency in IBM programming languages across logistics, pharmacy-claims, and food-industry sectors.\n\nMy technical skill set is deeply rooted in the IBM i ecosystem. I am proficient in Free-format RPG, SQLRPGLE, and DDS subfiles. I understand the importance of robust production support and job scheduling in maintaining system integrity. I am eager to bring my specialized knowledge of IBM i development to Infor, contributing to your team’s success through reliable and efficient software solutions.\n\nI am based in Hyderabad and am ready to discuss how my background aligns with your requirements.\n\nSincerely,\n\nMurali Krishna Yasa",
+      "email_subject": "Application for Software Engineer Role",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the Software Engineer position at Infor in Hyderabad. With seven years of experience as an IBM i Developer, I specialize in ILE, CLLE, SQL, and DDS. My recent role involves production support and enhancements using RPGLE and DB2 for i for manufacturing clients. I have a strong track record in developing order entry, pricing, and inventory systems while coordinating with business stakeholders. I am confident my expertise in IBM programming languages aligns well with your team’s needs. Please find my resume attached for your review. I look forward to the opportunity to discuss how my background can contribute to Infor’s projects.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "c7e03de8813b756d",
