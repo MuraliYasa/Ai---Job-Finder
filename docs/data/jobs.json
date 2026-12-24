@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-24T17:24:51.178189871+00:00",
-  "rotation": 3,
+  "updated_at": "2026-12-24T20:06:35.071679896+00:00",
+  "rotation": 6,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-24T20:06:35.071679896+00:00",
+      "targets": [
+        "foundit.in",
+        "glassdoor.co.in",
+        "instahyre.com"
+      ],
+      "found": 4,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 3,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-24T17:24:51.178189871+00:00",
       "targets": [
@@ -475,22 +491,6 @@
       "notes": [
         "letters failed: letter writer returned no JSON"
       ]
-    },
-    {
-      "at": "2026-12-17T14:32:35.718601206+00:00",
-      "targets": [
-        "foundit.in",
-        "glassdoor.co.in",
-        "instahyre.com"
-      ],
-      "found": 8,
-      "new": 3,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 5,
-      "scored": 3,
-      "letters": 1,
-      "notes": []
     }
   ],
   "jobs": [
@@ -1854,6 +1854,42 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at Heptarc Technology Solutions. With seven years of experience as a Senior IBM i Developer, I possess the specific technical expertise required to extract and map data from AS/400 systems for migration projects.\n\nMy core proficiency lies in IBM i, AS/400, DB2 for i, SQL, and DDS. In my current role at Nalashaa, I manage production support and enhancements using RPGLE, CL, and DB2 for i, focusing on order entry, pricing, and inventory systems. I have extensive experience reading and interpreting RPG and CL code to understand data structures, which is critical for accurate data extraction and conversion. My background includes working with complex manufacturing and logistics environments, where I coordinate closely with business stakeholders to ensure data integrity and system reliability.\n\nI am confident that my hands-on experience with DDS and SQLRPGLE will allow me to effectively document and convert legacy data for your Snowflake migration initiative. I am eager to bring my technical skills and attention to detail to Heptarc Technology Solutions.\n\nThank you for your time and consideration.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for AS400 Developer Role",
       "email_body": "Dear Hiring Team,\n\nI am applying for the AS400 Developer position at Heptarc Technology Solutions. With seven years of experience in IBM i development, I specialize in DB2 for i, SQL, DDS, and RPGLE. My recent work involves extracting and mapping data from AS/400 systems for production support and enhancement, directly aligning with your migration requirements. I am proficient in reading RPG and CL code to facilitate data conversion and documentation. I am based in Hyderabad and available for remote work. Please find my resume attached for your review. I look forward to the opportunity to discuss how my skills can support your data migration goals.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "6b854850d6b977cd",
+      "title": "Senior AS400 Administrator",
+      "company": "Ensono",
+      "location": "Hyderabad",
+      "url": "https://www.instahyre.com/job-620386-senior-as400-administrator-at-ensono-hyderabad",
+      "source": "instahyre.com",
+      "summary": "5-9 years managing AS400/iSeries systems; install/configure/patch IBM i OS, DB2/400, CL programming; support incidents, backups, performance tuning, and security policies.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-24",
+      "last_checked": "2026-12-24T20:06:35.071679896+00:00",
+      "link_status": "unverified",
+      "score": 75,
+      "city_match": true,
+      "reasons": [
+        "Strong overlap in core IBM i and AS400 skills, including CL programming and DB2.",
+        "Location matches preferred city of Hyderabad.",
+        "Candidate's 7 years of experience fits the 5-9 years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "CL",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "OS installation/configuration/patching",
+        "Security policies",
+        "Performance tuning",
+        "Backups"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Senior AS400 Administrator position at Ensono. With seven years of professional experience as an IBM i developer, I have built a robust foundation in managing and enhancing critical business applications on the AS/400 platform. My background aligns closely with your requirements for deep technical expertise in IBM i, AS/400, CL, and DB2 for i.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. In this role, I manage production support and enhancements for order entry, pricing, inventory, and reporting systems. I write and maintain complex RPGLE and CL programs, ensuring system stability and efficiency. My work involves close coordination with business stakeholders to translate operational needs into reliable technical solutions. Prior to this, I supported logistics and pharmacy-claims clients at Mphasis and Optum, further refining my ability to handle high-volume transactional systems.\n\nMy technical proficiency includes advanced CL programming, SQLRPGLE, and DB2 for i database management. I am experienced in job scheduling and production support, ensuring minimal downtime and optimal system performance. I am eager to bring my hands-on experience with IBM i systems to Ensono, contributing to the stability and success of your infrastructure. I am based in Hyderabad and available for immediate discussion.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for Senior AS400 Administrator",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the Senior AS400 Administrator role at Ensono. With seven years of experience in IBM i development, I specialize in RPGLE, CL, and DB2 for i. My recent work involves production support and system enhancements for manufacturing clients, focusing on order entry, inventory, and reporting systems. I have a strong track record of coordinating with stakeholders to ensure system reliability and efficiency. I am based in Hyderabad and am eager to contribute my technical expertise to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss how my background in AS/400 systems aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "3f438f9172aebd44",
