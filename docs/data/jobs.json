@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-24T15:00:50.603091585+00:00",
-  "rotation": 0,
+  "updated_at": "2026-12-24T17:24:51.178189871+00:00",
+  "rotation": 3,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-24T17:24:51.178189871+00:00",
+      "targets": [
+        "linkedin.com/jobs",
+        "naukri.com",
+        "indeed.com"
+      ],
+      "found": 7,
+      "new": 2,
+      "dropped_dead": 2,
+      "dropped_old": 0,
+      "dropped_dupes": 5,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-24T15:00:50.603091585+00:00",
       "targets": [
@@ -475,22 +491,6 @@
       "scored": 3,
       "letters": 1,
       "notes": []
-    },
-    {
-      "at": "2026-12-17T11:09:49.334108543+00:00",
-      "targets": [
-        "linkedin.com/jobs",
-        "naukri.com",
-        "indeed.com"
-      ],
-      "found": 9,
-      "new": 3,
-      "dropped_dead": 4,
-      "dropped_old": 1,
-      "dropped_dupes": 6,
-      "scored": 2,
-      "letters": 2,
-      "notes": []
     }
   ],
   "jobs": [
@@ -645,7 +645,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23T20:03:50.222034359+00:00",
+      "last_checked": "2026-12-24T17:24:51.178189871+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -1418,7 +1418,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23T20:03:50.222034359+00:00",
+      "last_checked": "2026-12-24T17:24:51.178189871+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
