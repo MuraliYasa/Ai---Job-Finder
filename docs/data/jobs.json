@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-24T11:48:36.925622243+00:00",
-  "rotation": 7,
+  "updated_at": "2026-12-24T15:00:50.603091585+00:00",
+  "rotation": 0,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-24T15:00:50.603091585+00:00",
+      "targets": [
+        "dice.com",
+        "careers: Kyndryl, Capgemini, Cognizant",
+        "careers: HCLTech, Infosys, TCS"
+      ],
+      "found": 2,
+      "new": 2,
+      "dropped_dead": 2,
+      "dropped_old": 0,
+      "dropped_dupes": 0,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-24T11:48:36.925622243+00:00",
       "targets": [
@@ -474,22 +490,6 @@
       "dropped_dupes": 6,
       "scored": 2,
       "letters": 2,
-      "notes": []
-    },
-    {
-      "at": "2026-12-16T22:16:45.186897677+00:00",
-      "targets": [
-        "dice.com",
-        "careers: Kyndryl, Capgemini, Cognizant",
-        "careers: HCLTech, Infosys, TCS"
-      ],
-      "found": 3,
-      "new": 2,
-      "dropped_dead": 2,
-      "dropped_old": 0,
-      "dropped_dupes": 1,
-      "scored": 0,
-      "letters": 0,
       "notes": []
     }
   ],
