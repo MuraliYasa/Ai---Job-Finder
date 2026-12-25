@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-25T17:20:49.552378194+00:00",
-  "rotation": 5,
+  "updated_at": "2026-12-25T19:59:28.046045221+00:00",
+  "rotation": 8,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-25T19:59:28.046045221+00:00",
+      "targets": [
+        "instahyre.com",
+        "shine.com",
+        "dice.com"
+      ],
+      "found": 8,
+      "new": 7,
+      "dropped_dead": 7,
+      "dropped_old": 0,
+      "dropped_dupes": 1,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-25T17:20:49.552378194+00:00",
       "targets": [
@@ -472,22 +488,6 @@
       "dropped_dupes": 3,
       "scored": 0,
       "letters": 0,
-      "notes": []
-    },
-    {
-      "at": "2026-12-18T14:14:43.428148679+00:00",
-      "targets": [
-        "instahyre.com",
-        "shine.com",
-        "dice.com"
-      ],
-      "found": 7,
-      "new": 6,
-      "dropped_dead": 4,
-      "dropped_old": 0,
-      "dropped_dupes": 1,
-      "scored": 2,
-      "letters": 2,
       "notes": []
     }
   ],
