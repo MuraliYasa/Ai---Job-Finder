@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-25T11:42:43.335131583+00:00",
-  "rotation": 9,
+  "updated_at": "2026-12-25T15:01:45.339439738+00:00",
+  "rotation": 2,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-25T15:01:45.339439738+00:00",
+      "targets": [
+        "careers: HCLTech, Infosys, TCS",
+        "linkedin.com/jobs",
+        "naukri.com"
+      ],
+      "found": 5,
+      "new": 4,
+      "dropped_dead": 0,
+      "dropped_old": 1,
+      "dropped_dupes": 1,
+      "scored": 3,
+      "letters": 2,
+      "notes": []
+    },
     {
       "at": "2026-12-25T11:42:43.335131583+00:00",
       "targets": [
@@ -473,22 +489,6 @@
       "scored": 1,
       "letters": 2,
       "notes": []
-    },
-    {
-      "at": "2026-12-17T19:11:59.342513355+00:00",
-      "targets": [
-        "careers: HCLTech, Infosys, TCS",
-        "linkedin.com/jobs",
-        "naukri.com"
-      ],
-      "found": 7,
-      "new": 3,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 4,
-      "scored": 3,
-      "letters": 3,
-      "notes": []
     }
   ],
   "jobs": [
@@ -600,6 +600,38 @@
       "email_body": "Dear Hiring Manager,\n\nI am applying for the RPG Developer position at Wipro. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, and DB2 for i. My recent role at Nalashaa involves production support and enhancements for manufacturing systems, focusing on order entry and inventory management. I have a strong background in maintaining stable production environments and collaborating with stakeholders to deliver reliable solutions.\n\nI am based in Hyderabad and available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills in RPG and production support align with your project needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "770c94284104cbf9",
+      "title": "RPG Engineer (iSeries/AS400) - REMOTE",
+      "company": "DriveTime",
+      "location": "Remote (Tempe, AZ)",
+      "url": "https://www.linkedin.com/jobs/view/senior-rpg-engineer-iseries-as400-remote-at-drivetime-4160162632",
+      "source": "linkedin.com/jobs",
+      "summary": "Looking for 3+ years IBM iSeries RPG experience to develop, maintain and modernize mission‑critical RPG applications, including RPG IV, ILE, SQLRPGLE and CL.",
+      "posted_text": "2 days ago",
+      "posted_date": "2026-12-23",
+      "first_seen": "2026-12-25",
+      "last_checked": "2026-12-25T15:01:45.339439738+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match in core skills: RPG IV, SQLRPGLE, and CL are explicitly listed in the candidate profile.",
+        "Location is Remote, which is in the candidate's preferred cities.",
+        "Experience of 7 years exceeds the 3+ years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPG IV",
+        "SQLRPGLE",
+        "CL"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Engineer (iSeries/AS400) position at DriveTime. With seven years of professional experience as a Senior IBM i Developer, I possess the specific technical expertise required to develop, maintain, and modernize mission-critical applications.\n\nMy core competencies align directly with your requirements for RPG IV, ILE, SQLRPGLE, and CL. Currently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for Fabricut’s manufacturing systems. I work extensively with RPGLE, CL, and DB2 for i to manage order entry, pricing, inventory, and reporting modules. My background includes supporting complex logistics and pharmacy-claims systems for clients such as FedEx and Optum, ensuring high availability and performance for critical business operations.\n\nI am proficient in both traditional and free-format RPG, with a strong focus on writing efficient SQLRPGLE code and managing job scheduling via CL. I have a proven track record of coordinating closely with business stakeholders to translate functional requirements into robust technical solutions. I am eager to bring my deep understanding of the IBM i ecosystem to DriveTime, contributing to the stability and evolution of your core applications.\n\nI am available for remote work and would welcome the opportunity to discuss how my experience fits your team’s needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: RPG Engineer (iSeries/AS400) - REMOTE",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the RPG Engineer (iSeries/AS400) - REMOTE position at DriveTime. With seven years of experience as a Senior IBM i Developer, I specialize in RPG IV, SQLRPGLE, and CL. I have extensive experience maintaining and modernizing mission-critical applications for manufacturing and logistics clients, including FedEx and Fabricut. My background in order entry, inventory, and reporting systems aligns well with your requirements for developing and supporting core RPG applications. I am confident in my ability to contribute effectively to your team’s goals. Please find my resume attached for your review. I look forward to the possibility of discussing this opportunity further.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "1f8d54d9327e2930",
       "title": "Module Lead - IBM I Series/AS400",
       "company": "Yash Technologies",
@@ -643,7 +675,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-23",
-      "last_checked": "2026-12-24T17:24:51.178189871+00:00",
+      "last_checked": "2026-12-25T15:01:45.339439738+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -1235,6 +1267,42 @@
       "email_body": "Dear Hiring Team,\n\nI am applying for the As400 Developer role at Cloudxtreme Technologies. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. I have extensive experience in production support, performance optimization, and maintaining order entry and inventory systems for manufacturing and logistics clients.\n\nMy background includes working with Nalashaa, Mphasis, and Optum, where I developed modular code and coordinated with stakeholders to enhance system reliability. I am based in Hyderabad and am eager to contribute my technical skills to your team.\n\nPlease find my resume attached for your review. I look forward to the opportunity to discuss how my experience aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "5bf645178cb1fa26",
+      "title": "As400 Developer",
+      "company": "Tech Mahindra",
+      "location": "Hyderabad, Chennai, Bengaluru",
+      "url": "https://www.naukri.com/job-listings-as400-developer-tech-mahindra-hyderabad-chennai-bengaluru-4-to-7-years-151226028440",
+      "source": "naukri.com",
+      "summary": "Looking for a hands‑on AS/400 (IBM i) Developer with 4‑5 years experience to design, develop, test and support applications using ILE RPG, CL/CLLE, SQL and DB2 for i, including production incident analysis and API integration.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-25",
+      "last_checked": "2026-12-25T15:01:45.339439738+00:00",
+      "link_status": "live",
+      "score": 90,
+      "city_match": true,
+      "reasons": [
+        "Excellent skill match: ILE RPG, CL/CLLE, SQL, and DB2 for i are all in the candidate's profile.",
+        "Location includes Hyderabad, which is a preferred city.",
+        "Experience of 7 years is slightly above the 4-5 years requirement, which is generally acceptable."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPG IV",
+        "CL",
+        "CLLE",
+        "SQL",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "API integration"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the As400 Developer position at Tech Mahindra. With seven years of experience as a Senior IBM i Developer, I have built a robust foundation in ILE RPG, CL/CLLE, SQL, and DB2 for i, which aligns perfectly with your requirements for application design, development, and support.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My work involves production support and enhancements on IBM i, specifically focusing on order entry, pricing, inventory, and reporting systems. I am proficient in Free-format RPG and SQLRPGLE, and I regularly coordinate with business stakeholders to ensure technical solutions meet operational needs. My background includes significant tenure with major clients such as FedEx, Optum, and TreeHouse Foods, where I managed critical production environments and incident analysis.\n\nI am based in Hyderabad and am eager to bring my expertise in RPG IV and database management to your team. I am confident that my hands-on experience with AS/400 technologies will allow me to contribute effectively to your projects from day one. I look forward to the possibility of discussing how my skills can support Tech Mahindra’s goals.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for As400 Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am submitting my application for the As400 Developer position at Tech Mahindra. With seven years of experience in IBM i development, I specialize in ILE RPG, CL, and DB2 for i. My recent role involves production support and system enhancements for manufacturing clients, focusing on order entry and inventory systems. I am based in Hyderabad and am eager to contribute to your team’s technical initiatives. Please find my resume attached for your review. I look forward to the opportunity to discuss how my background in AS/400 development aligns with your current needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "b6d7349949e7090d",
       "title": "Rpg Developer",
       "company": "illumifin",
@@ -1416,7 +1484,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-23",
-      "last_checked": "2026-12-24T17:24:51.178189871+00:00",
+      "last_checked": "2026-12-25T15:01:45.339439738+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
@@ -2025,6 +2093,42 @@
         "SOX Compliance",
         "PCI Compliance",
         "HIPAA Compliance"
+      ],
+      "cover_letter": null,
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "id": "989d65d85c0221da",
+      "title": "Freelance AS400 Architect",
+      "company": "Leading MNC",
+      "location": "Remote",
+      "url": "https://in.linkedin.com/jobs/view/freelance-as400-architect-at-leading-mnc-4445802976",
+      "source": "linkedin.com/jobs",
+      "summary": "Contract role for 10‑15 years of IBM AS/400 experience, focusing on RPG III/IV/ILE, COBOL, CL, DB2 and integration with Java/ETL in a 100% remote setup.",
+      "posted_text": "2 days ago",
+      "posted_date": "2026-12-23",
+      "first_seen": "2026-12-25",
+      "last_checked": "2026-12-25T15:01:45.339439738+00:00",
+      "link_status": "unverified",
+      "score": 40,
+      "city_match": true,
+      "reasons": [
+        "Candidate has 7 years of experience, which is below the 10-15 years requirement.",
+        "Job requires COBOL and Java/ETL integration, which are not listed in the candidate's skills.",
+        "Location is Remote, which matches preferences."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPG IV",
+        "CL",
+        "DB2 for i"
+      ],
+      "missing_skills": [
+        "COBOL",
+        "Java",
+        "ETL"
       ],
       "cover_letter": null,
       "email_subject": null,
