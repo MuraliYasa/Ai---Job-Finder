@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-25T15:01:45.339439738+00:00",
-  "rotation": 2,
+  "updated_at": "2026-12-25T17:20:49.552378194+00:00",
+  "rotation": 5,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-25T17:20:49.552378194+00:00",
+      "targets": [
+        "indeed.com",
+        "foundit.in",
+        "glassdoor.co.in"
+      ],
+      "found": 4,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 3,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-25T15:01:45.339439738+00:00",
       "targets": [
@@ -473,22 +489,6 @@
       "scored": 2,
       "letters": 2,
       "notes": []
-    },
-    {
-      "at": "2026-12-18T10:42:54.082994489+00:00",
-      "targets": [
-        "indeed.com",
-        "foundit.in",
-        "glassdoor.co.in"
-      ],
-      "found": 6,
-      "new": 1,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 5,
-      "scored": 1,
-      "letters": 2,
-      "notes": []
     }
   ],
   "jobs": [
@@ -630,6 +630,41 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPG Engineer (iSeries/AS400) position at DriveTime. With seven years of professional experience as a Senior IBM i Developer, I possess the specific technical expertise required to develop, maintain, and modernize mission-critical applications.\n\nMy core competencies align directly with your requirements for RPG IV, ILE, SQLRPGLE, and CL. Currently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for Fabricut’s manufacturing systems. I work extensively with RPGLE, CL, and DB2 for i to manage order entry, pricing, inventory, and reporting modules. My background includes supporting complex logistics and pharmacy-claims systems for clients such as FedEx and Optum, ensuring high availability and performance for critical business operations.\n\nI am proficient in both traditional and free-format RPG, with a strong focus on writing efficient SQLRPGLE code and managing job scheduling via CL. I have a proven track record of coordinating closely with business stakeholders to translate functional requirements into robust technical solutions. I am eager to bring my deep understanding of the IBM i ecosystem to DriveTime, contributing to the stability and evolution of your core applications.\n\nI am available for remote work and would welcome the opportunity to discuss how my experience fits your team’s needs.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application: RPG Engineer (iSeries/AS400) - REMOTE",
       "email_body": "Dear Hiring Team,\n\nI am applying for the RPG Engineer (iSeries/AS400) - REMOTE position at DriveTime. With seven years of experience as a Senior IBM i Developer, I specialize in RPG IV, SQLRPGLE, and CL. I have extensive experience maintaining and modernizing mission-critical applications for manufacturing and logistics clients, including FedEx and Fabricut. My background in order entry, inventory, and reporting systems aligns well with your requirements for developing and supporting core RPG applications. I am confident in my ability to contribute effectively to your team’s goals. Please find my resume attached for your review. I look forward to the possibility of discussing this opportunity further.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "e591a08f73d7bd39",
+      "title": "RPGLE Developer (IBM iSeries / AS400) - EST & CST",
+      "company": "Two95 International Inc.",
+      "location": "Remote (United States)",
+      "url": "https://www.indeed.com/q-ibm-i,-iseries,-as400-rpg,-rpgle-developer-remote-jobs.html",
+      "source": "indeed.com",
+      "summary": "Contract RPGLE developer (5+ years) required to design, develop, and maintain IBM iSeries/AS400 applications using RPG IV, free‑format RPG, CL, embedded SQL, and DB2 in an Agile environment.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-25",
+      "last_checked": "2026-12-25T17:20:49.552378194+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Direct match for RPGLE and IBM i/AS400 development skills",
+        "Location is Remote, which is in preferred_cities",
+        "Experience of 7 years meets the 5+ years requirement"
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "RPG IV",
+        "Free-format RPG",
+        "CL",
+        "DB2 for i",
+        "SQL"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the RPGLE Developer position at Two95 International Inc. With seven years of professional experience as a Senior IBM i Developer, I possess the specific technical expertise required to design, develop, and maintain AS/400 applications in an Agile environment.\n\nMy core competencies align directly with your requirements, including extensive hands-on experience with IBM i, AS/400, RPGLE, RPG IV, Free-format RPG, CL, DB2 for i, and SQL. Currently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for manufacturing systems. I have successfully managed order entry, pricing, inventory, and reporting modules, coordinating closely with business stakeholders to ensure system reliability and efficiency. My background includes supporting critical applications for major clients such as FedEx, Optum, and TreeHouse Foods, demonstrating my ability to deliver robust solutions in diverse industries.\n\nI am eager to bring my proficiency in embedded SQL and CLLE to your team, contributing to the continued success of your IBM iSeries applications. I am available for remote work and can accommodate EST and CST time zones. I look forward to the possibility of discussing how my skills can benefit Two95 International Inc.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: RPGLE Developer (IBM iSeries / AS400)",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the RPGLE Developer role at Two95 International Inc. With seven years of experience in IBM i development, I specialize in RPGLE, RPG IV, Free-format RPG, CL, and DB2 for i. My recent work involves maintaining production systems for order entry, pricing, and inventory, ensuring high availability and performance. I am comfortable working in Agile environments and coordinating with stakeholders to deliver technical solutions. I am based in Hyderabad and available for remote work within EST and CST time zones. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your team’s needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "1f8d54d9327e2930",
@@ -1932,7 +1967,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-24",
-      "last_checked": "2026-12-24T20:06:35.071679896+00:00",
+      "last_checked": "2026-12-25T17:20:49.552378194+00:00",
       "link_status": "unverified",
       "score": 75,
       "city_match": true,
