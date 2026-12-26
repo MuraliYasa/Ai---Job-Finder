@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-26T11:12:11.312796355+00:00",
-  "rotation": 1,
+  "updated_at": "2026-12-26T14:24:00.144253948+00:00",
+  "rotation": 4,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-26T14:24:00.144253948+00:00",
+      "targets": [
+        "naukri.com",
+        "indeed.com",
+        "foundit.in"
+      ],
+      "found": 7,
+      "new": 1,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 6,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-26T11:12:11.312796355+00:00",
       "targets": [
@@ -473,22 +489,6 @@
       "scored": 0,
       "letters": 0,
       "notes": []
-    },
-    {
-      "at": "2026-12-18T19:08:34.141669263+00:00",
-      "targets": [
-        "naukri.com",
-        "indeed.com",
-        "foundit.in"
-      ],
-      "found": 8,
-      "new": 1,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 7,
-      "scored": 1,
-      "letters": 1,
-      "notes": []
     }
   ],
   "jobs": [
@@ -600,6 +600,44 @@
       "email_body": "Dear Hiring Manager,\n\nI am applying for the RPG Developer position at Wipro. With seven years of experience in IBM i development, I specialize in RPGLE, SQLRPGLE, and DB2 for i. My recent role at Nalashaa involves production support and enhancements for manufacturing systems, focusing on order entry and inventory management. I have a strong background in maintaining stable production environments and collaborating with stakeholders to deliver reliable solutions.\n\nI am based in Hyderabad and available for remote work. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my skills in RPG and production support align with your project needs.\n\nBest regards,\n\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
+      "id": "56839ba75600be85",
+      "title": "As400 Developer",
+      "company": "Cloudxtreme Technologies Private Limited",
+      "location": "Hyderabad, Bengaluru",
+      "url": "https://www.foundit.in/job/as400-developer-cloudxtreme-technologies-private-limited-hyderabad-secunderabad-telangana-39645558",
+      "source": "foundit.in",
+      "summary": "Looking for 5+ years of IBM i (AS/400) development experience with RPGLE, ILE, CLLE, DB2/400 (DDS, SQL) and free‑format RPG. Responsibilities include design, development, debugging, performance tuning and production support.",
+      "posted_text": "8 days ago",
+      "posted_date": "2026-12-18",
+      "first_seen": "2026-12-26",
+      "last_checked": "2026-12-26T14:24:00.144253948+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match on core IBM i and RPGLE skills",
+        "Location is in preferred cities (Hyderabad)",
+        "Experience level (7 years) meets the 5+ years requirement"
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CLLE",
+        "DB2 for i",
+        "SQL",
+        "DDS",
+        "Free-format RPG",
+        "Production support"
+      ],
+      "missing_skills": [
+        "ILE"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the As400 Developer position at Cloudxtreme Technologies. With seven years of dedicated experience as a Senior IBM i Developer, I have built a robust expertise in RPGLE, CLLE, DB2 for i, SQL, DDS, and free-format RPG. My background aligns perfectly with your requirement for design, development, debugging, and production support.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting Fabricut’s manufacturing operations. I manage critical order entry, pricing, inventory, and reporting systems, ensuring high availability through rigorous production support and performance tuning. My work involves close coordination with business stakeholders to translate requirements into efficient technical solutions. Previously, I contributed to logistics and pharmacy-claims systems at Mphasis and Optum, further refining my ability to handle complex legacy and modernized IBM i environments.\n\nI am eager to bring my specialized skills in AS/400 development and my proven track record in enhancing system reliability to Cloudxtreme Technologies. I am confident that my technical proficiency and commitment to quality will allow me to make an immediate impact on your team.\n\nI look forward to the possibility of discussing how my experience fits your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for As400 Developer Role",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the As400 Developer position at Cloudxtreme Technologies. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, DB2 for i, SQL, DDS, and free-format RPG. My recent role involves managing production support and enhancing order entry and inventory systems for a manufacturing client, directly aligning with your requirements for design, debugging, and performance tuning.\n\nI am based in Hyderabad and am eager to contribute my technical expertise to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background in AS/400 development can support your current projects.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
       "id": "e591a08f73d7bd39",
       "title": "RPGLE Developer (IBM iSeries / AS400) - EST & CST",
       "company": "Two95 International Inc.",
@@ -610,7 +648,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-25",
-      "last_checked": "2026-12-25T17:20:49.552378194+00:00",
+      "last_checked": "2026-12-26T14:24:00.144253948+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -1902,7 +1940,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-24",
-      "last_checked": "2026-12-25T17:20:49.552378194+00:00",
+      "last_checked": "2026-12-26T14:24:00.144253948+00:00",
       "link_status": "unverified",
       "score": 75,
       "city_match": true,
