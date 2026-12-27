@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-27T14:44:29.670578337+00:00",
-  "rotation": 6,
+  "updated_at": "2026-12-27T17:04:43.901406418+00:00",
+  "rotation": 9,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-27T17:04:43.901406418+00:00",
+      "targets": [
+        "shine.com",
+        "dice.com",
+        "careers: Kyndryl, Capgemini, Cognizant"
+      ],
+      "found": 7,
+      "new": 7,
+      "dropped_dead": 7,
+      "dropped_old": 0,
+      "dropped_dupes": 0,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-27T14:44:29.670578337+00:00",
       "targets": [
@@ -472,22 +488,6 @@
       "dropped_dupes": 3,
       "scored": 2,
       "letters": 2,
-      "notes": []
-    },
-    {
-      "at": "2026-12-20T10:19:04.331762539+00:00",
-      "targets": [
-        "shine.com",
-        "dice.com",
-        "careers: Kyndryl, Capgemini, Cognizant"
-      ],
-      "found": 6,
-      "new": 4,
-      "dropped_dead": 4,
-      "dropped_old": 3,
-      "dropped_dupes": 2,
-      "scored": 0,
-      "letters": 0,
       "notes": []
     }
   ],
