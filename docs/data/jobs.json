@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-29T15:55:05.685419526+00:00",
-  "rotation": 0,
+  "updated_at": "2026-12-29T18:15:35.182633538+00:00",
+  "rotation": 3,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-29T18:15:35.182633538+00:00",
+      "targets": [
+        "linkedin.com/jobs",
+        "naukri.com",
+        "indeed.com"
+      ],
+      "found": 6,
+      "new": 2,
+      "dropped_dead": 2,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-29T15:55:05.685419526+00:00",
       "targets": [
@@ -473,22 +489,6 @@
       "notes": [
         "letters failed: letter writer returned no JSON"
       ]
-    },
-    {
-      "at": "2026-12-22T11:55:27.454703786+00:00",
-      "targets": [
-        "linkedin.com/jobs",
-        "naukri.com",
-        "indeed.com"
-      ],
-      "found": 9,
-      "new": 2,
-      "dropped_dead": 3,
-      "dropped_old": 0,
-      "dropped_dupes": 7,
-      "scored": 0,
-      "letters": 0,
-      "notes": []
     }
   ],
   "jobs": [
