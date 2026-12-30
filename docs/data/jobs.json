@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-30T12:07:07.752438256+00:00",
-  "rotation": 9,
+  "updated_at": "2026-12-30T15:27:47.569342604+00:00",
+  "rotation": 2,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-30T15:27:47.569342604+00:00",
+      "targets": [
+        "careers: HCLTech, Infosys, TCS",
+        "linkedin.com/jobs",
+        "naukri.com"
+      ],
+      "found": 6,
+      "new": 2,
+      "dropped_dead": 1,
+      "dropped_old": 0,
+      "dropped_dupes": 4,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-30T12:07:07.752438256+00:00",
       "targets": [
@@ -469,22 +485,6 @@
       "scored": 0,
       "letters": 0,
       "notes": []
-    },
-    {
-      "at": "2026-12-22T20:28:53.793993667+00:00",
-      "targets": [
-        "careers: HCLTech, Infosys, TCS",
-        "linkedin.com/jobs",
-        "naukri.com"
-      ],
-      "found": 5,
-      "new": 1,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 4,
-      "scored": 1,
-      "letters": 2,
-      "notes": []
     }
   ],
   "jobs": [
@@ -524,6 +524,42 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my interest in the AS400 Lead Developer position at Tychon Solutions. With over seven years of experience as an IBM i (AS/400) developer, I have consistently delivered robust solutions in manufacturing, logistics, pharmacy‑claims, and food‑industry environments. My core expertise lies in IBM i, AS/400, RPGLE, CL, DB2 for i, and SQL, which I have applied to order entry, pricing, inventory, and reporting systems. In my current role as Senior Software Engineer at Nalashaa, I lead production support and enhancements on IBM i, coordinating closely with business stakeholders to ensure system reliability and performance. I have a proven track record of troubleshooting complex issues, optimizing database performance, and implementing new features that improve operational efficiency. My experience spans from legacy RPG IV to free‑format RPG, and I am adept at writing DDS, managing subfiles, and scheduling jobs. I am excited about the opportunity to bring my technical skills and collaborative approach to Tychon Solutions, where I can contribute to high‑impact projects and mentor junior developers.\n\nThank you for considering my application. I look forward to the possibility of discussing how my background aligns with your needs.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "AS400 Lead Developer Application",
       "email_body": "Hello,\n\nI am applying for the AS400 Lead Developer role at Tychon Solutions. With seven years of IBM i experience, I have led production support and enhancements on RPGLE, CL, and DB2 for i across multiple industries. I am confident my background in order entry, pricing, inventory, and reporting systems aligns with your needs. Please find my resume attached for your review. I would welcome the opportunity to discuss how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "a5be3ad4fb083766",
+      "title": "SWAT Support Associate‑RPG",
+      "company": "Techprojects",
+      "location": "Hyderabad",
+      "url": "https://www.naukri.com/job-listings-swat-support-associate-rpg-techprojects-hyderabad-2-to-4-years-301026032143",
+      "source": "naukri.com",
+      "summary": "Production support role for AS400/IBM i applications, requiring 2‑5 years of RPG (Free/LE) programming, CL/CLLE, DB2 for i and SQL, with responsibilities for incident resolution, debugging and application enhancements.",
+      "posted_text": "4 days ago",
+      "posted_date": "2026-12-26",
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30T15:27:47.569342604+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match in required technical skills (RPG, CL, DB2 for i, SQL).",
+        "Location (Hyderabad) matches the candidate's preferred cities.",
+        "Candidate's 7 years of experience exceeds the 2-5 years requirement, indicating a strong seniority fit."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "Free-format RPG",
+        "CL",
+        "CLLE",
+        "DB2 for i",
+        "SQL",
+        "Production support"
+      ],
+      "missing_skills": [],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the SWAT Support Associate-RPG position at Techprojects. With seven years of professional experience as a Senior IBM i Developer, I possess the specific technical expertise required for this role, including extensive hands-on work with RPGLE, Free-format RPG, CL, CLLE, DB2 for i, and SQL.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, where I provide production support and enhancements for manufacturing applications on the IBM i platform. My daily responsibilities involve debugging complex issues, resolving incidents, and implementing application enhancements for order entry, pricing, and inventory systems. I am well-versed in production support workflows, job scheduling, and coordinating closely with business stakeholders to ensure system stability and performance. My background includes supporting critical logistics and pharmacy-claims systems, which has honed my ability to troubleshoot and resolve technical issues efficiently under pressure.\n\nI am based in Hyderabad and am eager to bring my specialized skills in AS/400 development and production support to Techprojects. I am confident that my experience in maintaining and enhancing RPG-based applications aligns perfectly with your team's needs. I look forward to the opportunity to discuss how my background can contribute to your operations.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: SWAT Support Associate-RPG",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the SWAT Support Associate-RPG position at Techprojects. With seven years of experience as an IBM i Developer, I specialize in RPGLE, Free-format RPG, CL, and DB2 for i. My current role involves production support, incident resolution, and application enhancements for manufacturing systems, directly matching your requirements. I am based in Hyderabad and ready to contribute to your team immediately. Please find my resume attached for your review. I look forward to the possibility of discussing my qualifications with you.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "b6893182ba7bca88",
