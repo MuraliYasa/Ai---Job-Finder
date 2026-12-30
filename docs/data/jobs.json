@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-30T17:55:22.987732260+00:00",
-  "rotation": 5,
+  "updated_at": "2026-12-30T20:50:31.655715677+00:00",
+  "rotation": 8,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-30T20:50:31.655715677+00:00",
+      "targets": [
+        "instahyre.com",
+        "shine.com",
+        "dice.com"
+      ],
+      "found": 6,
+      "new": 4,
+      "dropped_dead": 3,
+      "dropped_old": 0,
+      "dropped_dupes": 2,
+      "scored": 1,
+      "letters": 2,
+      "notes": []
+    },
     {
       "at": "2026-12-30T17:55:22.987732260+00:00",
       "targets": [
@@ -470,22 +486,6 @@
       "dropped_dupes": 1,
       "scored": 0,
       "letters": 0,
-      "notes": []
-    },
-    {
-      "at": "2026-12-23T15:05:14.653616499+00:00",
-      "targets": [
-        "instahyre.com",
-        "shine.com",
-        "dice.com"
-      ],
-      "found": 4,
-      "new": 2,
-      "dropped_dead": 1,
-      "dropped_old": 0,
-      "dropped_dupes": 2,
-      "scored": 1,
-      "letters": 1,
       "notes": []
     }
   ],
@@ -1172,9 +1172,9 @@
         "SQL"
       ],
       "missing_skills": [],
-      "cover_letter": null,
-      "email_subject": null,
-      "email_body": null
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Module Lead - IBM I Series/AS400 Job position at Yash Technologies. With seven years of dedicated experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, Free-format RPG, SQLRPGLE, CL, CLLE, and SQL. My technical background aligns directly with your requirement for expertise in RPG ILE and embedded SQL development.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting Fabricut’s manufacturing operations. I manage production support and enhancements for critical order entry, pricing, inventory, and reporting systems on IBM i. My role involves coordinating closely with business stakeholders to ensure system reliability and efficiency. Previously, I contributed to significant projects at Mphasis, Optum, and Seneca Global, where I applied my skills in RPG and DB2 for i across logistics, pharmacy-claims, and food-industry environments. This diverse experience has honed my ability to handle complex production support and job scheduling tasks effectively.\n\nI am eager to bring my specialized skills in AS/400 development to Yash Technologies, contributing to your team’s success. I am based in Hyderabad and am ready to discuss how my background fits your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application: Module Lead - IBM I Series/AS400 Job",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the Module Lead - IBM I Series/AS400 Job at Yash Technologies. With seven years of experience as a Senior IBM i Developer, I specialize in RPGLE, Free-format RPG, SQLRPGLE, CL, CLLE, and SQL. My recent work at Nalashaa involves production support and enhancements for manufacturing systems, while previous roles at Mphasis, Optum, and Seneca Global have provided extensive exposure to logistics and claims processing environments. I am based in Hyderabad and am confident my technical skills in RPG and DB2 for i align well with your requirements. Please find my resume attached for your review. I look forward to the opportunity to discuss how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "5bf645178cb1fa26",
@@ -1347,6 +1347,42 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer position at IDESLABS. With seven years of experience as a Senior IBM i Developer, I have built a robust foundation in RPGLE, CLLE, and DB2 for i, which aligns directly with your technical requirements.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves production support and enhancements using RPGLE, CL, and DB2 for i, specifically within order entry, pricing, inventory, and reporting systems. I am accustomed to coordinating closely with business stakeholders to ensure technical solutions meet operational needs. My background also includes significant work with SQL and DDS, allowing me to handle complex data structures and queries effectively.\n\nI have worked with major clients such as FedEx, Optum, and TreeHouse Foods, where I maintained and enhanced critical legacy and modern applications. My expertise in free-format RPG and job scheduling ensures I can contribute immediately to your development and change-management processes. I am based in Hyderabad and am eager to bring my specialized skills in AS/400 development to IDESLABS.\n\nI look forward to the possibility of discussing how my experience can benefit your team.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "Application for AS400 Developer Role",
       "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer position at IDESLABS. With seven years of experience in IBM i development, I specialize in RPGLE, CLLE, and DB2 for i. My recent work involves enhancing production systems for manufacturing clients, focusing on order entry, inventory, and complex SQL queries. I am based in Hyderabad and am eager to contribute my expertise in modern RPG and application development to your team. Please find my resume attached for your review. I would appreciate the opportunity to discuss how my background aligns with your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "0d90bfeae8c7751d",
+      "title": "IBMi/AS400 Senior Support Engineer",
+      "company": "Inoapps",
+      "location": "Work From Home",
+      "url": "https://www.instahyre.com/job-636645-ibmias400-senior-support-engineer-at-inoapps-work-from-home",
+      "source": "instahyre.com",
+      "summary": "7+ years consulting or managed services experience with IBM i/AS400 administration, PowerHA, MIMIX, DB2 for i, CL/RPG scripting and production support.",
+      "posted_text": null,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30T20:50:31.655715677+00:00",
+      "link_status": "unverified",
+      "score": 85,
+      "city_match": true,
+      "reasons": [
+        "Strong overlap in core IBM i/AS400 skills and production support experience.",
+        "Location is Work From Home, which matches the candidate's preference for Remote.",
+        "Candidate has 7 years of experience, meeting the 7+ years requirement."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "DB2 for i",
+        "CL",
+        "Production support"
+      ],
+      "missing_skills": [
+        "PowerHA",
+        "MIMIX",
+        "RPG scripting"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the IBMi/AS400 Senior Support Engineer position at Inoapps. With seven years of dedicated experience as a Senior IBM i Developer, I have built a robust foundation in supporting and enhancing critical business applications on the AS/400 platform.\n\nMy professional background aligns closely with your requirements for production support and system administration. Currently, I serve as a Senior Software Engineer at Nalashaa, where I manage production support and enhancements for a manufacturing client using IBM i. My daily work involves deep engagement with RPGLE, CL, and DB2 for i to maintain order entry, pricing, inventory, and reporting systems. I am accustomed to coordinating closely with business stakeholders to ensure system stability and efficient workflow execution.\n\nPrior to this, I gained diverse industry experience at Mphasis, Optum, and Seneca Global, further refining my expertise in CL scripting and database management. I am proficient in free-format RPG and SQLRPGLE, allowing me to troubleshoot complex issues and implement reliable solutions. I am eager to bring my technical skills and operational discipline to Inoapps, contributing to your team’s success in managed services and consulting.\n\nI am available for remote work and would welcome the opportunity to discuss how my experience fits your needs.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for IBMi/AS400 Senior Support Engineer",
+      "email_body": "Dear Hiring Team,\n\nI am applying for the IBMi/AS400 Senior Support Engineer role at Inoapps. With seven years of experience in IBM i development and production support, I have extensive hands-on expertise with RPGLE, CL, and DB2 for i. My recent work involves maintaining critical order entry and inventory systems for manufacturing clients, ensuring high availability and performance. I am confident my background in AS/400 administration and stakeholder coordination makes me a strong fit for your team. Please find my resume attached for your review. I look forward to the possibility of discussing this opportunity further.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "3f438f9172aebd44",
