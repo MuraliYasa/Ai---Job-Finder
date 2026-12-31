@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-31T15:37:06.021593101+00:00",
-  "rotation": 4,
+  "updated_at": "2026-12-31T18:03:17.532385377+00:00",
+  "rotation": 7,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-31T18:03:17.532385377+00:00",
+      "targets": [
+        "glassdoor.co.in",
+        "instahyre.com",
+        "shine.com"
+      ],
+      "found": 4,
+      "new": 3,
+      "dropped_dead": 2,
+      "dropped_old": 0,
+      "dropped_dupes": 1,
+      "scored": 1,
+      "letters": 1,
+      "notes": []
+    },
     {
       "at": "2026-12-31T15:37:06.021593101+00:00",
       "targets": [
@@ -471,22 +487,6 @@
       "scored": 0,
       "letters": 0,
       "notes": []
-    },
-    {
-      "at": "2026-12-24T11:48:36.925622243+00:00",
-      "targets": [
-        "glassdoor.co.in",
-        "instahyre.com",
-        "shine.com"
-      ],
-      "found": 6,
-      "new": 3,
-      "dropped_dead": 3,
-      "dropped_old": 0,
-      "dropped_dupes": 3,
-      "scored": 0,
-      "letters": 0,
-      "notes": []
     }
   ],
   "jobs": [
@@ -526,6 +526,41 @@
       "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my interest in the AS400 Lead Developer position at Tychon Solutions. With over seven years of experience as an IBM i (AS/400) developer, I have consistently delivered robust solutions in manufacturing, logistics, pharmacy‑claims, and food‑industry environments. My core expertise lies in IBM i, AS/400, RPGLE, CL, DB2 for i, and SQL, which I have applied to order entry, pricing, inventory, and reporting systems. In my current role as Senior Software Engineer at Nalashaa, I lead production support and enhancements on IBM i, coordinating closely with business stakeholders to ensure system reliability and performance. I have a proven track record of troubleshooting complex issues, optimizing database performance, and implementing new features that improve operational efficiency. My experience spans from legacy RPG IV to free‑format RPG, and I am adept at writing DDS, managing subfiles, and scheduling jobs. I am excited about the opportunity to bring my technical skills and collaborative approach to Tychon Solutions, where I can contribute to high‑impact projects and mentor junior developers.\n\nThank you for considering my application. I look forward to the possibility of discussing how my background aligns with your needs.\n\nSincerely,\nMurali Krishna Yasa",
       "email_subject": "AS400 Lead Developer Application",
       "email_body": "Hello,\n\nI am applying for the AS400 Lead Developer role at Tychon Solutions. With seven years of IBM i experience, I have led production support and enhancements on RPGLE, CL, and DB2 for i across multiple industries. I am confident my background in order entry, pricing, inventory, and reporting systems aligns with your needs. Please find my resume attached for your review. I would welcome the opportunity to discuss how I can contribute to your team.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
+    },
+    {
+      "id": "066f999fdcad979f",
+      "title": "AS400 Developer Support",
+      "company": "Capgemini Technology Services India Limited",
+      "location": "Hyderabad, India",
+      "url": "https://www.foundit.in/job/as400-developer-support-capgemini-technology-services-india-limited-hyderabad-secunderabad-telangana-37760666",
+      "source": "glassdoor.co.in",
+      "summary": "Seeking an AS400 Developer to provide production support and development using ILE RPG and CLLE, handle file intercommunication (SFTP, MQ), and maintain technical documentation.",
+      "posted_text": "8 days ago",
+      "posted_date": "2026-12-23",
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31T18:03:17.532385377+00:00",
+      "link_status": "unverified",
+      "score": 95,
+      "city_match": true,
+      "reasons": [
+        "Strong match on core skills: ILE RPG (RPGLE) and CLLE are explicitly listed in the candidate's profile.",
+        "Location is in the candidate's preferred city (Hyderabad).",
+        "Role title 'AS400 Developer Support' aligns with the candidate's target roles and headline."
+      ],
+      "matched_skills": [
+        "IBM i",
+        "AS/400",
+        "RPGLE",
+        "CLLE",
+        "Production support"
+      ],
+      "missing_skills": [
+        "SFTP",
+        "MQ"
+      ],
+      "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the AS400 Developer Support position at Capgemini Technology Services India Limited. With seven years of experience as a Senior IBM i Developer, I have built a robust foundation in ILE RPG, CLLE, and DB2 for i, specifically within production support and development environments.\n\nCurrently, I serve as a Senior Software Engineer at Nalashaa, supporting the Fabricut manufacturing client. My role involves managing order entry, pricing, inventory, and reporting systems while providing critical production support. I am adept at coordinating closely with business stakeholders to ensure system stability and efficiency. My technical background includes extensive work with RPGLE, free-format RPG, and SQLRPGLE, allowing me to maintain and enhance complex legacy applications effectively.\n\nPreviously, I contributed to logistics and pharmacy-claims projects with FedEx, Optum, and TreeHouse Foods, further refining my ability to handle high-volume transactional systems. I am particularly drawn to this role because it aligns with my core competencies in IBM i operations and application maintenance. I am eager to bring my expertise in job scheduling and system enhancements to your team in Hyderabad.\n\nI am confident that my hands-on experience with AS/400 technologies makes me a suitable candidate for this position. I look forward to the possibility of discussing how my skills can contribute to Capgemini’s success.\n\nSincerely,\nMurali Krishna Yasa",
+      "email_subject": "Application for AS400 Developer Support Role",
+      "email_body": "Dear Hiring Manager,\n\nI am applying for the AS400 Developer Support position at Capgemini. With seven years of experience as a Senior IBM i Developer, I specialize in ILE RPG, CLLE, and production support for manufacturing and logistics systems. Currently, I manage order entry and inventory applications for a major manufacturing client, ensuring system stability through proactive maintenance and stakeholder coordination.\n\nMy background includes supporting critical business processes using RPGLE and DB2 for i, which aligns directly with your requirements for development and support. I am based in Hyderabad and am eager to contribute my expertise to your team. Please find my resume attached for your review. I look forward to the opportunity to discuss how my experience fits your needs.\n\nBest regards,\nMurali Krishna Yasa\nlinkedin.com/in/muraliyasa"
     },
     {
       "id": "a5be3ad4fb083766",
@@ -1327,7 +1362,7 @@
       "posted_text": null,
       "posted_date": null,
       "first_seen": "2026-12-30",
-      "last_checked": "2026-12-30T20:50:31.655715677+00:00",
+      "last_checked": "2026-12-31T18:03:17.532385377+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
