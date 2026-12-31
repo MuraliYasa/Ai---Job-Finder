@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-31T12:36:23.384859324+00:00",
-  "rotation": 1,
+  "updated_at": "2026-12-31T15:37:06.021593101+00:00",
+  "rotation": 4,
   "models": {
     "search": "openai/gpt-oss-120b",
     "score": "qwen/qwen3.8-27b"
   },
   "runs": [
+    {
+      "at": "2026-12-31T15:37:06.021593101+00:00",
+      "targets": [
+        "naukri.com",
+        "indeed.com",
+        "foundit.in"
+      ],
+      "found": 11,
+      "new": 0,
+      "dropped_dead": 0,
+      "dropped_old": 0,
+      "dropped_dupes": 11,
+      "scored": 0,
+      "letters": 0,
+      "notes": []
+    },
     {
       "at": "2026-12-31T12:36:23.384859324+00:00",
       "targets": [
@@ -471,22 +487,6 @@
       "scored": 0,
       "letters": 0,
       "notes": []
-    },
-    {
-      "at": "2026-12-23T20:03:50.222034359+00:00",
-      "targets": [
-        "naukri.com",
-        "indeed.com",
-        "foundit.in"
-      ],
-      "found": 11,
-      "new": 2,
-      "dropped_dead": 0,
-      "dropped_old": 0,
-      "dropped_dupes": 9,
-      "scored": 2,
-      "letters": 2,
-      "notes": []
     }
   ],
   "jobs": [
@@ -574,7 +574,7 @@
       "posted_text": "2 weeks ago",
       "posted_date": "2026-12-14",
       "first_seen": "2026-12-28",
-      "last_checked": "2026-12-30T17:55:22.987732260+00:00",
+      "last_checked": "2026-12-31T15:37:06.021593101+00:00",
       "link_status": "unverified",
       "score": 95,
       "city_match": true,
@@ -1158,7 +1158,7 @@
       "posted_text": "12 days ago",
       "posted_date": "2026-12-18",
       "first_seen": "2026-12-30",
-      "last_checked": "2026-12-30T17:55:22.987732260+00:00",
+      "last_checked": "2026-12-31T15:37:06.021593101+00:00",
       "link_status": "unverified",
       "score": 90,
       "city_match": true,
@@ -1363,7 +1363,7 @@
       "posted_text": "2 weeks ago",
       "posted_date": "2026-12-14",
       "first_seen": "2026-12-28",
-      "last_checked": "2026-12-30T17:55:22.987732260+00:00",
+      "last_checked": "2026-12-31T15:37:06.021593101+00:00",
       "link_status": "unverified",
       "score": 85,
       "city_match": true,
@@ -1844,7 +1844,7 @@
       "posted_text": "1 day ago",
       "posted_date": "2026-12-27",
       "first_seen": "2026-12-28",
-      "last_checked": "2026-12-30T17:55:22.987732260+00:00",
+      "last_checked": "2026-12-31T15:37:06.021593101+00:00",
       "link_status": "unverified",
       "score": 70,
       "city_match": true,
@@ -1948,7 +1948,7 @@
       "posted_text": "16 days ago",
       "posted_date": "2026-12-12",
       "first_seen": "2026-12-28",
-      "last_checked": "2026-12-30T17:55:22.987732260+00:00",
+      "last_checked": "2026-12-31T15:37:06.021593101+00:00",
       "link_status": "unverified",
       "score": 60,
       "city_match": true,
